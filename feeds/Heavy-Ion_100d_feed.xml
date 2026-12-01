@@ -5,9 +5,132 @@
     <link>https://arxiv.org</link>
     <description>arXiv papers from search configuration: Heavy-Ion (100d)</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:16:48 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:19:59 GMT</lastBuildDate>
     <generator>rfeed v1.1.1</generator>
     <docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
+    <item>
+      <title>Cold QCD in nuclear media: theory</title>
+      <link>http://arxiv.org/abs/2611.37043v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Zhong-Bo Kang, Farid Salzar, Xin-Nian Wang, Hongxi Xing&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-27&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;High-energy scattering off nuclei probes parton correlations that govern the propagation of energetic quarks and gluons through QCD matter. This chapter reviews multiple parton scattering in cold nuclear matter, focusing on medium-induced energy loss and transverse momentum broadening. The high-twist (HT) framework relates these effects to multiparton correlations and the jet transport coefficient $\hat q$ inside nuclei. We discuss Landau--Pomeranchuk--Migdal interference, next-to-leading-order factorization and universality tests, and phenomenological constraints on $\hat q$ from electron--nucleus and proton--nucleus reactions. We then examine the correspondence between the HT and Color Glass Condensate descriptions at small $x$. Using direct-photon production as an example, we demonstrate how retaining longitudinal momentum phases and photon emission between successive scatterings recovers the full HT result through twist 4 at leading order. These developments provide a basis for quantitative studies of parton dynamics in nuclei at the Electron-Ion Collider and for constraining cold nuclear matter effects in studies of the quark-gluon plasma.&lt;/p&gt;</description>
+      <pubDate>Fri, 27 Nov 2026 08:06:23 GMT</pubDate>
+      <guid isPermaLink="false">2611.37043v1</guid>
+      <dc:creator>Zhong-Bo Kang</dc:creator>
+      <dc:creator>Farid Salzar</dc:creator>
+      <dc:creator>Xin-Nian Wang</dc:creator>
+      <dc:creator>Hongxi Xing</dc:creator>
+    </item>
+    <item>
+      <title>1+1 dimensional relativistic viscous magnetohydrodynamics with self-consistent longitudinal acceleration</title>
+      <link>http://arxiv.org/abs/2611.30831v2</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Shuoyan Liu, Ze-Fang Jiang&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-27&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We study 1+1 dimensional relativistic viscous magnetohydrodynamics (MHD) with self-consistent longitudinal acceleration in a transverse magnetic field. Energy-momentum conservation and shear relaxation equations for fluid temperature, fluid rapidity $Ω(τ,η_s)$, and shear stress under the conformal equation of state (EoS) $\varepsilon=3p$ are solved. Extending boost-invariant ($Ω=η_s$) and prescribed ($Ω=(1+λ^*)η_s$) flows, first-order (Navier--Stokes) perturbative analytical solutions are first derived, and second-order (Israel--Stewart-type) nonlinear numerical solutions are compared with prescribed flow under identical initial conditions. Longitudinal pressure gradient from initial temperature curvature $χ$ changes rapidity slope and expansion work, giving a different cooling rate of fluid temperature. Under power-law magnetic field $B(τ)\proptoτ^{-a}$ at reference parameters, our numerical results show that central temperature difference between the two flows comes mainly from shear viscosity rather than magnetic stress, and equal-temperature ratio $χ/λ^*$ depends on proper time $τ$ and initial shear stress. At $χ=λ^*=0.03$, prescribed flow carries a non-zero momentum residual, while maximum relative difference of central fluid temperature during $τ=0.6$--$6$~fm/$c$ is found to be only $0.18\%$. Due to inverse rapidity slope $(\partial_{η_s}Ω)^{-1}$, entropy per unit fluid rapidity $dS/dΩ$ still shows non-zero difference at equal central temperatures. In the ideal MHD (flux-freezing) limit, direct magnetic work in fluid energy equation cancels out, with magnetic pressure and magnetic inertia retained in longitudinal momentum equation.&lt;/p&gt;</description>
+      <pubDate>Fri, 27 Nov 2026 05:30:33 GMT</pubDate>
+      <guid isPermaLink="false">2611.30831v2</guid>
+      <dc:creator>Shuoyan Liu</dc:creator>
+      <dc:creator>Ze-Fang Jiang</dc:creator>
+    </item>
+    <item>
+      <title>Factorization of diffractive photoproduction</title>
+      <link>http://arxiv.org/abs/2611.36909v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Anna Ferdinand, Stella T. Schindler, Iain W. Stewart&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-27&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We use effective field theory techniques to factorize the forward scattering dynamics in diffractive photoproduction. Here the photon is on-shell with invariant mass $Q^2=0$, unlike diffractive deep inelastic scattering (dDIS) where $Q^2\gg Λ_{\rm QCD}^2$. We show that the forward hadronic matrix element (beam function) in inclusive diffractive photoproduction is the same universal function appearing in dDIS and diffractive proton-proton scattering. This implies that these processes have identical rapidity evolution, which occurs at the amplitude level. This factorization is applicable to ongoing studies at the LHC, such as in ultraperipheral heavy-ion collisions, as well as for planned measurements at the upcoming Electron-Ion Collider.&lt;/p&gt;</description>
+      <pubDate>Fri, 27 Nov 2026 05:12:13 GMT</pubDate>
+      <guid isPermaLink="false">2611.36909v1</guid>
+      <dc:creator>Anna Ferdinand</dc:creator>
+      <dc:creator>Stella T. Schindler</dc:creator>
+      <dc:creator>Iain W. Stewart</dc:creator>
+    </item>
+    <item>
+      <title>Heavy-quark dynamics in QGP using effective field theory</title>
+      <link>http://arxiv.org/abs/2611.36780v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Andreas Kirchner, Berndt Müller, Jyotirmoy Roy, Chathuranga Sirimanna&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-27&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Heavy quarks are sensitive to the bulk properties of the quark-gluon plasma, yet the soft exchange of energy and momentum between a heavy quark and the plasma cannot be computed reliably in perturbation theory. We formulate an effective field theory in which the plasma is represented by three scalar fields that label its fluid elements, carry no color and interact only through their derivatives, and we couple these fields to a heavy quark and to gluons. Symmetries and a derivative expansion fix the form of the interactions, and power counting in the hydrodynamic UV scale organizes them systematically. The fluctuations of the fluid are phonons, the weakly coupled collective excitations of the medium. Within this framework we compute the quasiparticle width of the heavy quark, which grows rapidly once the quark moves faster than sound because phonon emission becomes kinematically allowed, and the heavy quark--phonon scattering cross section, which is resonantly enhanced when the Mach condition is satisfied.&lt;/p&gt;</description>
+      <pubDate>Fri, 27 Nov 2026 01:36:40 GMT</pubDate>
+      <guid isPermaLink="false">2611.36780v1</guid>
+      <dc:creator>Andreas Kirchner</dc:creator>
+      <dc:creator>Berndt Müller</dc:creator>
+      <dc:creator>Jyotirmoy Roy</dc:creator>
+      <dc:creator>Chathuranga Sirimanna</dc:creator>
+    </item>
+    <item>
+      <title>Unraveling Jet-Medium Interactions with Energy Correlators in Relativistic Oxygen Collisions</title>
+      <link>http://arxiv.org/abs/2611.36574v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Arjun Srinivasan Kudinoor, Arthur Yi-Ting Lin, Daniel Pablos, Krishna Rajagopal&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-26&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;As jet partons traverse a droplet of quark-gluon plasma (QGP) formed in a light- or heavy-ion collision, they can trigger hard scatterings off QGP quasiparticles. These hard scatterings broaden the hard and semi-hard core of jets, enhancing large-angle energy-energy correlations between jet particles. Oxygen-oxygen (OO) collisions provide an especially compelling arena to detect and study these hard scatterings since small QGP droplets in OO collisions reduce energy loss and selection bias. In this contribution to these proceedings, we present Hybrid Model calculations of energy-energy correlators (EECs) for $R=0.8$ inclusive jets in OO collisions with different $p_T$. We show that EECs of $R=0.8$ jets calculated using hadrons with $p_T&gt;2$ GeV exhibit a bump at $R_L\sim 0.3$-$0.5$. The bump angle corresponds to the typical angle of a hard $2 \rightarrow 2$ &quot;Molière&quot; scattering, and decreases as the jet $p_T$ increases. We further show semi-analytical pQCD calculations of the EEC for the two outgoing partons produced in a Molière scattering. This model-independent result qualitatively reproduces the $p_T$-dependence of the bump observed in Hybrid Model calculations, and shows how the angle of the left edge of the bump scales with the QGP temperature and the momentum-transfer threshold for Molière scattering in the model. Observing the bump and its dependence on jet $p_T$ in experiments would provide solid, model-independent, evidence that jet partons can resolve and probe the particulate structure of QGP.&lt;/p&gt;</description>
+      <pubDate>Thu, 26 Nov 2026 19:00:05 GMT</pubDate>
+      <guid isPermaLink="false">2611.36574v1</guid>
+      <dc:creator>Arjun Srinivasan Kudinoor</dc:creator>
+      <dc:creator>Arthur Yi-Ting Lin</dc:creator>
+      <dc:creator>Daniel Pablos</dc:creator>
+      <dc:creator>Krishna Rajagopal</dc:creator>
+    </item>
+    <item>
+      <title>A Breath of Fresh Air for Molière: Elastic Scatterings in OO Collisions</title>
+      <link>http://arxiv.org/abs/2611.36569v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Arjun Srinivasan Kudinoor, Arthur Yi-Ting Lin, Daniel Pablos, Krishna Rajagopal&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-26&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Detecting unambiguous evidence of Rutherford-like hard scatterings between energetic jet partons and quark- and gluon-like quasiparticles in quark-gluon plasma (QGP) remains a longstanding goal of heavy-ion physics. Oxygen-oxygen (OO) collisions are a promising arena in which to detect such hard scatterings. As a jet propagates through the droplet of QGP formed in the same collision, its constituents lose energy to and excite wakes in the medium, and may scatter off quark- and gluon-like quasiparticles in QGP. In this contribution to these proceedings, we show that including rare, large-angle, $2 \rightarrow 2$ hard Molière scatterings between jet partons and medium quasiparticles in the Hybrid Model is essential to reproduce recent CMS measurements of charged-particle suppression in OO collisions. We then show that Molière scatterings broaden the Soft Drop angle $R_g$, enhancing the population of jets with $R_g \gtrsim \mathscr{O} (0.1)$ in OO collisions relative to pp collisions. We also show that Molière scatterings enhance large-angle energy-energy correlations (EECs) within jets. In both cases, we propose experimental measurements where an enhancement of the relevant OO/pp ratio above unity would constitute distinctive, model-independent, evidence of hard scattering of jet partons off QGP quasiparticles. We furthermore show how the angular scale corresponding to the Molière scattering-induced deflection of jet or medium partons is imprinted in the EEC observable for jets with radius $R_{\rm jet}\sim 0.8$ in OO collisions. These results demonstrate that jet substructure measurements in OO collisions offer a promising means of probing the quasiparticles that emerge at short distances within an otherwise strongly coupled QGP.&lt;/p&gt;</description>
+      <pubDate>Thu, 26 Nov 2026 19:00:01 GMT</pubDate>
+      <guid isPermaLink="false">2611.36569v1</guid>
+      <dc:creator>Arjun Srinivasan Kudinoor</dc:creator>
+      <dc:creator>Arthur Yi-Ting Lin</dc:creator>
+      <dc:creator>Daniel Pablos</dc:creator>
+      <dc:creator>Krishna Rajagopal</dc:creator>
+    </item>
+    <item>
+      <title>NNLO QCD predictions for Drell-Yan production in proton-nucleus collisions</title>
+      <link>http://arxiv.org/abs/2611.36177v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Xuan Chen, Alexander Huss, Tomáš Ježo, Michael Klasen, Zhe Li, Jia-Sheng Liu, Jost Niehues&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-26&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Drell-Yan production in proton-nucleus collisions is an important probe of the nuclear modifications of parton distributions. We present fully differential NNLO QCD predictions, obtained within a common NNLOJET implementation, for the ATLAS and CMS measurements of $W^{\pm}$ and $Z/γ^{*}$ production in proton-lead collisions at $\sqrt{s_{\mathrm{NN}}}=5.02$ and $8.16~\mathrm{TeV}$, as well as for the per-nucleon cross-section ratios measured by the fixed-target experiments E772 and E866/NuSea with an $800~\mathrm{GeV}$ proton beam. NNLO corrections are generally at the few-percent level for $W^{\pm}$ production and neutral-current production near the $Z$ peak, but reach $15\%$ in the low-mass dimuon sample. In the fixed-target ratios, the higher-order corrections largely cancel except at small target momentum fractions, where the NNLO corrections, reaching $-6\%$, are comparable to the NLO ones. In part of the E866 data, they can therefore not be neglected in NNLO nuclear-PDF analyses. NNLO interpolation grids generated by fastNLO through the APPLfast interface are made publicly available. A comprehensive $χ^2$ comparison with a selection of the LHC data, based on these grids and on nCTEQ26 nuclear PDFs and employing NNLO evolution of an NLO-fitted input parametrisation without refitting, shows the largest NNLO improvement in the low-mass window. The resulting framework facilitates the inclusion of collider and fixed-target Drell-Yan data in NNLO nuclear-PDF analyses.&lt;/p&gt;</description>
+      <pubDate>Thu, 26 Nov 2026 14:39:46 GMT</pubDate>
+      <guid isPermaLink="false">2611.36177v1</guid>
+      <dc:creator>Xuan Chen</dc:creator>
+      <dc:creator>Alexander Huss</dc:creator>
+      <dc:creator>Tomáš Ježo</dc:creator>
+      <dc:creator>Michael Klasen</dc:creator>
+      <dc:creator>Zhe Li</dc:creator>
+      <dc:creator>Jia-Sheng Liu</dc:creator>
+      <dc:creator>Jost Niehues</dc:creator>
+    </item>
+    <item>
+      <title>Why magnetic-field effects are difficult to observe in relativistic heavy-ion collisions</title>
+      <link>http://arxiv.org/abs/2611.16904v2</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Stanislaw Mrowczynski, Maciej Pylak&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-26&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Since a strong magnetic field is generated in relativistic heavy-ion collisions, novel phenomena have been predicted to occur in the quark-gluon plasma produced in these collisions. However, these predictions have not yet been convincingly confirmed experimentally. We reanalyze the generation and evolution of the magnetic field which plays a key role in the phenomena. Using the method of one-sided Fourier transformation, we reconcile the description in frequency and wave-vector space, which is required to properly account for the electromagnetic properties of the quark-gluon plasma, with the initial-value nature of the problem arising from the creation of the plasma medium at the moment of collision. We show that the currents induced in the quark-gluon plasma, which sustain the magnetic field, develop with a delay and are consequently less effective than usually assumed. Moreover, because the plasma initially consists predominantly of electrically neutral gluons, while charged quarks emerge at a later stage, the induced currents are further delayed. Consequently, a magnitude of the field present in the quark-gluon plasma is significantly lower than earlier estimates suggested. This may explain why magnetic-field effects are difficult to observe in relativistic heavy-ion collisions.&lt;/p&gt;</description>
+      <pubDate>Thu, 26 Nov 2026 12:38:20 GMT</pubDate>
+      <guid isPermaLink="false">2611.16904v2</guid>
+      <dc:creator>Stanislaw Mrowczynski</dc:creator>
+      <dc:creator>Maciej Pylak</dc:creator>
+    </item>
+    <item>
+      <title>Production of identified charged hadrons vs. transverse momentum and rapidity in pp collisions at $\sqrt{s}$ = 62.4 and 200 GeV</title>
+      <link>http://arxiv.org/abs/2611.35177v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; BRAHMS Collaboration, I. Arsene, I. G. Bearden, C. Besliu, H. Bøggild, C. Chasman, C. H. Christensen, P. Christiansen, H. Dalsgaard, J. J. Gaardhøje, K. Hagel, O. Hansen, A. Jipa, C. E. Jørgensen, R. Karabowicz, J. H. Lee, Z. Majka, M. Murray, B. S. Nielsen, C. Nygaard, F. Rami, C. Ristea, O. Ristea, D. Röhrich, S. J. Sanders, P. Staszel, T. S. Tveter, F. Videbæk, Z. Yin, S. Zgura&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-25&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ex&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The BRAHMS experiment at the Relativistic Heavy Ion Collider (RHIC) has measured charged pions, kaons and (anti)protons in pp collisions at $\sqrt{s}$ = 62.4 and 200 GeV. Transverse momentum spectra have been measured for identified particles over a broad range in rapidity, from mid-rapidity, $y \sim 0$ to very forward rapidity, $y \sim 3-4$. From the $p_{\rm T}$ spectra, the $p_{\rm T}$ integrated yields and the average $p_{\rm T}$ ($\langle p_{\rm T} \rangle$) are extracted and studied. Estimates of the 4$π$ integrated yields are also presented. The net-proton (protons minus antiprotons) rapidity density distribution exhibits longitudinal scaling from SPS to RHIC energies indicating that there is no significant change in the mean rapidity loss in this energy range. The observed long-range transport of baryon number over 5 units of rapidity can be described by a two-component model consistent with a contribution involving baryon junctions. Finally, the results are compared with PYTHIA8 and EPOS 1.99 model predictions. The rapidity and $p_{\rm T}$ spectra of pions and kaons are reasonably well described at both energies by PYTHIA, while EPOS provides an overall better description, in particular of the proton and net-proton distributions.&lt;/p&gt;</description>
+      <pubDate>Wed, 25 Nov 2026 20:09:46 GMT</pubDate>
+      <guid isPermaLink="false">2611.35177v1</guid>
+      <dc:creator>BRAHMS Collaboration</dc:creator>
+      <dc:creator>I. Arsene</dc:creator>
+      <dc:creator>I. G. Bearden</dc:creator>
+      <dc:creator>C. Besliu</dc:creator>
+      <dc:creator>H. Bøggild</dc:creator>
+      <dc:creator>C. Chasman</dc:creator>
+      <dc:creator>C. H. Christensen</dc:creator>
+      <dc:creator>P. Christiansen</dc:creator>
+      <dc:creator>H. Dalsgaard</dc:creator>
+      <dc:creator>J. J. Gaardhøje</dc:creator>
+      <dc:creator>K. Hagel</dc:creator>
+      <dc:creator>O. Hansen</dc:creator>
+      <dc:creator>A. Jipa</dc:creator>
+      <dc:creator>C. E. Jørgensen</dc:creator>
+      <dc:creator>R. Karabowicz</dc:creator>
+      <dc:creator>J. H. Lee</dc:creator>
+      <dc:creator>Z. Majka</dc:creator>
+      <dc:creator>M. Murray</dc:creator>
+      <dc:creator>B. S. Nielsen</dc:creator>
+      <dc:creator>C. Nygaard</dc:creator>
+      <dc:creator>F. Rami</dc:creator>
+      <dc:creator>C. Ristea</dc:creator>
+      <dc:creator>O. Ristea</dc:creator>
+      <dc:creator>D. Röhrich</dc:creator>
+      <dc:creator>S. J. Sanders</dc:creator>
+      <dc:creator>P. Staszel</dc:creator>
+      <dc:creator>T. S. Tveter</dc:creator>
+      <dc:creator>F. Videbæk</dc:creator>
+      <dc:creator>Z. Yin</dc:creator>
+      <dc:creator>S. Zgura</dc:creator>
+    </item>
     <item>
       <title>The production of lepton pairs in heavy-ion collisions at SPS and RHIC energies</title>
       <link>http://arxiv.org/abs/2611.23506v2</link>
@@ -104,15 +227,6 @@
       <dc:creator>Thiago S. Domingues</dc:creator>
       <dc:creator>Matthew Luzum</dc:creator>
       <dc:creator>Cesar A. Bernardes</dc:creator>
-    </item>
-    <item>
-      <title>1+1 dimensional relativistic viscous magnetohydrodynamics with self-consistent longitudinal acceleration</title>
-      <link>http://arxiv.org/abs/2611.30831v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Shuoyan Liu, Ze-Fang Jiang&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-23&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We study $(1+1)$-dimensional relativistic viscous magnetohydrodynamics with self-consistent longitudinal acceleration under the conformal equation of state $\varepsilon=3p$. We evolve temperature, fluid rapidity, and shear stress using energy conservation, longitudinal momentum conservation, and a shear-relaxation law in a prescribed transverse magnetic stress. Moving beyond longitudinal boost invariance, we derive perturbative analytical expressions in the Navier--Stokes approximation and obtain nonlinear solutions with shear relaxation, comparing dynamical and prescribed accelerating flows from identical initial conditions. The initial temperature curvature generates a longitudinal pressure gradient that alters the rapidity slope, modifies longitudinal expansion work, and produces a distinct cooling history. For the reference parameters, shear viscosity enhances the resulting central temperature difference much more strongly than the prescribed magnetic stress, while the condition for equal central temperatures shifts with proper time and initial shear. At $χ=λ^*=0.03$, the maximum relative difference in central temperature is $0.18\%$ over $0.6$--$6$~fm/$c$, despite a persistent momentum residual in the prescribed flow. Because the velocity mapping also enters the entropy per unit fluid rapidity, the rapidity distribution remains sensitive to the flow evolution even when central temperatures closely agree. Replacing the prescribed field with ideal induction removes direct magnetic work while retaining magnetic pressure and inertia in the longitudinal momentum balance.&lt;/p&gt;</description>
-      <pubDate>Mon, 23 Nov 2026 15:17:33 GMT</pubDate>
-      <guid isPermaLink="false">2611.30831v1</guid>
-      <dc:creator>Shuoyan Liu</dc:creator>
-      <dc:creator>Ze-Fang Jiang</dc:creator>
     </item>
     <item>
       <title>Revealing Nuclear Shape through Identified-Hadron Flow Decorrelations</title>
@@ -225,15 +339,6 @@
       <dc:creator>G. Vujanovic</dc:creator>
       <dc:creator>X. Wu</dc:creator>
       <dc:creator>J. Zhang</dc:creator>
-    </item>
-    <item>
-      <title>Probing grand unification in the dark dimension: proton decay and collider signatures</title>
-      <link>http://arxiv.org/abs/2611.27602v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Waqas Ahmed, George K. Leontaris&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-20&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We study the geometric connection between a stretched grand-unified state, proton decay, and electroweak Kaluza--Klein (KK) resonances in a dark-dimension-inspired interval model. The gravitational length sets the five-dimensional Planck scale, while a shorter gauge interval controls the KK spectrum and the stretched-state mass. We construct normalized fermion and Higgs profiles, diagonalize the neutral-vector sector, and determine its fermionic widths. Proton partial lifetimes are evaluated using a two-operator, SU(5)-inspired effective matching prescription. One-loop four-dimensional MSSM and split-supersymmetric reference running determines electroweak coupling-crossing scales and the residual strong-coupling mismatch. A selected common-threshold benchmark gives a heavy-state mass of $1.137\times10^{16}$ GeV, a reference crossing of $1.139\times10^{16}$ GeV, and a conditional proton partial lifetime of $8.72\times10^{35}$ years. At a micron-scale gravitational length, suppressed baryon-violating matching amplitudes can satisfy proton limits, although the high-scale mass-matching condition selects a distinct region of the scanned geometry. Independently, a $5$ TeV neutral-vector benchmark yields an inclusive leading-order dielectron cross section of $0.183$ fb over $4.5$--$5.5$ TeV at a collider energy of $13.6$ TeV, before detector selection. The analysis provides quantitative effective-model benchmarks and identifies the remaining high-scale matching and experimental tests.&lt;/p&gt;</description>
-      <pubDate>Fri, 20 Nov 2026 13:31:48 GMT</pubDate>
-      <guid isPermaLink="false">2611.27602v1</guid>
-      <dc:creator>Waqas Ahmed</dc:creator>
-      <dc:creator>George K. Leontaris</dc:creator>
     </item>
     <item>
       <title>Thermal photon production in massless boost-invariant gases: hydrodynamization without thermalization</title>
@@ -498,15 +603,6 @@
       <dc:creator>Bedangadas Mohanty</dc:creator>
     </item>
     <item>
-      <title>Why magnetic-field effects are difficult to observe in relativistic heavy-ion collisions</title>
-      <link>http://arxiv.org/abs/2611.16904v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Stanislaw Mrowczynski, Maciej Pylak&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-12&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Since a strong magnetic field is generated in relativistic heavy-ion collisions, novel phenomena have been predicted to occur in the quark-gluon plasma produced in these collisions. However, these predictions have not yet been convincingly confirmed experimentally. We reanalyze the generation and evolution of the magnetic field which plays a key role in the phenomena. Using the method of one-sided Fourier transformation, we reconcile the description in frequency and wave-vector space, which is required to properly account for the electromagnetic properties of the quark-gluon plasma, with the initial-value nature of the problem arising from the creation of the plasma medium at the moment of collision. We show that the currents induced in the quark-gluon plasma, which sustain the magnetic field, develop with a delay and are consequently less effective than usually assumed. Moreover, because the plasma initially consists predominantly of electrically neutral gluons, while charged quarks emerge at a later stage, the induced currents are further delayed. Consequently, a magnitude of the field present in the quark-gluon plasma is significantly lower than earlier estimates suggested. This may explain why magnetic-field effects are difficult to observe in relativistic heavy-ion collisions.&lt;/p&gt;</description>
-      <pubDate>Thu, 12 Nov 2026 14:58:32 GMT</pubDate>
-      <guid isPermaLink="false">2611.16904v1</guid>
-      <dc:creator>Stanislaw Mrowczynski</dc:creator>
-      <dc:creator>Maciej Pylak</dc:creator>
-    </item>
-    <item>
       <title>Particle diffusion in magnetized QCD matter with a realistic equation of state</title>
       <link>http://arxiv.org/abs/2611.16656v1</link>
       <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Arnab Sarkar, Manu Kurian&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-12&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;In this study, we investigate particle number diffusion in an interacting hot QCD medium in the presence of an external magnetic field. Starting from an effective covariant description of the medium in terms of quasiparticle degrees of freedom, we employ a Chapman Enskog-like iterative expansion of the distribution function to derive the second-order relativistic magnetohydrodynamic evolution equation for the number diffusion current. The magnetic field introduces additional tensorial structures into the diffusion dynamics, thereby modifying the transport properties of the medium. We further obtain the corresponding Navier-Stokes limit and examine the influence of medium interactions and the magnetic field on the diffusion current and its associated transport coefficients. Our results show that medium interactions suppress the magnetic field-induced anisotropy in particle diffusion. This study provides a consistent framework for investigating dissipative particle transport in magnetized, interacting QCD matter and may serve as an important ingredient in developing realistic hydrodynamic descriptions of heavy-ion collisions.&lt;/p&gt;</description>
@@ -613,24 +709,6 @@
       <dc:creator>Xiaofeng Luo</dc:creator>
     </item>
     <item>
-      <title>HEART: a resonance-cascade model of soft hadron production in p+p collisions at 158 GeV/c</title>
-      <link>http://arxiv.org/abs/2611.11570v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Ondrej Chvala&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-08&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Fischer and co-workers interpret the NA49 identified-hadron spectra in p+p collisions at 158 GeV/c as the sum of a target and a projectile component, each the decay of an excited hadronic system. This paper supplies an event-level realization of that picture, the HEART model (Hadronic Excitations And Resonance Transitions), and tests it on the published NA49 data. Single diffraction, double diffraction, and non-diffractive exchange produce color-singlet excited systems. Each system is a catalogued resonance below a duality boundary of 1.7 to 2.2 GeV or a member of a resonant continuum above it. It de-excites by successive two-body transitions with exact conservation laws, and one-pion exchange produces the leading neutrons. Fourteen parameters are fitted to 1,254 points of the $π^\pm$, $K^\pm$, $p$, and $\bar{p}$ double-differential cross sections and eight neutron points. Under an error model that profiles the correlated systematic uncertainties, with a declared 5% model floor, the fit yields $χ^2 = 2263$ on 1248 degrees of freedom. On the same points, EPOS-LHC, UrQMD, and PYTHIA 8 at their published tunes give $χ^2$ values 4.2 to 14.4 times higher. The model needs no central source. The forward $K^+$ deficit, the forward $K^*(892)^0$ excess, and the flat $Λ$ $x_F$ distribution point to the momentum sharing at the vertex where the leading baryon turns into a hyperon. The $Ξ^-$ reaches 0.61 of the NA61/SHINE yield. The charged multiplicity of a heavy excited system grows linearly with its mass, faster than in $e^+e^-$ annihilation. The observables that distinguish a cascade from string and fireball models lie in the fragmentation region, where wide-acceptance fixed-target spectrometers can measure them.&lt;/p&gt;</description>
-      <pubDate>Sun, 08 Nov 2026 19:33:06 GMT</pubDate>
-      <guid isPermaLink="false">2611.11570v1</guid>
-      <dc:creator>Ondrej Chvala</dc:creator>
-    </item>
-    <item>
-      <title>Hadronic final-state effects on open-charm production at LHC energies</title>
-      <link>http://arxiv.org/abs/2611.11569v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Taesoo Song, Elena Bratkovskaya, Krzysztof Redlich&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-08&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We investigate the influence of hadronic final-state interactions on open-charm observables in pp and Pb+Pb collisions at LHC energies within the microscopic Parton-Hadron-String Dynamics (PHSD) transport approach. Calculations with and without charm-hadron rescattering are compared with ALICE measurements and predictions of the Statistical Hadronization Model for charm. The relative integrated $D$-meson multiplicities are essentially insensitive to hadronic interactions. PHSD reproduces the weak system dependence of the nonstrange $D$-meson ratios and the increase of $D_s^+/D^0$ from pp to Pb+Pb collisions, consistent with the statistical-model trend from strangeness undersaturation towards equilibrium. In contrast, hadronic rescattering redistributes the transverse momentum spectra at low and intermediate momenta and enhances the elliptic flow. These results demonstrate the importance of accounting for the hadronic evolution when extracting QGP properties from differential open-charm observables.&lt;/p&gt;</description>
-      <pubDate>Sun, 08 Nov 2026 19:31:28 GMT</pubDate>
-      <guid isPermaLink="false">2611.11569v1</guid>
-      <dc:creator>Taesoo Song</dc:creator>
-      <dc:creator>Elena Bratkovskaya</dc:creator>
-      <dc:creator>Krzysztof Redlich</dc:creator>
-    </item>
-    <item>
       <title>How to isolate charm production mechanisms using charm-anticharm rapidity and azimuthal angle differences</title>
       <link>http://arxiv.org/abs/2611.11422v1</link>
       <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Marcus O'Riordan, Peter Christiansen&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-08&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Charm production in hadronic collisions proceeds via many different processes, which makes it hard to calculate from first principles. Using PYTHIA simulations, we study correlations between charm and anticharm hadrons and show that hard-process charm, final-state splitting charm, and initial-state-shower charm populate markedly different regions of rapidity and azimuthal-angle difference. In particular, selections on the pair rapidity separation, $Δy$, can strongly enrich or suppress the near-side final-state splitting contribution and thereby provide experimental sensitivity to the different production processes. A comparison with existing LHCb $D^0\bar{D}^0$ correlation measurements from Run 1 motivates more differential studies using the substantially larger LHC data sets now available. Extending such measurements to heavy-ion collisions could further distinguish medium modifications of charm produced directly in the hard scattering from charm originating from a parent gluon, providing a new handle on the different interactions of heavy quarks and gluons with the quark-gluon plasma.&lt;/p&gt;</description>
@@ -661,36 +739,6 @@
       <dc:creator>Feng Yuan</dc:creator>
       <dc:creator>Shu-Tao Zhang</dc:creator>
       <dc:creator>Hua Xing Zhu</dc:creator>
-    </item>
-    <item>
-      <title>On the collective flow puzzle in ultra-central heavy-ion collisions</title>
-      <link>http://arxiv.org/abs/2611.09643v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Chen-Xi Liang, Li Yan&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-06&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Using UCC-DiffHIC, an AI-accelerated event-by-event hydrodynamic model validated against hybrid simula- tions, we study flow in ultracentral Pb-Pb collisions. For suitable initial conditions, the calculated v2{2}/v3{2} approaches unity in the most central collisions, consistent with experiment. An exact response decomposition shows that residual fluctuations suppress the ratio through P3/P2 &lt; 1, where P2 and P3 are Pearson response correlations for elliptic and triangular flow, respectively. This resolves the apparent flow hierarchy without requiring a breakdown of linear response or additional effects such as nuclear deformation.&lt;/p&gt;</description>
-      <pubDate>Fri, 06 Nov 2026 15:56:43 GMT</pubDate>
-      <guid isPermaLink="false">2611.09643v1</guid>
-      <dc:creator>Chen-Xi Liang</dc:creator>
-      <dc:creator>Li Yan</dc:creator>
-    </item>
-    <item>
-      <title>Mathematical foundations and numerical simulations of BDNK hydrodynamics: from heavy-ion collisions to astrophysics</title>
-      <link>http://arxiv.org/abs/2611.09582v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Teerthal Patel, Henry V. Hirvonen, Fábio S. Bemfica, Marcelo M. Disconzi, Jorge Noronha, Jean-François Paquet&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-06&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We present new developments in the mathematical foundations and numerical simulations of the causal and stable first-order relativistic viscous hydrodynamic theory by Bemfica, Disconzi, Noronha, and Kovtun (BDNK) in general spacetimes. We develop two independent flux-conservative algorithms for arbitrary 3+1-dimensional spacetime metrics. Both are hyperbolic, causal, and well-posed, pass convergence tests, and reproduce known results. The first uses a new first-order reduction with mathematically preserved constraints, whose numerical violations can be handled with cleaning fields (the resulting coupled system is proven hyperbolic and well-posed). The second uses a new mixed-order formulation, whose solutions are proven strictly equivalent to the original BDNK system, without cleaning fields. Our proofs rely on a new general theorem providing sufficient conditions for transforming a mixed-order system with arbitrary-order equations into a strictly hyperbolic system, strengthening a classical result by Choquet Bruhat for weak hyperbolicity. We introduce a new practical prescription for selecting admissible hydrodynamic frames for a broad class of equations of state, including nonconformal ones relevant to heavy-ion collisions and astrophysics. Our simulations capture viscous shock broadening and suppression of Kelvin--Helmholtz vortices, reproduce Bjorken and Gubser flows, and study departures from stationary ideal-fluid configurations in Michel accretion and rotating tori on fixed Schwarzschild and Kerr backgrounds. For heavy-ion collisions, we perform boost invariant simulations with a lattice-QCD-based equation of state and fluctuating TRENTo initial conditions, comparing BDNK with a minimal Israel--Stewart theory. The descriptions agree at small shear viscosity but can differ substantially at larger viscosities, particularly for early initialization with rapid longitudinal expansion.&lt;/p&gt;</description>
-      <pubDate>Fri, 06 Nov 2026 15:19:04 GMT</pubDate>
-      <guid isPermaLink="false">2611.09582v1</guid>
-      <dc:creator>Teerthal Patel</dc:creator>
-      <dc:creator>Henry V. Hirvonen</dc:creator>
-      <dc:creator>Fábio S. Bemfica</dc:creator>
-      <dc:creator>Marcelo M. Disconzi</dc:creator>
-      <dc:creator>Jorge Noronha</dc:creator>
-      <dc:creator>Jean-François Paquet</dc:creator>
-    </item>
-    <item>
-      <title>Effect of collective nuclear vibrations on initial anisotropies in central Pb+Pb collisions: A comparative study in Glauber and Trento models</title>
-      <link>http://arxiv.org/abs/2611.09404v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; B. G. Zakharov&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-06&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We perform a comparison of the Glauber and Trento model predictions for the initial state azimuthal anisotropies $ε_{2,3}\{2\}$ in central Pb+Pb collisions at the LHC energies. We incorporate the quantum collective effects in $^{208}$Pb by sampling nucleon positions with filterings in the quadrupole and octupole moments. We use the data-driven filters adjusted to reproduce the mean squared quadrupole and octupole moments extracted from the experimental strength functions. We find that the collective effects reduce considerably the $ε_2\{2\}/ε_3\{2\}$ ratio. The reduction is more pronounced in the Trento model. We obtain $ε_2\{2\}/ε_3\{2\}\approx 0.75÷0.79(0.68÷0.71)$ in the Glauber(Trento) models. These values allow to resolve the $v_2$-to-$v_3$ puzzle.&lt;/p&gt;</description>
-      <pubDate>Fri, 06 Nov 2026 12:37:31 GMT</pubDate>
-      <guid isPermaLink="false">2611.09404v1</guid>
-      <dc:creator>B. G. Zakharov</dc:creator>
     </item>
     <item>
       <title>Probing the initial geometry and the onset of collectivity with anisotropic flow in light-ion collisions with ALICE at the LHC</title>
@@ -1017,35 +1065,6 @@
       <dc:creator>Yifei Zhang</dc:creator>
       <dc:creator>Ming Shao</dc:creator>
       <dc:creator>Ziyang Li</dc:creator>
-    </item>
-    <item>
-      <title>Effects of kinematic cuts on $v_0(p_T)$</title>
-      <link>http://arxiv.org/abs/2610.23427v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Tribhuban Parida, Rupam Samanta, Jean-Yves Ollitrault&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-10-16&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We show that the analysis of $v_0(p_T)$ is biased when low-$p_T$ particles are not detected. The low-$p_T$ threshold shifts $v_0(p_T)$ by a constant negative value, which depends on the threshold. We evaluate the shift using hydrodynamic simulations. Correcting for this bias significantly improves agreement between ALICE and ATLAS results for $v_0(p_T)$ in Pb+Pb collisions.&lt;/p&gt;</description>
-      <pubDate>Fri, 16 Oct 2026 13:15:42 GMT</pubDate>
-      <guid isPermaLink="false">2610.23427v1</guid>
-      <dc:creator>Tribhuban Parida</dc:creator>
-      <dc:creator>Rupam Samanta</dc:creator>
-      <dc:creator>Jean-Yves Ollitrault</dc:creator>
-    </item>
-    <item>
-      <title>Exploring QCD Matter through Energy Correlators of Soft Hadrons</title>
-      <link>http://arxiv.org/abs/2610.22477v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Yiyang Peng, João Barata, Andrey V. Sadofyev, Huichao Song&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-10-15&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We propose energy-energy correlators (EECs) of soft hadrons and their azimuthal harmonics as new soft observables to probe the collective flow and correlations beyond flow for large and small systems created in high energy nuclear collisions. We separate the soft EEC into a disconnected contribution determined by the mean energy flow and a connected contribution encoding correlations beyond it. Viscous hydrodynamic simulations demonstrate that the soft EEC of a fluid system is governed by the disconnected contribution, while its elliptic and triangular harmonics respond to the initial geometry and shear viscosity as traditional flow harmonics do. Comparisons between iEBE-VISHNU and PYTHIA for p+p, O+O, and Pb+Pb collisions show that the disconnected contribution dominates at large angles in all systems, whereas connected correlations beyond the mean energy flow grow toward small angles and small systems, most strongly for the harmonics. Soft EECs thus provide a unique window into collective flow and correlations beyond it across collision systems.&lt;/p&gt;</description>
-      <pubDate>Thu, 15 Oct 2026 18:00:10 GMT</pubDate>
-      <guid isPermaLink="false">2610.22477v1</guid>
-      <dc:creator>Yiyang Peng</dc:creator>
-      <dc:creator>João Barata</dc:creator>
-      <dc:creator>Andrey V. Sadofyev</dc:creator>
-      <dc:creator>Huichao Song</dc:creator>
-    </item>
-    <item>
-      <title>Experimental review on global polarization and spin alignment in heavy-ion collisions</title>
-      <link>http://arxiv.org/abs/2610.21947v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Takafumi Niida&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-10-15&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-ex&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Polarization phenomena in heavy-ion collisions have attracted considerable interest since the first experimental observation of global spin polarization. Over the past few years, particle polarization has emerged as a rapidly growing field, with new measurements that have stimulated intense theoretical efforts to understand the puzzling experimental results. In these proceedings, we review recent experimental progress on hyperon global polarization, local polarization along the beam direction, and vector-meson spin alignment in relativistic heavy-ion collisions, and newly emerging measurements of spin-spin correlations. These measurements provide new insights into the vortical structure of the quark-gluon plasma and the spin dynamics during the system evolution.&lt;/p&gt;</description>
-      <pubDate>Thu, 15 Oct 2026 14:18:28 GMT</pubDate>
-      <guid isPermaLink="false">2610.21947v1</guid>
-      <dc:creator>Takafumi Niida</dc:creator>
     </item>
   </channel>
 </rss>
