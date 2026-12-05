@@ -5,9 +5,46 @@
     <link>https://arxiv.org</link>
     <description>arXiv papers from search configuration: Heavy-Ion (100d)</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:19:02 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:14:38 GMT</lastBuildDate>
     <generator>rfeed v1.1.1</generator>
     <docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
+    <item>
+      <title>Energy-energy correlator as a probe of the vacuum-to-medium transition and parton mass scales in jet quenching</title>
+      <link>http://arxiv.org/abs/2612.05846v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Wen-Jing Xing, Shanshan Cao, Guang-You Qin&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-03&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Significant nuclear modification of jet energy-energy correlator (EEC) has been observed in heavy-ion collisions relative to proton-proton collisions at the LHC, offering great potential to unveil interactions between jets and quark-gluon plasma (QGP) across different scales. However, challenges remain in a quantitative description of the jet EEC data in heavy-ion collisions. We refine the linear Boltzmann transport (LBT) model for jet-QGP interactions by matching vacuum parton shower to in-medium parton transport at a medium scale of $Q_{\mathrm{M}} = 2$~GeV. Within this framework, we present numerical results for the nuclear modification of the jet EEC for various jet cone sizes and transverse momentum intervals, which provide a good description of the experimental data from both the CMS and ALICE collaborations. Our study indicates that the small-angle enhancement is mainly driven by the jet selection bias, the intermediate-angle suppression by parton energy loss, and the large-angle enhancement by medium-induced radiation and medium response. We further predict the nuclear modification of the $D$-tagged and $B$-tagged jet EECs, finding that both their intermediate-angle suppression and large-angle enhancement are weaker than those of light-flavor jets, owing to mass effects in jet-QGP interactions. These results confirm the jet EEC as a differential probe of jet modification in the QGP.&lt;/p&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 14:50:35 GMT</pubDate>
+      <guid isPermaLink="false">2612.05846v1</guid>
+      <dc:creator>Wen-Jing Xing</dc:creator>
+      <dc:creator>Shanshan Cao</dc:creator>
+      <dc:creator>Guang-You Qin</dc:creator>
+    </item>
+    <item>
+      <title>Charged to neutral Kaon imbalance in nuclear collisions</title>
+      <link>http://arxiv.org/abs/2612.05302v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Martin Rohrmoser, Francesco Giacosa&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-03&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Nuclear collisions exhibit on average a larger production of charged Kaons as compared to neutral Kaons, corresponding to an isospin imbalance. In order to better isolate possible isospin-symmetry violations within a quark-recombination model, we study a function of kaon multiplicities that accounts for the isospin imbalances in the initial state of colliding ions. With this approach, isospin-symmetry violation is confirmed at the 6-sigma level in the case of heavy-ion collisions. Then, we predict ratios of other possible isospin imbalances in nuclear collisions.&lt;/p&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 09:13:01 GMT</pubDate>
+      <guid isPermaLink="false">2612.05302v1</guid>
+      <dc:creator>Martin Rohrmoser</dc:creator>
+      <dc:creator>Francesco Giacosa</dc:creator>
+    </item>
+    <item>
+      <title>Evolution and Equilibration of Heavy Quarks in QGP Beyond the Non-Relativistic Limit</title>
+      <link>http://arxiv.org/abs/2612.05251v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Krishna Rajagopal, Bruno Scheihing-Hitschfeld, Urs Achim Wiedemann&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-03&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The dynamics of heavy quarks in quark-gluon plasma (QGP) formed in heavy ion collisions provide a unique window to characterize its properties. Existing approaches to describe heavy quarks in medium rely either on quasiparticle-based models of QGP, or on assuming that the momentum transfer from the medium follows Gaussian statistics. However, it has been long known that there are no momentum-carrying quasiparticles in the prototypical strongly coupled gauge theory ($\mathcal{N}=4$ supersymmetric Yang-Mills (SYM) theory) and, furthermore, we have recently shown that in this theory the momentum transfer from the medium becomes increasingly non-Gaussian for heavy quarks that are increasingly relativistic [arXiv:2501.06289]. Since then, we showed that the asymmetry of said momentum transfer between energy loss and energy gain -- which affects all moments of the distribution -- is, in fact, theory-independent [arXiv:2504.21139]. The deviations from Gaussianity can be substantial even at moderate Lorentz boost factors. In this talk, we present a new framework for calculating how the distribution of heavy quark momenta evolves that encodes all of the non-Gaussian features of the momentum transfer from the medium, all of which can be defined rigorously, from first principles, in QCD or in any gauge theory, without relying on any assumptions regarding the strength of the coupling or the speed of the heavy quark. As an illustrative example, we discuss how heavy quark stopping and equilibration takes place in $\mathcal{N}=4$ SYM theory highlighting clear quantitative differences between the full theory and the Gaussian truncation, and the role of &quot;survivor bias&quot; effects. This paves the way towards extracting information about fundamental properties of QGP that have not previously been accessible in ways that are both empirical and reliable.&lt;/p&gt;</description>
+      <pubDate>Thu, 03 Dec 2026 08:39:25 GMT</pubDate>
+      <guid isPermaLink="false">2612.05251v1</guid>
+      <dc:creator>Krishna Rajagopal</dc:creator>
+      <dc:creator>Bruno Scheihing-Hitschfeld</dc:creator>
+      <dc:creator>Urs Achim Wiedemann</dc:creator>
+    </item>
+    <item>
+      <title>Photons and Dileptons in Heavy-Ion Collisions: Recent Theoretical Developments</title>
+      <link>http://arxiv.org/abs/2612.04565v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Xiang-Yu Wu&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-02&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Photons and dileptons are emitted throughout the evolution of relativistic heavy-ion collisions and provide complementary access to the microscopic properties and space-time dynamics of QCD matter. In this proceeding, selected recent theoretical developments in electromagnetic probes are reviewed. We highlight minijet effects on photon and dilepton production, direct-photon multiplicity scaling, and uncertainties in the low-momentum prompt-photon baseline. The use of intermediate-mass dileptons as a thermometer of the quark-gluon plasma is reviewed. Finally, dilepton polarization is introduced as a complementary probe of pre-equilibrium dynamics.&lt;/p&gt;</description>
+      <pubDate>Wed, 02 Dec 2026 19:44:21 GMT</pubDate>
+      <guid isPermaLink="false">2612.04565v1</guid>
+      <dc:creator>Xiang-Yu Wu</dc:creator>
+    </item>
     <item>
       <title>Viscosity, entanglement and parton distributions</title>
       <link>http://arxiv.org/abs/2612.04241v1</link>
@@ -192,14 +229,6 @@
       <dc:creator>Sadhana Dash</dc:creator>
     </item>
     <item>
-      <title>Holographic p-wave magnetism: finite-wavevector order and odd-parity electron spectra</title>
-      <link>http://arxiv.org/abs/2611.41167v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Wen-Yu Wen&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-30&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; cond-mat.str-el&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We construct a finite-density gauge/gravity model in which a neutral spin triplet orders at nonzero wavevector and generates an odd-parity electronic spin response. A momentum-dependent double-trace deformation favors finite-wavevector order, while a probe Dirac doublet determines the retarded self-energy of a hybridized electron band. For one set of couplings, the source-free circular branch emerges at $T_N/μ=0.2880$ and $Q_N/μ=0.8767$ and has lower grand potential than the normal state at all sampled temperatures. The longitudinal laboratory-frame spectra obey $A_s(ω,k)=A_{-s}(ω,-k)$, even in the presence of dissipation. Near onset, numerical exponents of $0.4997$, $0.5008$ and $1.0001$ for the condensate, static exchange and representative spin polarization confirm distinct square-root and linear onsets, the latter consistent with vector chirality. At $T=0.649T_N$, the Hermitian spin-mixing scale at zero generalized momentum changes from $0.0445μ$ to $0.0707μ$ between $ω/μ=-0.2$ and $0.2$; dispersive ridges persist across the Fermi level. A separate exact lattice benchmark explains the coexistence of reconstruction, a spin node and gapless bands. The result links spontaneous finite-wavevector order to a dynamical odd-parity electron self-energy within a probe-limit model. It captures qualitative features of EuSi, but neither establishes global magnetic stability nor reproduces its material-specific reconstruction energies or transport.&lt;/p&gt;</description>
-      <pubDate>Mon, 30 Nov 2026 13:29:53 GMT</pubDate>
-      <guid isPermaLink="false">2611.41167v1</guid>
-      <dc:creator>Wen-Yu Wen</dc:creator>
-    </item>
-    <item>
       <title>Sound velocity in quarkyonic matter within the quark-meson coupling model</title>
       <link>http://arxiv.org/abs/2611.40584v1</link>
       <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Tsuyoshi Miyatsu, Myung-Ki Cheoun, Koichi Saito&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-30&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We investigate the sound velocity in dense symmetric nuclear matter within the quarkyonic quark-meson coupling (QQMC) model, which combines quark-level Pauli blocking with the medium modification of nucleon structure. In the original formulation, the sound velocity diverges at the quark saturation density. Motivated by the possible smearing of the sharp Fermi surface in the nucleon momentum distribution, we introduce a phenomenological infrared regulator into the boundary condition. This prescription removes the divergence and the accompanying discontinuities in the pressure and nucleon chemical potential. We then compare the calculated pressure with constraints inferred from collective flow and kaon production data in heavy-ion collisions. The empirical pressure constraints favor a large width, leading to a gradual increase in the sound velocity above quark saturation rather than a pronounced peak near its onset.&lt;/p&gt;</description>
@@ -216,17 +245,6 @@
       <pubDate>Mon, 30 Nov 2026 04:34:35 GMT</pubDate>
       <guid isPermaLink="false">2611.40419v1</guid>
       <dc:creator>Xiaojun Yao</dc:creator>
-    </item>
-    <item>
-      <title>4D Topological Quantum Field Theory, part II: TQFTs from (Fusion) 2-Categories, their Membrane-Net Interpretation, and Higher Kirby Colors</title>
-      <link>http://arxiv.org/abs/2611.40164v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Lily Reisch&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-29&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; math-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;\emph{This paper is the second in a six part series of independent papers.}
-  We construct four-dimensional topological quantum field theories from spherical fusion 2-categories, extending the Douglas-Reutter state-sum invariants of closed four-manifolds to state spaces and cobordism maps satisfying Atiyah's TQFT axioms. We introduce a higher-dimensional generalization of the Levin-Wen (or Kirillov) string-net construction in terms of membrane-nets: decorated foams in three-manifolds, considered up to isotopy and local relations determined by the fusion 2-category in a skein-theoretic fashion. We prove that the membrane-net spaces are canonically isomorphic to the physical state spaces obtained from the lattice state-sum construction, providing a triangulation-independent description of the theory.
-  A key ingredient in the proof is the introduction of two higher-categorical analogues of Kirby colors: a global Kirby color associated with objects of the fusion 2-category and local Kirby colors associated with its 1-morphisms. We establish generalized &quot;handle-slide&quot; and &quot;handle-removal&quot; identities obeyed by the categorified Kirby colors and use them to express the lattice cylinder projector diagrammatically, thereby proving the equivalence of the lattice and membrane-net descriptions.
-  Our construction extends the correspondence between lattice topological models and continuum string-net spaces from three to four spacetime dimensions and provides new graphical tools for the study of TQFTs.&lt;/p&gt;</description>
-      <pubDate>Sun, 29 Nov 2026 23:48:33 GMT</pubDate>
-      <guid isPermaLink="false">2611.40164v1</guid>
-      <dc:creator>Lily Reisch</dc:creator>
     </item>
     <item>
       <title>Quarkonium spin alignment in sheared quark-gluon plasma</title>
@@ -709,15 +727,6 @@
       <dc:creator>Youquan Qi</dc:creator>
     </item>
     <item>
-      <title>Heavy-quark gluon radiation in transversely flowing QCD matter: First-subeikonal corrections</title>
-      <link>http://arxiv.org/abs/2611.21219v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Bojana Ilic, Magdalena Djordjevic&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-16&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We investigate medium-induced gluon radiation from energetic heavy quarks propagating through a finite-size QCD medium with transverse collective flow. Within the DGLV framework, we calculate the radiation spectrum at first order in opacity and to first-subeikonal accuracy, retaining finite heavy-quark and effective gluon masses. Subleading corrections to the longitudinal propagator poles generate mass-dependent modifications of both the residue denominators and formation phases. For rotationally symmetric transverse-momentum integration domains, all contributions linear in the transverse flow velocity vanish after full azimuthal integration, while a nonzero static first-subeikonal correction remains. For representative medium parameters, this correction increases the integrated fractional radiative energy loss by approximately $10$--$20\%$, depending on the quark mass, initial energy, and path length. At the differential level, transverse flow produces a dipolar angular anisotropy, enhancing radiation along the flow direction and suppressing it in the opposite direction.&lt;/p&gt;</description>
-      <pubDate>Mon, 16 Nov 2026 15:09:00 GMT</pubDate>
-      <guid isPermaLink="false">2611.21219v1</guid>
-      <dc:creator>Bojana Ilic</dc:creator>
-      <dc:creator>Magdalena Djordjevic</dc:creator>
-    </item>
-    <item>
       <title>Suppression, flow, and chemical components of heavy flavor hadrons in relativistic heavy-ion collisions within an improved Langevin framework</title>
       <link>http://arxiv.org/abs/2611.21161v1</link>
       <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Shu-Qing Li, Wen-Jing Xing, Shanshan Cao, Guang-You Qin&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-16&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We improve the Langevin model to incorporate both perturbative and non-perturbative interactions between heavy quarks and the quark-gluon plasma (QGP) in relativistic heavy-ion collisions. The transport coefficient of heavy quarks is evaluated by a potential scattering model in which both the short-range Yukawa interaction and the long-range string interaction are included. The updated model provides the correct thermal equilibrium limit of the heavy quark system with the medium background, and improves the accuracy in describing the nuclear modification factor and elliptic flow coefficient of $D$ mesons observed at RHIC and the LHC. Nuclear modification of different chemical components of charm hadrons, including $D^0$, $D_s^+$, $Λ_c^+$, $Ξ_c^0$, and $Ω_c^0$, is investigated. Their spectrum ratios are found sensitive to not only the hadronization mechanism of charm quarks but also the medium-modified charm quark spectrum in heavy-ion collisions, offering additional constraints on the heavy quark dynamics inside a color-deconfined nuclear medium.&lt;/p&gt;</description>
@@ -727,17 +736,6 @@
       <dc:creator>Wen-Jing Xing</dc:creator>
       <dc:creator>Shanshan Cao</dc:creator>
       <dc:creator>Guang-You Qin</dc:creator>
-    </item>
-    <item>
-      <title>Reduced Density Matrices from Renormalization-Group Flows</title>
-      <link>http://arxiv.org/abs/2611.20742v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; X. Zhen, Z. Y. Meng, J. C. Pei, F. R. Xu&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-16&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We reconstruct complete one- and two-body reduced density matrices (RDMs) by a single collective backward evolution along the in-medium similarity renormalization-group flow. Benchmarks show improved accuracy and physical consistency over conventional elementwise evolution. In neutron matter, two-body RDMs reveal spin-triplet dominance in interaction-dependent Fermi-sea depletion trends. Meanwhile, the forward-backward energy difference provides an internal diagnostic of many-body truncation errors, whose quantification remains challenging in nuclear $ab\ initio$ calculations.&lt;/p&gt;</description>
-      <pubDate>Mon, 16 Nov 2026 08:45:45 GMT</pubDate>
-      <guid isPermaLink="false">2611.20742v1</guid>
-      <dc:creator>X. Zhen</dc:creator>
-      <dc:creator>Z. Y. Meng</dc:creator>
-      <dc:creator>J. C. Pei</dc:creator>
-      <dc:creator>F. R. Xu</dc:creator>
     </item>
     <item>
       <title>Study on net-proton number fluctuations in Au+Au collisions at $\sqrt{\textit{s}_{\text{NN}}}$ = 7.7-27 GeV with the SMASH model</title>
@@ -752,27 +750,6 @@
       <dc:creator>Shule Wu</dc:creator>
       <dc:creator>Shenghui Zhang</dc:creator>
       <dc:creator>Fan Si</dc:creator>
-    </item>
-    <item>
-      <title>Nuclear Mott transition with neural quantum states</title>
-      <link>http://arxiv.org/abs/2611.20160v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Zi-Xiao Zhang, Xiao-Lu Qian, Wan-Bing He, Gerd Röpke, Kai-Jia Sun, Yu-Gang Ma&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-15&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Bound clusters can dissolve in nuclear matter due to Pauli blocking, a phenomenon known as the Mott transition that is a key determinant of the nuclear abundances in heavy-ion collisions. Microscopic descriptions of this behavior require solving the in-medium Schrödinger equation. However, this remains a major computational challenge because the nuclear medium breaks Galilean invariance and couples angular-momentum channels at finite center-of-mass momentum. The emergence of weakly bound states near dissociation further places stringent demands on conventional methods. Here, we address these challenges by introducing MottNet, a momentum-space neural quantum state framework based on self-attention that directly solves the $A$-body in-medium Schrödinger equation. Benchmarked against exact diagonalization of the in-medium deuteron, MottNet reveals substantially weaker Mott suppression for $α$ particles in hot and dense nuclear matter than do conventional calculations based on combined approximations. At high baryon densities, the predicted $α$-particle abundance is enhanced by orders of magnitude, even after continuum-edge subtraction. This finding offers a microscopic explanation for the unexpectedly large $α$-particle fraction inferred from a combined analysis of FOPI heavy-ion collision data and transport model calculations.&lt;/p&gt;</description>
-      <pubDate>Sun, 15 Nov 2026 18:04:34 GMT</pubDate>
-      <guid isPermaLink="false">2611.20160v1</guid>
-      <dc:creator>Zi-Xiao Zhang</dc:creator>
-      <dc:creator>Xiao-Lu Qian</dc:creator>
-      <dc:creator>Wan-Bing He</dc:creator>
-      <dc:creator>Gerd Röpke</dc:creator>
-      <dc:creator>Kai-Jia Sun</dc:creator>
-      <dc:creator>Yu-Gang Ma</dc:creator>
-    </item>
-    <item>
-      <title>Fluctuation modes in the initial state of heavy-ion collisions: from 2D to 3D hybrid simulations</title>
-      <link>http://arxiv.org/abs/2611.19460v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Renata Krupczak&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-14&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;This dissertation investigates how the initial stages of relativistic heavy-ion collisions shape the evolution of the quark-gluon plasma (QGP) and the observables measured experimentally. Particular attention is given to the initial state and pre-equilibrium dynamics, which constitute the main sources of uncertainty in hybrid simulations. The first part of the dissertation reviews the framework underlying state-of-the-art hybrid simulations and the numerical tools used in phenomenological analyses. The second part studies the matching between pre-equilibrium evolution and viscous hydrodynamics. Since commonly used conformal kinetic-theory descriptions are inconsistent with the non-conformal hydrodynamic equation of state, an entropy-density matching prescription is proposed. This prescription reduces the artificial bulk pressure generated at the switching time and improves the consistency of the hybrid framework. The third part develops a mode-by-mode decomposition of initial energy-density profiles to isolate fluctuation modes and quantify their contributions to final observables. Applied to Pb-Pb collisions across centrality classes and extended to a fully three-dimensional O-O collision system, the method shows that initial fluctuations survive hydrodynamic evolution and leave measurable imprints on final observables. In O-O collisions, fluctuations can dominate over geometric effects from the impact parameter, demonstrating that intermediate-sized systems are not simply scaled-down versions of large systems. Overall, these results provide tools for constraining the early stages of heavy-ion collisions and for understanding how fluctuations propagate through the QGP evolution.&lt;/p&gt;</description>
-      <pubDate>Sat, 14 Nov 2026 15:31:31 GMT</pubDate>
-      <guid isPermaLink="false">2611.19460v1</guid>
-      <dc:creator>Renata Krupczak</dc:creator>
     </item>
     <item>
       <title>LHC Based Antimuon-Nucleus Collider LH$μ$C: Nucleus Options</title>
@@ -1131,16 +1108,6 @@
       <guid isPermaLink="false">2610.32667v1</guid>
       <dc:creator>Vojtěch Macháček</dc:creator>
       <dc:creator>for the ALICE Collaboration</dc:creator>
-    </item>
-    <item>
-      <title>Orientational average in nuclear shape imaging: densities, correlations, and eccentricity in Ne-20</title>
-      <link>http://arxiv.org/abs/2610.32386v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Jian Deng, Hao-jie Xu, Qun Wang&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-10-23&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The orientational treatment of deformed nuclei in high-energy nuclear collisions have two ways, a rigid rotor and a wave-function rotor, in which nuclear densities in laboratory frame are constructed differently. We calculate the one- and two-body densities (including Pauli blocking effects), body-axis contour multipoles, and geometric eccentricity variances under a leading-order ultracentral mapping for Ne-20 in a deformed harmonic-oscillator model in the rigid and wave-function rotors. At fixed deformation parameter $κ$ in the model, the two constructions can give different laboratory radial moments and pair correlations. The body-axis transition-kernel contours in the wave-function rotor are generally more compact along the symmetry axis, and $β_{20}$, $β_{40}$, $\langle\varepsilon_2^2\rangle$ and $\langle\varepsilon_4^2\rangle$ lie below the rigid-rotor results in a wide range of $κ$. The relations among these quantities in each rotor are nevertheless similar in most scanned parameter space: $β_{40}$ and $\langle\varepsilon_2^2\rangle$ depend linearly on $β_{20}^{2}$, while the hexadecapole baseline-subtracted variance follows an approximate quadratic trend in the quadrupole one. The method can be extended to seek more sensitive quantities for rotational effects in the wave-function rotor.&lt;/p&gt;</description>
-      <pubDate>Fri, 23 Oct 2026 09:15:00 GMT</pubDate>
-      <guid isPermaLink="false">2610.32386v1</guid>
-      <dc:creator>Jian Deng</dc:creator>
-      <dc:creator>Hao-jie Xu</dc:creator>
-      <dc:creator>Qun Wang</dc:creator>
     </item>
   </channel>
 </rss>
