@@ -5,9 +5,95 @@
     <link>https://arxiv.org</link>
     <description>arXiv papers from search configuration: Heavy-Ion (100d)</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:16:32 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:14:25 GMT</lastBuildDate>
     <generator>rfeed v1.1.1</generator>
     <docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
+    <item>
+      <title>Transverse momentum dependent distributions: phenomenology</title>
+      <link>http://arxiv.org/abs/2612.07954v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Alexei Prokudin&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-04&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;This chapter reviews the present status of the phenomenology of transverse momentum dependent parton distribution and fragmentation functions (TMD PDFs and FFs), emphasizing their role in uncovering the three-dimensional momentum structure of hadrons in Quantum Chromodynamics (QCD). We discuss the theoretical foundations of TMD factorization and evolution, and summarize phenomenological extractions from Semi-Inclusive Deep Inelastic Scattering (SIDIS), Drell-Yan, electroweak boson production, electron-positron annihilation, and proton-proton collisions. Particular attention is devoted to spin and azimuthal asymmetries, including the Sivers, Collins, Boer-Mulders, worm-gear, and pretzelosity effects, as well as the emerging phenomenology of gluon and nuclear TMDs. We also review recent advances in high-precision global QCD analyses, the interplay between perturbative and nonperturbative dynamics, and the growing role of lattice QCD, machine learning, existing and future experimental facilities. Together, these developments establish TMD phenomenology as a central framework for understanding the emergent multidimensional structure of hadronic matter.&lt;/p&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 18:47:18 GMT</pubDate>
+      <guid isPermaLink="false">2612.07954v1</guid>
+      <dc:creator>Alexei Prokudin</dc:creator>
+    </item>
+    <item>
+      <title>Lattice $φ^4$ theory from neural networks</title>
+      <link>http://arxiv.org/abs/2612.07855v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Vishnu Jejjala, Brandon Robinson&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-04&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We present the first numerical realization of periodic lattice $φ^4$ theory in neural network field theory, sampling the full Boltzmann measure in parameter space. In two dimensions, we build fields from fixed spatial patterns with random weights drawn according to the field energy, and prove that every one-to-one linear representation of the interacting theory requires statistically dependent weights. In four dimensions at $z=3$, where the characteristic field length is one-third of the box width, independent cosine waves sampled from the target spectrum reproduce the propagator exactly, yet give the box average a fourth moment above the Gaussian value at the same variance, while the interacting theory requires it to lie at or below that value. Changing the mix of wavelengths can correct this fourth moment, but still misses a correlation between the box average and the imbalance of upward and downward fluctuations around it. On the smallest lattice, the longest waves tend to be weaker when the box average is farther from zero, and matching the measured strength of this link requires about $70$ cosine waves per field. A second measurement on the same lattice gives extra weight to large box averages by raising each average to the fourth power, and matching it allows at most about $20$ waves per field, so no single wave count fits both measurements. Across four lattice sizes at matched $z=3$, the estimated upper limit from the fourth moment ranges from $28$ to $31$ for independent neurons drawn from a common distribution and from $21$ to $23$ for cosine waves. These limits grow only logarithmically with lattice refinement if the interaction weakens as predicted by perturbation theory.&lt;/p&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 17:34:05 GMT</pubDate>
+      <guid isPermaLink="false">2612.07855v1</guid>
+      <dc:creator>Vishnu Jejjala</dc:creator>
+      <dc:creator>Brandon Robinson</dc:creator>
+    </item>
+    <item>
+      <title>Causality of jets coupled to relativistic viscous hydrodynamic simulations</title>
+      <link>http://arxiv.org/abs/2612.07796v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Kevin P. Pala, Isaac Long, Isabella Danhoni, Surkhab Kaur Virk, Fernando Gardim, Christopher Plumberg, Jacquelyn Noronha-Hostler&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-04&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Jets produced in high-energy nuclear collisions transfer energy and momentum to the medium they traverse, which generates a non-trivial hydrodynamic response. In this work, we investigate these jet-medium interactions using the newly developed multi-stage simulation framework NuclearConfectionery, with CCAKE 2.0 as its hydrodynamic core. CCAKE 2.0 provides a fully relativistic viscous hydrodynamic description of the medium, enabling (3+1)-dimensional evolution with all conserved charges (baryon number, strangeness, and electric charge). Jets are coupled to the fluid in real time through source terms in the conservation equations. For 0-5% O+O collisions at $\sqrt{s_{NN}}=5.36$ TeV, we study how two energy-loss scenarios, with path-length exponents $z=1$ and $z=2$ in the BBMG parametrization, change the inverse Reynolds and Knudsen numbers and the nonlinear causality constraints in the fluid around the jets. We find that the fraction of this fluid that is guaranteed to be causal drops by up to about one half for $z=2$ and one quarter for $z=1$, and that this fluid becomes indeterminate rather than acausal.&lt;/p&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 16:48:38 GMT</pubDate>
+      <guid isPermaLink="false">2612.07796v1</guid>
+      <dc:creator>Kevin P. Pala</dc:creator>
+      <dc:creator>Isaac Long</dc:creator>
+      <dc:creator>Isabella Danhoni</dc:creator>
+      <dc:creator>Surkhab Kaur Virk</dc:creator>
+      <dc:creator>Fernando Gardim</dc:creator>
+      <dc:creator>Christopher Plumberg</dc:creator>
+      <dc:creator>Jacquelyn Noronha-Hostler</dc:creator>
+    </item>
+    <item>
+      <title>Energy-energy correlators in Z boson tagged PbPb and pp collisions at 5.02 TeV</title>
+      <link>http://arxiv.org/abs/2612.07686v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; CMS Collaboration&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-04&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-ex&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The first measurement of an energy-energy correlator (EEC) in lead-lead (PbPb) collision events containing an identified Z boson is presented. The data were collected by the CMS detector in 2018 at a nucleon-nucleon center-of-mass energy of 5.02 TeV and correspond to an integrated luminosity of 1.67 nb$^{-1}$. The EEC, which is predicted to be sensitive to modifications of parton showers and medium recoil in a quark-gluon plasma, is determined by summing the products of transverse momenta for all particle pairs in events containing a Z boson. The results are presented as functions of the angular separation between pairs of particles and of the PbPb collision overlap geometry. A similar analysis is also presented for proton-proton (pp) collision data, recorded in 2017, with an integrated luminosity of 301 pb$^{-1}$ at the same center-of-mass energy. Significant modification of the EEC is observed in central PbPb collisions as compared to the pp reference data. The effect disappears in PbPb collisions with smaller overlaps.&lt;/p&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 15:47:15 GMT</pubDate>
+      <guid isPermaLink="false">2612.07686v1</guid>
+      <dc:creator>CMS Collaboration</dc:creator>
+    </item>
+    <item>
+      <title>Relativistic Viscous Hydrodynamics coupled to Electromagnetic Fields: Analytical Solutions and Numerical Benchmarks</title>
+      <link>http://arxiv.org/abs/2612.07631v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Vinícius S. Franção, Jonatan de O. Sola, Kevin P. Pala, Frédérique Grassi, André V. Giannini, Gabriel S. Denicol&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-04&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We derive new exact solutions of Maxwell's equations for electromagnetic fields generated by finite electric charge densities transported by Bjorken and Gubser flows, neglecting charge diffusion and electromagnetic backreaction on the fluid. These solutions provide complementary benchmarks for the evolution of electromagnetic fields in relativistic fluids undergoing longitudinal and transverse expansion. We developed a $(3+1)$-dimensional numerical framework that simultaneously solves Maxwell's equations and the equations of motion of relativistic viscous hydrodynamics using the Smoothed Particle Hydrodynamics (SPH) method. Our numerical results show good agreement with the analytical electromagnetic solutions and the corresponding hydrodynamic profiles. We subsequently employ the Gubser configuration as an initial condition to investigate electromagnetic backreaction on the fluid. We find that electromagnetic fields generated by charges carried by the fluid can appreciably modify the energy density, transverse flow, and shear-stress profiles, even in the absence of charge diffusion. The numerical framework developed in this work provides a basis for more comprehensive investigations of the coupled evolution of electromagnetic fields and dissipative relativistic fluids, ultimately aiming at assessing the impact of electromagnetic fields on the phenomenology of heavy-ion collisions.&lt;/p&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 15:18:09 GMT</pubDate>
+      <guid isPermaLink="false">2612.07631v1</guid>
+      <dc:creator>Vinícius S. Franção</dc:creator>
+      <dc:creator>Jonatan de O. Sola</dc:creator>
+      <dc:creator>Kevin P. Pala</dc:creator>
+      <dc:creator>Frédérique Grassi</dc:creator>
+      <dc:creator>André V. Giannini</dc:creator>
+      <dc:creator>Gabriel S. Denicol</dc:creator>
+    </item>
+    <item>
+      <title>Measurement of higher-order cumulants of the net-proton number in proton-proton collisions at $\sqrt{s}$ = 13 TeV at the LHC</title>
+      <link>http://arxiv.org/abs/2612.07579v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Alice Collaboration&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-04&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ex&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;In this Letter, the first measurement of normalized net-proton cumulants up to the sixth order in pp collisions at $\sqrt{s} = 13$ TeV at the LHC is reported. The measurements are presented as a function of the average charged-particle multiplicity at midrapidity. Since net-proton cumulants are sensitive to baryon-number conservation, the results are compared with canonical statistical hadronization calculations based on Thermal-FIST and benchmarked against PYTHIA predictions. The Thermal-FIST model parameters are constrained by the measured second-order cumulants. While Thermal-FIST provides a consistent description of the measurements of net-proton cumulants up to the sixth order, PYTHIA exhibits significant deviations. The observed positive normalized sixth-order cumulant, persisting up to the highest multiplicities, constrains the magnitude of any potentially measurable chiral critical behavior within the analyzed acceptance and current model assumptions.&lt;/p&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 14:46:27 GMT</pubDate>
+      <guid isPermaLink="false">2612.07579v1</guid>
+      <dc:creator>Alice Collaboration</dc:creator>
+    </item>
+    <item>
+      <title>Multiplicity-dependent production of $π^{\pm}$, K$^{\pm}$, and p($\rm\overline{p}$) in pp collisions at $\sqrt{s} = 13.6$ TeV</title>
+      <link>http://arxiv.org/abs/2612.07558v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; ALICE Collaboration&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-04&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-ex&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;In this paper, the ALICE Collaboration reports the measurement of the production of $π^{\pm}$, K$^{\pm}$, and p($\rm\overline{p}$) in proton-proton collisions at center-of-mass energy of 13.6 TeV as a function of event multiplicity, using the upgraded ALICE detector and the new data processing framework. The transverse momentum ($p_{\rm T}$) distributions are measured at midrapidity ($|y| &lt; 0.3$) down to 0.2 and up to 4 GeV/$c$. The shape of the $p_{\rm T}$ distributions and the $p_{\rm T}$-differential particle ratios show multiplicity-dependent modifications. At high multiplicity, the $p_{\rm T}$ distributions of all measured particle species exhibit a mass-dependent hardening, a characteristic of radial flow. The average transverse momentum and ratios of $p_{\rm T}$-integrated hadron yields to pion yields in pp collisions remain consistent across different center-of-mass energies when compared at similar multiplicities. These trends are also consistent with observations in larger collision systems like p-Pb or Pb-Pb. These results are compared to state-of-the-art model calculations, providing additional insights into the mechanisms of particle production in small collision systems.&lt;/p&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 14:32:03 GMT</pubDate>
+      <guid isPermaLink="false">2612.07558v1</guid>
+      <dc:creator>ALICE Collaboration</dc:creator>
+    </item>
+    <item>
+      <title>A Geometric Model for Complete Fusion Probability and Its Application to the Synthesis of Superheavy Nuclei with Z=119 and 120</title>
+      <link>http://arxiv.org/abs/2612.07340v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; R. Zargini, S. A. Seyyedi&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-04&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;A geometric analysis of the interaction potential as a function of internuclear distance is performed, and a new analytical model for calculating the complete fusion probability PCN in heavyion collisions is developed. A geometrical quantity, termed the fusion rectangle and defined as SrB = Bqf?r, is introduced to characterize the depth and radial extent of the entrance-channel potential pocket. Motivated by the established relevance of the potential-pocket characteristics to the competition between complete fusion and quasifission, SrB is employed as a phenomenological geometrical descriptor in a new analytical parametrization of the complete fusion probability PCN. Separate parameter sets for cold- and hot-fusion reactions are calibrated to complete-fusion probabilities extracted from measured evaporation-residue cross sections using calculated capture cross sections and survival probabilities. The calculated evaporation-residue cross sections are in satisfactory agreement with available experimental data. The model is further applied to predict evaporation-residue cross sections for the synthesis of elements Z = 119 and 120. For Z = 119, the predicted 3n cross sections peak at 69:03, 60:60, and 81:62 fb for 50Ti+247Bk, 50Ti+249Bk, and 54Cr+243Am at Ec:m: = 224:4, 222:2, and 238:3 MeV, respectively. For 50Ti+249Cf and 50Ti+251Cf (Z = 120), the corresponding peaks are 158:39 and 188:27 fb at 227:3 and 224:7 MeV, respectively. These predictions use the hot-fusion parameter set without further adjustment.&lt;/p&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 11:44:57 GMT</pubDate>
+      <guid isPermaLink="false">2612.07340v1</guid>
+      <dc:creator>R. Zargini</dc:creator>
+      <dc:creator>S. A. Seyyedi</dc:creator>
+    </item>
+    <item>
+      <title>A Tour of Nuclear Density Functional Theory: Foundations and Frontiers</title>
+      <link>http://arxiv.org/abs/2612.06686v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Matthew Kafker, Ryan A. Corbin&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-04&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We present a pedagogical survey of nuclear density functional theory, emphasizing the physical ideas underlying the theory and its application to the structure and dynamics of atomic nuclei. Beginning with the Gross-Pitaevskii equation describing Bose-Einstein condensates, we introduce the nonlinear Schrödinger equations characteristic of mean field theories of interacting quantum systems. We then turn to fermionic systems, introducing Hartree-Fock theory and its extension to nuclear density functional theory. To illustrate both the capabilities and limitations of these methods and several characteristic features of nuclear structure and dynamics, we undertake a series of numerical investigations using \texttt{nedf-py}, a GPU-accelerated Python package developed for this work. These investigations include a study of the convergence properties of the Hartree-Fock method across more than 3,000 nuclei, as well as simulations of nuclear collective motion and low-energy heavy-ion collisions. Finally, we consider extensions beyond Hartree-Fock theory, introducing the physics of fermionic superfluidity and discussing recent advances in the microscopic description of nuclear fission and compound nucleus formation. These examples illustrate how the theoretical foundations developed here connect to the frontiers of contemporary nuclear many-body physics. The calculations discussed in this paper range from those performed on a single desktop GPU to those utilizing some of the world's largest supercomputers.&lt;/p&gt;</description>
+      <pubDate>Fri, 04 Dec 2026 01:16:47 GMT</pubDate>
+      <guid isPermaLink="false">2612.06686v1</guid>
+      <dc:creator>Matthew Kafker</dc:creator>
+      <dc:creator>Ryan A. Corbin</dc:creator>
+    </item>
     <item>
       <title>Energy-energy correlator as a probe of the vacuum-to-medium transition and parton mass scales in jet quenching</title>
       <link>http://arxiv.org/abs/2612.05846v1</link>
@@ -134,15 +220,6 @@
       <dc:creator>Miguel Ángel Escobedo</dc:creator>
     </item>
     <item>
-      <title>Gravitational angular response of a spin and topological matter through quantum optics and the magnetic field</title>
-      <link>http://arxiv.org/abs/2612.02086v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Han Zhao, Karyn Le Hur&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-01&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; cond-mat.mes-hall&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;A topological spin-1/2 can be realized in engineered quantum circuits through a radial magnetic field in correspondence with topological materials. We introduce a coupling to a cavity adding then quantum fluctuations effects in the longitudinal component of the magnetic field. We introduce relations showing why the result of those quantum fluctuations is topological and measurable through the induction of a radiative field in a resonant cavity when driving the spin state from north to south on the Bloch sphere and when applying an electric field on the lattice to measure the quantum Hall response. We find an interesting topological gravitational response in particular in the strong light-matter coupling limit linked to the cavity dynamics. The methodology can be applied to a spin array through applications in quantum energy, magneto-optic and magneto-electric relations.&lt;/p&gt;</description>
-      <pubDate>Tue, 01 Dec 2026 15:49:15 GMT</pubDate>
-      <guid isPermaLink="false">2612.02086v1</guid>
-      <dc:creator>Han Zhao</dc:creator>
-      <dc:creator>Karyn Le Hur</dc:creator>
-    </item>
-    <item>
       <title>Minijet imprints on QGP electromagnetic emission</title>
       <link>http://arxiv.org/abs/2612.01980v1</link>
       <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Soham Banerjee, Mayank Singh, Charles Gale, Sangyong Jeon, Daniel Pablos, Jean-François Paquet&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-01&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We study direct photon and dilepton production in a concurrent minijet-hydrodynamics framework. Minijets deposit energy and momentum into the quark-gluon plasma and modify its spacetime evolution, but their effect on the hadronic multiplicity and elliptic flow can largely be absorbed by retuning the shear viscosity and the normalization of the initial energy-momentum tensor. In contrast, electromagnetic probes are emitted throughout the evolution and remain directly sensitive to the underlying spacetime history. We find that the minijet-induced modification of the evolution produces measurable effects in both photon and dilepton observables.&lt;/p&gt;</description>
@@ -182,14 +259,6 @@
       <pubDate>Tue, 01 Dec 2026 05:37:53 GMT</pubDate>
       <guid isPermaLink="false">2612.01016v1</guid>
       <dc:creator>Akihiko Monnai</dc:creator>
-    </item>
-    <item>
-      <title>Collective modes of critical Fermi surfaces: transverse gauge fields and the Ising-nematic critical point</title>
-      <link>http://arxiv.org/abs/2612.00921v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Ipsita Mandal&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-01&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; cond-mat.str-el&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We study the collective modes of two-dimensional critical Fermi surfaces coupled to transverse gapless gauge fields, considering a single gauge field and the two gauge fields of the deconfined Mott and metal-metal transitions, and we revisit the Ising-nematic critical point. Using the quantum Boltzmann equation for the generalised distribution function, we include the transverse vertex on the entire Fermi surface and fix the normalisation and frequency dependence of the generalised Landau interaction. The kinetic equation becomes a tight-binding chain in angular-momentum space, whose exact mode condition separates the discrete modes from the particle-hole continuum. At long wavelengths, the chain confines all its eigenstates, which yields infinitely many linearly dispersing modes, namely the zero sound, a shear mode, and their overtones. The shear mode also exists at the Ising-nematic critical point, where earlier truncated analyses have missed it, and the collisional damping is much weaker than previously reported. The self-consistent gauge field expels the transverse current of the shear mode, but the shear mode of spinful spinons retains a spin current. The self-consistent order parameter makes the Ising-nematic modes depend on the direction of the momentum relative to the nematic axes. The discrete modes distinguish the points of the line of fixed points of the renormalisation-group flow. The Coulomb interaction converts the zero sound into a weakly damped plasmon, and thermal gauge fluctuations drive the modes into a hydrodynamic regime. The modes remain long-lived because forward scattering cancels in the kinetic equation.&lt;/p&gt;</description>
-      <pubDate>Tue, 01 Dec 2026 04:26:38 GMT</pubDate>
-      <guid isPermaLink="false">2612.00921v1</guid>
-      <dc:creator>Ipsita Mandal</dc:creator>
     </item>
     <item>
       <title>Imaging Confinement, Matter, and Spin: A Review of Applications of Energy Correlators in Nuclear Physics</title>
@@ -661,18 +730,6 @@
       <dc:creator>Su Houng Lee</dc:creator>
     </item>
     <item>
-      <title>Strangeness-to-entropy ratio across the QCD crossover</title>
-      <link>http://arxiv.org/abs/2611.22986v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Artemiy Lysenko, Mark I. Gorenstein, Marek Gazdzicki, Roman Poberezhniuk, Volodymyr Vovchenko&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-17&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We study the absolute open-strangeness density $n_{|S|}$ of strongly interacting matter at vanishing conserved-charge chemical potentials. Unlike the net-strangeness susceptibility $χ_2^S$, this quantity is not a derivative of the QCD partition function and requires a microscopic specification of the strangeness carriers. We use an equation of state that interpolates between an interacting hadron resonance gas and a quark-gluon plasma, with parameters fixed previously by lattice-QCD bulk thermodynamics. The ratio of $n_{|S|}$ to the entropy density $s$ follows the hadron-gas behavior below $T\simeq120$ MeV, rises above the ideal massless $2+1$-flavor limit of approximately $0.053$ across the crossover, and approaches this limit from above at high temperature. The same equation of state, minimally extended to finite $μ_S$, captures the temperature dependence of the lattice-QCD $χ_2^S$. For uncorrelated singly-strange Boltzmann particles, the strangeness fluctuation factor $F_S=χ_2^S/(n_{|S|}/T^3)$ equals unity. Within the constructed equation of state, it deviates from unity by less than $10\%$. This allows us to estimate $n_{|S|}/s$ from lattice-QCD data on $χ_2^S$ and $s$. The lattice-based estimate reaches a maximum of $n_{|S|}/s\simeq0.063$ at $T\simeq220$ MeV, followed by a $20\%$ decrease towards the high-temperature limit.&lt;/p&gt;</description>
-      <pubDate>Tue, 17 Nov 2026 16:03:43 GMT</pubDate>
-      <guid isPermaLink="false">2611.22986v1</guid>
-      <dc:creator>Artemiy Lysenko</dc:creator>
-      <dc:creator>Mark I. Gorenstein</dc:creator>
-      <dc:creator>Marek Gazdzicki</dc:creator>
-      <dc:creator>Roman Poberezhniuk</dc:creator>
-      <dc:creator>Volodymyr Vovchenko</dc:creator>
-    </item>
-    <item>
       <title>Isospin effects and symmetry energy in nuclear reactions</title>
       <link>http://arxiv.org/abs/2611.23355v1</link>
       <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Jerzy Łukasik&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-17&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-ex&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Isospin and the symmetry energy are linked within the symmetry term of the liquid-drop mass formula and within the corresponding term of the equation of state of asymmetric nuclear matter. The Pauli exclusion principle leads to a leading quadratic dependence of the kinetic part of the symmetry term of the nuclear binding-energy formula on the neutron-proton asymmetry (N-Z)/A. Charge symmetry ensures the same leading quadratic dependence for the potential part. Charge invariance further generalizes this dependence, to lowest order, from T$_3^2$ to T(T+1). The strength of the symmetry term, in contrast, is determined by the symmetry energy. At sub-saturation densities the symmetry energy can be constrained by nuclear-structure observables, such as neutron skin thicknesses, isovector collective modes and the related electric dipole polarizability, and excitation energies of isobaric analog states. It can also be constrained by reaction observables, such as charge exchange and elastic scattering cross sections, isoscaling and isospin diffusion. At supra-saturation densities, by contrast, the only means of studying asymmetric nuclear matter under laboratory conditions are relativistic heavy-ion collisions. These studies use differential observables such as neutron/proton flows and light isobar or $π^{-}/π^{+}$ ratios. Complementary information can be obtained from neutron star observations including gravitational waves. The latest measurements and analyses of the stiffness of the symmetry energy will be presented, together with the recent NA61/SHINE observation of an unexpectedly large isospin-symmetry violation in kaon production. Attention will also be paid to the challenges of measuring charged and neutral products of relativistic heavy-ion collisions in the context of the recent ASY-EOS II experiment at GSI and to the new detectors used in the setup.&lt;/p&gt;</description>
@@ -687,18 +744,6 @@
       <pubDate>Tue, 17 Nov 2026 08:42:19 GMT</pubDate>
       <guid isPermaLink="false">2611.20400v2</guid>
       <dc:creator>Guangyu Zheng</dc:creator>
-    </item>
-    <item>
-      <title>Open Heavy Flavor in Nuclear Collisions: From Lattice QCD to Observables</title>
-      <link>http://arxiv.org/abs/2611.21601v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Yu Fu, Steffen A. Bass, Tharun Krishna, Ralf Rapp, Weiyao Ke&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-16&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Heavy quarks serve as excellent probes of the Quark-Gluon-Plasma (QGP) produced in ultra-relativistic heavy-ion collisions. Here, we report on a comprehensive framework that transports charm quarks from their initial production through the QGP medium, hadronization, and the hadronic phase to final observables in experiments. For the transport through the QGP fireball, which is described by 2+1D relativistic viscous fluid dynamics, we employ an extended Langevin equation that combines elastic diffusion processes with medium-induced radiation, including interference effects. The charm-quark transport coefficients are derived from nonperturbative $T$-matrix interactions, which are constrained by lattice QCD and also produce an equation of state for the thermal medium which is consistent with the one employed in the hydrodynamic simulations. Pre-hadronic resonant states which emerge in the $T$-matrix near the QGP transition temperature naturally lead to a transition to hadronic degrees of freedom. This transition is realized in two different approaches: a coalescence model augmented with 4-momentum conservation and the resonance recombination model, both supplemented with fragmentation functions constrained by charm-hadron spectra in proton-proton collisions at the LHC and RHIC. The late-stage rescattering of charm hadrons is assessed with schematic heavy-light cross sections implemented into a hadronic transport model. We report results for the nuclear modification factors and elliptic flows of $D^0$ and $D_s^+$ mesons and $Λ_c^+$ baryons, together with the $D_s^+/D^0$ and $Λ_c^+/D^0$ yield ratios. The calculations are compared with measurements from the ALICE and CMS collaborations in Pb--Pb collisions at $\sqrt{s_{\NN}}=5$\,TeV and with STAR data in Au-Au collisions at $\sqrt{s_{\NN}}=200$\,GeV.&lt;/p&gt;</description>
-      <pubDate>Mon, 16 Nov 2026 18:58:35 GMT</pubDate>
-      <guid isPermaLink="false">2611.21601v1</guid>
-      <dc:creator>Yu Fu</dc:creator>
-      <dc:creator>Steffen A. Bass</dc:creator>
-      <dc:creator>Tharun Krishna</dc:creator>
-      <dc:creator>Ralf Rapp</dc:creator>
-      <dc:creator>Weiyao Ke</dc:creator>
     </item>
     <item>
       <title>Unraveling QCD dynamics via charm-tagged jets with ALICE at the LHC</title>
@@ -820,20 +865,6 @@
       <guid isPermaLink="false">2611.11347v1</guid>
       <dc:creator>Zhidong Yang</dc:creator>
       <dc:creator>Lie-Wen Chen</dc:creator>
-    </item>
-    <item>
-      <title>A universal probe of QCD spin physics from fragmentation energy correlator</title>
-      <link>http://arxiv.org/abs/2610.32715v2</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Qing-Hong Cao, Xiaohui Liu, Zhite Yu, C. -P. Yuan, Feng Yuan, Shu-Tao Zhang, Hua Xing Zhu&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-08&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We study the fragmentation energy correlator (FEC), which combines the nonperturbative fragmentation function with the infrared-safe energy correlator, as a new probe of the three-dimensional dynamics of QCD hadronization. We demonstrate, both theoretically and numerically, that FEC applies universally to inclusive hadron production in lepton-lepton, lepton-hadron, and hadron-hadron collisions, without requiring jet algorithms or simultaneous measurements of other heavy objects. Through the nontrivial transverse-spin dependence, FEC provides a sensitive probe of the chiral-symmetry-breaking scale in QCD via its variation with the energy-correlator scale.&lt;/p&gt;</description>
-      <pubDate>Sun, 08 Nov 2026 03:22:56 GMT</pubDate>
-      <guid isPermaLink="false">2610.32715v2</guid>
-      <dc:creator>Qing-Hong Cao</dc:creator>
-      <dc:creator>Xiaohui Liu</dc:creator>
-      <dc:creator>Zhite Yu</dc:creator>
-      <dc:creator>C. -P. Yuan</dc:creator>
-      <dc:creator>Feng Yuan</dc:creator>
-      <dc:creator>Shu-Tao Zhang</dc:creator>
-      <dc:creator>Hua Xing Zhu</dc:creator>
     </item>
     <item>
       <title>Probing the initial geometry and the onset of collectivity with anisotropic flow in light-ion collisions with ALICE at the LHC</title>
@@ -1080,34 +1111,6 @@
       <guid isPermaLink="false">2610.35331v1</guid>
       <dc:creator>Neelkamal Mallick</dc:creator>
       <dc:creator>Joonsuk Bae</dc:creator>
-    </item>
-    <item>
-      <title>Measurement of pseudorapidity distributions from Au+Au collisions with the STAR Event Plane Detector</title>
-      <link>http://arxiv.org/abs/2610.33365v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; The STAR Collaboration&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-10-23&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-ex&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The measurement of charged-particle pseudorapidity distributions using the STAR Event Plane Detector (EPD) in gold-gold collisions at center-of-mass energies per nucleon pair of $\sqrt{s_{\mathrm{NN}}} =$ 200, 54.4, 27, 19.6, 14.6, 11.5, 9.2, and 7.7 GeV is presented. Charged particles are detected by the EPD within the $2.14 &lt; |η| &lt; 5.09$ pseudorapidity interval. The number of charged particles passing through each EPD ring is extracted using convoluted Landau fits to the deposited energy spectra. To account for the detector's response to the primary particles, these measured EPD hit numbers are unfolded using response matrices determined via Monte Carlo simulations. The response matrix is calculated separately for each energy and centrality class using the UrQMD event generator embedded into the GEANT3 simulation for the STAR detector. The new STAR measurements are consistent with the previous PHOBOS results in the corresponding rapidity intervals at 19.6 and 200 GeV, while providing improved precision. In addition, the new data extend the energy coverage to 7.7--200 GeV across multiple centrality classes. This expanded dataset enables a more comprehensive test of the limiting fragmentation hypothesis from central to peripheral collisions. The measurements are also compared with theoretical model calculations, including UrQMD, HIJING, and AMPT, in order to investigate the underlying physics implications.&lt;/p&gt;</description>
-      <pubDate>Fri, 23 Oct 2026 23:24:12 GMT</pubDate>
-      <guid isPermaLink="false">2610.33365v1</guid>
-      <dc:creator>The STAR Collaboration</dc:creator>
-    </item>
-    <item>
-      <title>Muon Tridents at FASER and NA64$μ$: Motivation, Predictions, and Prospects for Precision Measurements</title>
-      <link>http://arxiv.org/abs/2610.33153v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Reinaldo Francener, Victor P. Goncalves, Felix Kling, Gabriel Rabelo-Soares&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-10-23&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The intense flux of high-energy muons produced in the far-forward region of $pp$ collisions at the LHC provides a unique opportunity to study rare electromagnetic interactions at TeV energies. In this work, we investigate the muon trident scattering in muon-nucleus interactions at the FASER experiment, which is expected to have recorded more than $10^5$ such events. The theoretical description of the process is reviewed and improved. Predictions for the total event rates and differential distributions expected during Run~3 of the LHC are presented, taking into account realistic detector acceptance and the main background contributions. The dependence of the predictions on the treatment of the nuclear form factors and the impact of higher-order QED effects such as Coulomb corrections are investigated. Our results indicate that the muon trident process can be measured for the first time at TeV energies using FASER's spectrometer, with a projected precision on the cross-section at the percent level. We also extended our analysis to the NA64$μ$ experiment and showed that, together with FASER, these experiments can probe the energy dependence of the muon trident cross-section over a broad unexplored energy range.&lt;/p&gt;</description>
-      <pubDate>Fri, 23 Oct 2026 18:00:00 GMT</pubDate>
-      <guid isPermaLink="false">2610.33153v1</guid>
-      <dc:creator>Reinaldo Francener</dc:creator>
-      <dc:creator>Victor P. Goncalves</dc:creator>
-      <dc:creator>Felix Kling</dc:creator>
-      <dc:creator>Gabriel Rabelo-Soares</dc:creator>
-    </item>
-    <item>
-      <title>Anisotropic flow measurements in OO and Ne-Ne collisions with ALICE</title>
-      <link>http://arxiv.org/abs/2610.32667v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Vojtěch Macháček, for the ALICE Collaboration&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-10-23&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-ex&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The LHC results have demonstrated that small collision systems can exhibit collective behavior reminiscent of that~observed in heavy-ion collisions, opening a new frontier for exploring the connection between nuclear structure and collective dynamics at ultra-relativistic energies. However, the interpretation of collectivity in small collision systems is limited by understanding the proton subnucleonic structure. The ${}^{16}$O and ${}^{20}$Ne collisions delivered by the LHC offer an opportunity to study the influence of nuclear geometry on anisotropic flow in systems where the nuclear structure is well-constrained. In this proceeding, measurements of the anisotropic flow of charged particles, $v_n$, in OO and Ne-Ne collisions involving up to eight-particle correlations are presented, using the multi-particle cumulant method. Furthermore, the first reconstruction of the probability distribution function of elliptic flow $P(v_2)$, and the first measurement of the ratio $v_3\{4\}/v_3\{2\}$ in light-ion collision systems are reported. These measurements provide deeper insight into the role of nuclear geometry-driven flow in light-ion collisions.&lt;/p&gt;</description>
-      <pubDate>Fri, 23 Oct 2026 14:09:52 GMT</pubDate>
-      <guid isPermaLink="false">2610.32667v1</guid>
-      <dc:creator>Vojtěch Macháček</dc:creator>
-      <dc:creator>for the ALICE Collaboration</dc:creator>
     </item>
   </channel>
 </rss>
