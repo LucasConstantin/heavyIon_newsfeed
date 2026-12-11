@@ -5,9 +5,58 @@
     <link>https://arxiv.org</link>
     <description>arXiv papers from search configuration: Heavy-Ion (100d)</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:16:21 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:17:23 GMT</lastBuildDate>
     <generator>rfeed v1.1.1</generator>
     <docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
+    <item>
+      <title>Soft-photon recoil and Coulomb corrections in lepton-pair production in ultraperipheral heavy-ion collisions</title>
+      <link>http://arxiv.org/abs/2612.15293v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Xinbai Li, Zebo Tang, Xin Wu, Wangmei Zha&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-09&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;In ultraperipheral heavy-ion collisions, dilepton azimuthal asymmetries are dominated by initial-photon linear polarization at low pair transverse momentum and by final-state soft-photon recoil well above the coherent scale $1/R_A$. Photon-energy loss also reduces the single-track acceptance. However, the Sudakov convolutions used here fix the pre-radiation pair mass and rapidity, missing this loss; their two-dimensional form can violate the bound $|A_n|\le2$. We incorporate final-state radiation (FSR) via the universal massive soft-photon current and higher-order (HO) screened Coulomb corrections into multidimensional Monte Carlo integration for LHC Pb+Pb muon-pair and RHIC Au+Au electron-positron production. Experimental selections are applied to the reconstructed post-radiation lepton four-momenta. In the ATLAS $0n0n$ acoplanarity tail ($0.004&lt;α&lt;0.020$), Coulomb corrections suppress the cross section by 11%-19%, and the FSR calculation describes the data better than the Sudakov prediction, which overestimates the measurement. Photon energy loss lowers lepton momenta and reduces fiducial cross sections across mass-resolved rapidity spectra. For RHIC electron-positron pairs, photon recoil flips $A_2$ from negative to positive. In the radiation-dominated region, the azimuthal harmonics $A_2$ and $A_4$ from the FSR calculation remain substantially smaller than the Sudakov predictions and closer in magnitude to the STAR preliminary results. This framework disentangles production-stage strong-field Coulomb suppression from angular correlations induced by radiative recoil and establishes a QED baseline for heavy-ion dilepton production.&lt;/p&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 16:53:23 GMT</pubDate>
+      <guid isPermaLink="false">2612.15293v1</guid>
+      <dc:creator>Xinbai Li</dc:creator>
+      <dc:creator>Zebo Tang</dc:creator>
+      <dc:creator>Xin Wu</dc:creator>
+      <dc:creator>Wangmei Zha</dc:creator>
+    </item>
+    <item>
+      <title>Analytical study on uncharged non-conformal relativistic fluid in an external electromagnetic field</title>
+      <link>http://arxiv.org/abs/2612.14708v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Chao Wu, Tingqing Zhou, Zihao Wang&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-09&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We propose a complete analytical model of electrically neutral and non-conformal relativistic fluid in general dimensions under the influence of an external electromagnetic field. The model is built within the framework of fluid/gravity correspondence and the bulk geometry is the dimensionally reduced compactified AdS black hole with a manually introduced probe vector field. We derive exact analytical results for all second order transport coefficients related to the external electromagnetic field. The results are presented for general dimensions and exhibit a novel analytical structure.&lt;/p&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 10:09:36 GMT</pubDate>
+      <guid isPermaLink="false">2612.14708v1</guid>
+      <dc:creator>Chao Wu</dc:creator>
+      <dc:creator>Tingqing Zhou</dc:creator>
+      <dc:creator>Zihao Wang</dc:creator>
+    </item>
+    <item>
+      <title>Spin polarization and tensor alignment of spin-$3/2$ baryons in relativistic heavy-ion collisions</title>
+      <link>http://arxiv.org/abs/2612.14565v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Durgesh Bhatt, Anowar Shaikh, Sadhana Dash&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-09&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Spin polarization and tensor alignment of spin-$3/2$ baryons can provide complementary information on rotational motion, anisotropic expansion and spin correlations in relativistic heavy-ion collisions. Using the helicity formalism, we relate the irreducible polarization moments of the spin-$3/2$ density matrix to experimentally accessible decay angular distributions. For parity-conserving two-body decays into a spin-$1/2$ baryon and a pseudoscalar meson, the full angular distribution probes all five independent quadrupole components when the daughter spin is unobserved. While the quadrupole contribution is independent of the decay helicity asymmetry, sensitivity to vector and octupole moments requires a nonzero helicity asymmetry or additional daughter-spin information. We investigate how finite event-plane resolution mixes the Cartesian components of the quadrupole polarization tensor. Under the assumptions of equal transverse diagonal quadrupole components and symmetric, factorized event-plane errors, we obtain the scalar event-plane resolution correction for spin-$3/2$ baryons. Using $Λ(1520)\rightarrow pK^-$ as an illustrative decay channel, we numerically test the polar angular distribution and the corresponding event-plane resolution correction for axially symmetric spin states. Comparison with spin-1 vector mesons illustrates the common rank-two origin of the event-plane resolution correction. We develop a phenomenological model for $Λ(1520)$ spin alignment incorporating thermal vorticity, hydrodynamic shear and anisotropic chromodynamic field fluctuations. In the weak-coupling limit of the adopted spin-density-matrix ansatz, the rotational contribution to quadrupole polarization is quadratic in thermal vorticity, whereas the effective shear contribution is linear in the shear tensor.&lt;/p&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 08:35:33 GMT</pubDate>
+      <guid isPermaLink="false">2612.14565v1</guid>
+      <dc:creator>Durgesh Bhatt</dc:creator>
+      <dc:creator>Anowar Shaikh</dc:creator>
+      <dc:creator>Sadhana Dash</dc:creator>
+    </item>
+    <item>
+      <title>Heavy-flavor hadrons in fluctuating radial flow</title>
+      <link>http://arxiv.org/abs/2612.14357v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Lipei Du, Jiaxing Zhao, Shuzhe Shi&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-09&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Event-by-event fluctuations of radial flow tilt the transverse-momentum spectra of hadrons. ATLAS and ALICE have measured this response, $v_0(p_T)$, for light hadrons. Heavy quarks are produced before the medium forms and only partially equilibrate with it, so the response of charm hadrons would probe how strongly heavy quarks couple to the medium. A previous calculation correlated the charm-quark spectrum with the mean transverse momentum of the same charm quarks. In a measurement, with fewer than one reconstructed charm hadron per event on average, a reference built from the charm hadrons is either dominated by self-correlations or limited to rare events with two or more hadrons. We propose instead the mean transverse momentum of charged particles, as in the light-hadron measurements. The correlation then directly measures how charm follows the fluctuating bulk, every event with one reconstructed charm hadron contributes, and charm and light hadrons can be measured against a common charged-hadron reference. In an event-by-event charm transport calculation for Pb+Pb collisions at $\sqrt{s_{NN}}=5.02$ TeV, the charm response extends the light-hadron mass ordering at low transverse momentum. At higher momentum it turns over at a lower kinetic energy than for light hadrons, consistent with the incomplete coupling of charm to the medium. The correlation between the mean momentum of charm hadrons in a momentum window and the bulk changes sign as the window moves up: charm moves with the bulk flow at low momentum but against it for windows starting at higher momentum. The momentum at which this happens probes how the coupling of charm to the medium depends on momentum.&lt;/p&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 05:17:48 GMT</pubDate>
+      <guid isPermaLink="false">2612.14357v1</guid>
+      <dc:creator>Lipei Du</dc:creator>
+      <dc:creator>Jiaxing Zhao</dc:creator>
+      <dc:creator>Shuzhe Shi</dc:creator>
+    </item>
+    <item>
+      <title>Electromagnetic probes from jet-medium interactions in heavy-ion collisions</title>
+      <link>http://arxiv.org/abs/2612.14079v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Gojko Vujanovic&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-08&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Modern simulations of relativistic heavy-ion collisions describe the nuclear medium using a multi-stage approach. Photons produced from jet-medium interactions can be used to constrain flavor hydrodynamization, thus exposing the dynamics of quark occupation number as the medium transitions from early-time Glasma to the viscous QGP fluid. A comprehensive calculation of electromagnetic radiation from jet-medium interactions at $O(e^2 g^2_s)$ and at next-to-leading twist, incorporating both Glauber gluon and Glauber quark scatterings with the nuclear medium, is proposed to study flavor hydrodynamization. Photon production from underexplored jet-medium transport coefficients associated with Glauber quark interactions is also presented. Thus, the necessary groundwork is in place to enable a new Monte Carlo event generator called JETSMITH (Jet and Electromagnetic Tomography in Strongly interacting Medium Inferred Through Higher-twist), to study jets in nuclear matter. First results of JETSMITH in the vacuum are also presented.&lt;/p&gt;</description>
+      <pubDate>Tue, 08 Dec 2026 23:19:15 GMT</pubDate>
+      <guid isPermaLink="false">2612.14079v1</guid>
+      <dc:creator>Gojko Vujanovic</dc:creator>
+    </item>
     <item>
       <title>Analytic solution for non-relativistic freezing-out gas</title>
       <link>http://arxiv.org/abs/2612.13620v1</link>
@@ -949,15 +998,6 @@
       <dc:creator>Hongxi Xing</dc:creator>
     </item>
     <item>
-      <title>1+1 dimensional relativistic viscous magnetohydrodynamics with self-consistent longitudinal acceleration</title>
-      <link>http://arxiv.org/abs/2611.30831v2</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Shuoyan Liu, Ze-Fang Jiang&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-27&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We study 1+1 dimensional relativistic viscous magnetohydrodynamics (MHD) with self-consistent longitudinal acceleration in a transverse magnetic field. Energy-momentum conservation and shear relaxation equations for fluid temperature, fluid rapidity $Ω(τ,η_s)$, and shear stress under the conformal equation of state (EoS) $\varepsilon=3p$ are solved. Extending boost-invariant ($Ω=η_s$) and prescribed ($Ω=(1+λ^*)η_s$) flows, first-order (Navier--Stokes) perturbative analytical solutions are first derived, and second-order (Israel--Stewart-type) nonlinear numerical solutions are compared with prescribed flow under identical initial conditions. Longitudinal pressure gradient from initial temperature curvature $χ$ changes rapidity slope and expansion work, giving a different cooling rate of fluid temperature. Under power-law magnetic field $B(τ)\proptoτ^{-a}$ at reference parameters, our numerical results show that central temperature difference between the two flows comes mainly from shear viscosity rather than magnetic stress, and equal-temperature ratio $χ/λ^*$ depends on proper time $τ$ and initial shear stress. At $χ=λ^*=0.03$, prescribed flow carries a non-zero momentum residual, while maximum relative difference of central fluid temperature during $τ=0.6$--$6$~fm/$c$ is found to be only $0.18\%$. Due to inverse rapidity slope $(\partial_{η_s}Ω)^{-1}$, entropy per unit fluid rapidity $dS/dΩ$ still shows non-zero difference at equal central temperatures. In the ideal MHD (flux-freezing) limit, direct magnetic work in fluid energy equation cancels out, with magnetic pressure and magnetic inertia retained in longitudinal momentum equation.&lt;/p&gt;</description>
-      <pubDate>Fri, 27 Nov 2026 05:30:33 GMT</pubDate>
-      <guid isPermaLink="false">2611.30831v2</guid>
-      <dc:creator>Shuoyan Liu</dc:creator>
-      <dc:creator>Ze-Fang Jiang</dc:creator>
-    </item>
-    <item>
       <title>Factorization of diffractive photoproduction</title>
       <link>http://arxiv.org/abs/2611.36909v1</link>
       <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Anna Ferdinand, Stella T. Schindler, Iain W. Stewart&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-27&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We use effective field theory techniques to factorize the forward scattering dynamics in diffractive photoproduction. Here the photon is on-shell with invariant mass $Q^2=0$, unlike diffractive deep inelastic scattering (dDIS) where $Q^2\gg Λ_{\rm QCD}^2$. We show that the forward hadronic matrix element (beam function) in inclusive diffractive photoproduction is the same universal function appearing in dDIS and diffractive proton-proton scattering. This implies that these processes have identical rapidity evolution, which occurs at the amplitude level. This factorization is applicable to ongoing studies at the LHC, such as in ultraperipheral heavy-ion collisions, as well as for planned measurements at the upcoming Electron-Ion Collider.&lt;/p&gt;</description>
@@ -1550,16 +1590,6 @@
       <pubDate>Wed, 28 Oct 2026 09:47:57 GMT</pubDate>
       <guid isPermaLink="false">2610.38549v1</guid>
       <dc:creator>Giorgio Alberto Lucia</dc:creator>
-    </item>
-    <item>
-      <title>Testing thermal equilibrium in heavy-ion collisions with electric-charge fluctuations</title>
-      <link>http://arxiv.org/abs/2610.37829v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Peter Christiansen&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-10-27&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Relativistic heavy-ion collisions exhibit several phenomena commonly associated with the formation of a thermalized quark--gluon plasma. However, the observation of similar phenomena in small systems, and their non-thermal microscopic descriptions there, raises questions about this assumption.
-  Recent continuum-extrapolated lattice-QCD calculations of the second- and fourth-order electric-charge susceptibilities, $χ_{2}^{ΔQ}$ and $χ_{4}^{ΔQ}$, reveal a striking tension with hadron-resonance-gas expectations, particularly for $χ_{4}^{ΔQ}$. As the ratio $χ_{4}^{ΔQ}/χ_{2}^{ΔQ}$ is experimentally measurable with net-charge cumulants, this opens up completely new ways to test whether thermal QCD applies in central heavy-ion collisions. However, achieving a measurement that can be interpreted with high precision requires further work on both the phenomenological and experimental sides.
-  Here, the focus is on an experimental counterpart to recent phenomenological work on the $D$-measure of net-charge fluctuations: how restricted detector acceptance in rapidity and transverse momentum can be controlled experimentally. We demonstrate this for the second-order net-charge cumulant, $κ_2(ΔQ)$, by rewriting it in terms of the charge balance function and the charged-particle rapidity density. Both are event-averaged observables for which experimental efficiency corrections and extrapolations into unmeasured kinematic regions can be studied systematically. This provides a complementary experimental route for connecting measurements of $D = 4κ_2(ΔQ)/\langle N_{ch} \rangle$ to theory and a possible starting point for extending the same strategy to the fourth-order cumulant.&lt;/p&gt;</description>
-      <pubDate>Tue, 27 Oct 2026 18:42:59 GMT</pubDate>
-      <guid isPermaLink="false">2610.37829v1</guid>
-      <dc:creator>Peter Christiansen</dc:creator>
     </item>
   </channel>
 </rss>
