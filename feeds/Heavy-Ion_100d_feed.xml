@@ -5,9 +5,85 @@
     <link>https://arxiv.org</link>
     <description>arXiv papers from search configuration: Heavy-Ion (100d)</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 00:17:23 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:17:08 GMT</lastBuildDate>
     <generator>rfeed v1.1.1</generator>
     <docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
+    <item>
+      <title>New interactions of high-energy cosmic neutrinos: From the Hubble scale to Earth</title>
+      <link>http://arxiv.org/abs/2612.17079v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Mauricio Bustamante, Maria Petropavlova, Sudipta Das, Sanjib Kumar Agarwalla&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-10&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;High-energy astrophysical neutrinos reach the Earth with TeV-PeV energies after trips of up to gigaparsecs, over which the effects of new neutrino interactions can build up. A new mediator acts on these neutrinos through the potential of ordinary matter, through its decays and those of neutrinos, and through collisions with relic neutrinos. Since these effects depend on where they occur, we transport the neutrinos, for the first time, through extragalactic space, the Milky Way, past the Sun, and through the Earth, with all three processes together. We do so for mediator masses from $10^{-30}$~eV to 1~GeV, in three classes of models: the lepton-number symmetries $L_e - L_μ$ and $L_e - L_τ$, a dark portal, and secret neutrino interactions. We compare our predictions with the flavor composition and spectrum measured by IceCube to find limits on these models that are up to 10 orders of magnitude weaker than previous ones, which did not compute the full transport. Future telescopes could strengthen them by factors of 2-70, but will not alter this conclusion.&lt;/p&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 16:51:34 GMT</pubDate>
+      <guid isPermaLink="false">2612.17079v1</guid>
+      <dc:creator>Mauricio Bustamante</dc:creator>
+      <dc:creator>Maria Petropavlova</dc:creator>
+      <dc:creator>Sudipta Das</dc:creator>
+      <dc:creator>Sanjib Kumar Agarwalla</dc:creator>
+    </item>
+    <item>
+      <title>Emergent Axion Response in Topological Insulators at Finite Temperature and Chemical Potential</title>
+      <link>http://arxiv.org/abs/2612.16659v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Claudio Corianò, Rajesh R. Parwani&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-10&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; cond-mat.mes-hall&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We analyze the finite-temperature and finite-chemical-potential electromagnetic response of three-dimensional topological and magnetic axion insulators with complex bulk Dirac mass. Away from neutrality, a local unitary symmetry removes all higher Landau levels from the $θ$-odd static Středa response at arbitrary $(T, μ)$ and depth profile $m_5(z)$, while time reversal eliminates the $θ$-even derivative as $B_z \to 0$. At zero temperature, we obtain a branch-free arctangent law above the bulk gap and predict a gate-induced sign reversal inside $|m_5| &lt; |μ| &lt; |m|$ isolating the bulk-continuum offset $-ε/(2π)$. We also derive the exact $(3+1)$-dimensional half-space optical Hall conductivity, recovering gapped static--optical equality, and outline the resulting theoretical signatures and conceptual probes across static charging, magneto-optics, finite-thickness caps, and dynamical axion responses.&lt;/p&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 12:35:32 GMT</pubDate>
+      <guid isPermaLink="false">2612.16659v1</guid>
+      <dc:creator>Claudio Corianò</dc:creator>
+      <dc:creator>Rajesh R. Parwani</dc:creator>
+    </item>
+    <item>
+      <title>Detector-Aware Feature-Set-Embedding Attention Networks for Particle Identification in ALICE Run 3 Pb-Pb Collisions</title>
+      <link>http://arxiv.org/abs/2612.16384v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Robert Forynski for the ALICE Collaboration&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-10&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-ex&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Accurate particle identification (PID) is fundamental to the ALICE physics programme, which studies the quark-gluon plasma produced in ultrarelativistic heavy-ion collisions. A simplified Bayesian baseline, which combines TPC and TOF $n_σ$ likelihoods with fixed priors, degrades sharply on tracks with incomplete detector information, a common situation in Run 3. We present a detector-aware neural network coupling Feature Set Embedding with group-wise multi-head self-attention: each PID sub-detector is a token, masked when absent, and decision boundaries are learned conditioned on the available detector configuration. Trained on Monte Carlo Run 3 Pb-Pb data at $\sqrt{s_{\mathrm{NN}}}$ = 5.36 TeV to classify pions, kaons, protons and electrons, the model reaches 95.2% accuracy and 0.986 macro-averaged Area Under the ROC Curve (AUC) on quality-selected tracks, with per-species purities of 0.83-0.96. It improves the F1-score over the simplified Bayesian baseline for all species and remains accurate on TPC-only tracks, where the baseline is least reliable. Exported to the Open Neural Network Exchange (ONNX) format, the model is deployable within the ALICE analysis software for large-scale grid inference. The inclusive TPC and TOF responses in real Run 3 Pb-Pb data are shown for context; a check of the network-classified species against the expected bands is planned.&lt;/p&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 09:08:32 GMT</pubDate>
+      <guid isPermaLink="false">2612.16384v1</guid>
+      <dc:creator>Robert Forynski for the ALICE Collaboration</dc:creator>
+    </item>
+    <item>
+      <title>Sampling correlated nucleons in $^{16}$O with flow matching generative model</title>
+      <link>http://arxiv.org/abs/2612.16201v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Jia-Nan Lu, Yu-Jing Huang, Long-Gang Pang, Kai Zhou&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-10&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Correlated nucleon configurations are needed to describe the fluctuating geometry of nuclear collisions. Generative models have demonstrated potential in accelerating Monte Carlo sampling for physical simulations, yet their capability to handle strongly correlated point cloud data, such as atomic nuclei structures, remains unclear, which directly affects their reliability in nuclear physics simulations. Taking the oxygen-16 nucleus as an example, this paper systematically evaluates the performance of generative models-including normalizing flows, diffusion models, and flow matching(FM)-in learning nuclear structures. To construct suitable training data, we developed a Monte Carlo sampler that extracts and reproduces the two- and three-body correlation structures of VMC-based ab initio configurations. By analyzing the single-nucleon distributions, two-nucleon relative-distance densities, and three-nucleon midpoint densities, we find that conventional models face difficulties in precisely reproducing short-range correlations among nucleons. In contrast, Transformer-based flow-matching models are able to effectively capture the underlying patterns of nucleon correlations. The study indicates that the choice of neural network architecture is crucial: the attention mechanism in Transformers provides a key pathway for modeling two-body and three-body correlations. Using the optimized generative model, we achieved a sampling speed improvement of approximately 32 times for nucleon positions. This offers a more efficient solution for Monte Carlo simulations of high-energy nuclear collisions and holds promise for advancing subsequent Bayesian analysis and refined quantitative estimation.&lt;/p&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 06:19:10 GMT</pubDate>
+      <guid isPermaLink="false">2612.16201v1</guid>
+      <dc:creator>Jia-Nan Lu</dc:creator>
+      <dc:creator>Yu-Jing Huang</dc:creator>
+      <dc:creator>Long-Gang Pang</dc:creator>
+      <dc:creator>Kai Zhou</dc:creator>
+    </item>
+    <item>
+      <title>Analytical study on uncharged non-conformal relativistic fluid in an external electromagnetic field</title>
+      <link>http://arxiv.org/abs/2612.14708v2</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Chao Wu, Tingqing Zhou, Zihao Wang&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-10&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We propose a complete analytical model of electrically neutral and non-conformal relativistic fluid in general dimensions under the influence of an external electromagnetic field. The model is built within the framework of fluid/gravity correspondence and the bulk geometry is the dimensionally reduced compactified AdS black hole with a manually introduced probe vector field. We derive exact analytical results for all second order transport coefficients related to the external electromagnetic field. The results are presented for general dimensions and exhibit a novel analytical structure.&lt;/p&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 04:33:31 GMT</pubDate>
+      <guid isPermaLink="false">2612.14708v2</guid>
+      <dc:creator>Chao Wu</dc:creator>
+      <dc:creator>Tingqing Zhou</dc:creator>
+      <dc:creator>Zihao Wang</dc:creator>
+    </item>
+    <item>
+      <title>Drell-Yan production at high transverse momentum in $p$-$A$ at Next-to-Leading Twist</title>
+      <link>http://arxiv.org/abs/2612.16020v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Ritoban Datta, Robert Dolan, Eric Kolbusz, Ismail Soudi, Chathuranga Sirimanna, Abhijit Majumder, Syed Afrid Jahan, Syed Faraz Mohd Mehdi, J. Akash Raj&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-10&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We calculate general expressions for Drell-Yan production at Next-to-Leading Order (NLO) and nuclear enhanced Next-to-Leading Twist, applied to the case of $p$-$p$ and $p$-$A$ collisions. Unlike prior attempts, we focus on the hard sector, where the transverse momentum of the dilepton ($q_\perp$) is of the order of the mass of the pair ($Q$): $Λ_{QCD} \ll q_\perp \sim Q$. The entire set of diagrams, including some that have been neglected in prior analyses, is studied. The incoming hard partons undergo soft rescattering off gluons or quarks in a nucleon, prior to the hard interaction in another nucleon, that leads to the formation of the high $q_\perp$ dilepton pair. In the high energy limit, the largest corrections from scattering emanate from diagrams where the scattered gluon has an $x\ll 0.1$. We demonstrate that there are only 24 leading diagrams where the $x$ of the soft parton can become very small. Evaluating these, and combining with known resummed results at low $q_\perp \ll Q$ (using the Collins-Soper-Sterman prescription), we calculate the entire $q_\perp$ differential cross section, as well as $R_{pA}$, the $A$-scaled ratio of the $p$-$A$ to the $p$-$p$ cross section. The existence of these 2 different functional forms at low and high $q_\perp$ is shown to yield the non-monotonic structure in $R_{pA}$.&lt;/p&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 03:00:56 GMT</pubDate>
+      <guid isPermaLink="false">2612.16020v1</guid>
+      <dc:creator>Ritoban Datta</dc:creator>
+      <dc:creator>Robert Dolan</dc:creator>
+      <dc:creator>Eric Kolbusz</dc:creator>
+      <dc:creator>Ismail Soudi</dc:creator>
+      <dc:creator>Chathuranga Sirimanna</dc:creator>
+      <dc:creator>Abhijit Majumder</dc:creator>
+      <dc:creator>Syed Afrid Jahan</dc:creator>
+      <dc:creator>Syed Faraz Mohd Mehdi</dc:creator>
+      <dc:creator>J. Akash Raj</dc:creator>
+    </item>
+    <item>
+      <title>Physics-informed calibration of the heavy-quarkonium potentials and a matched classical-quantum neural benchmark for the radial Schrödinger problem</title>
+      <link>http://arxiv.org/abs/2612.16017v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Tariq Mahmooda, Alfredo Raya, Hassab Alla M. A. Mahmoudc, Aftab Ahmad&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-10&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We calibrate 3 central q-qbar potentials and a Breit-Fermi spin-dependent extension against the c-cbar and b-bbar levels that lie below the open-flavor thresholds, using a differentiable finite-difference eigensolver whose parameter gradients follow from the Hellmann-Feynman theorem. We fit 9 spin-averaged levels jointly, determine the theory uncertainty from the condition χ^2/dof=1 and measure predictivity with leave-one-out cross-validation. A Cornell potential with flavor-dependent parameters requires a theory uncertainty of 8.4MeV; a flavor-universal potential with a one-loop running coupling frozen at α_{eff}\simeq0.60 requires 10.1MeV with one parameter fewer, and explains why the effective Coulomb strength fitted separately to charmonium exceeds that of bottomonium. A universal Cornell potential needs 13.5MeV. The spin-dependent model describes 8 charmonium and 14 bottomonium states with residuals of 6MeV. Observables excluded from every fit discriminate between models: the ratio Γ_{ee}(2S)/Γ_{ee}(1S) of charmonium is reproduced within 1% by the running-coupling potential, bottomonium E1 widths with J=1,2 agree with experiment while the two J=0 widths become too large, and the ψ(2S)\toγχ_{cJ} widths are overestimated by factors of 1.2 to 2.2. On the same Hamiltonians we compare, without any supervision by reference solutions, a classical physics-informed neural network with a 4-qubit parameterized quantum circuit with data re-uploading, trained by the variational principle for the 1S, 2S and 1P states with 5 random seeds each. Both reach energy errors of 10keV for the ground states; the circuit, with 20 times fewer parameters, is more robust for the 2S state and less accurate in the tail of the 1P state. Finally, we show why a potential calibrated on charmonium and bottomonium gives an unreliable description of the top-pair threshold.&lt;/p&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 02:45:43 GMT</pubDate>
+      <guid isPermaLink="false">2612.16017v1</guid>
+      <dc:creator>Tariq Mahmooda</dc:creator>
+      <dc:creator>Alfredo Raya</dc:creator>
+      <dc:creator>Hassab Alla M. A. Mahmoudc</dc:creator>
+      <dc:creator>Aftab Ahmad</dc:creator>
+    </item>
     <item>
       <title>Soft-photon recoil and Coulomb corrections in lepton-pair production in ultraperipheral heavy-ion collisions</title>
       <link>http://arxiv.org/abs/2612.15293v1</link>
@@ -18,16 +94,6 @@
       <dc:creator>Zebo Tang</dc:creator>
       <dc:creator>Xin Wu</dc:creator>
       <dc:creator>Wangmei Zha</dc:creator>
-    </item>
-    <item>
-      <title>Analytical study on uncharged non-conformal relativistic fluid in an external electromagnetic field</title>
-      <link>http://arxiv.org/abs/2612.14708v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Chao Wu, Tingqing Zhou, Zihao Wang&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-09&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We propose a complete analytical model of electrically neutral and non-conformal relativistic fluid in general dimensions under the influence of an external electromagnetic field. The model is built within the framework of fluid/gravity correspondence and the bulk geometry is the dimensionally reduced compactified AdS black hole with a manually introduced probe vector field. We derive exact analytical results for all second order transport coefficients related to the external electromagnetic field. The results are presented for general dimensions and exhibit a novel analytical structure.&lt;/p&gt;</description>
-      <pubDate>Wed, 09 Dec 2026 10:09:36 GMT</pubDate>
-      <guid isPermaLink="false">2612.14708v1</guid>
-      <dc:creator>Chao Wu</dc:creator>
-      <dc:creator>Tingqing Zhou</dc:creator>
-      <dc:creator>Zihao Wang</dc:creator>
     </item>
     <item>
       <title>Spin polarization and tensor alignment of spin-$3/2$ baryons in relativistic heavy-ion collisions</title>
@@ -570,15 +636,6 @@
       <dc:creator>Silvia Masciocchi</dc:creator>
     </item>
     <item>
-      <title>Revisiting finite-size effects on heavy quarkonium dissociation</title>
-      <link>http://arxiv.org/abs/2612.10272v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Yu-Xin Xiao, He-Xia Zhang&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-07&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We revisit finite-size effects on heavy quarkonium dissociation in the quark-gluon plasma by focusing on the medium response rather than imposing spatial confinement on quarkonium states. Finite-size effects are incorporated through an infrared momentum cutoff in the thermal loop integrals of the hard-thermal-loop gluon self-energies within the real-time formalism. The resulting resummed gluon propagators and dielectric permittivity are used to construct a size-dependent complex heavy-quark potential, incorporating both perturbative Coulombic and nonperturbative string contributions. We find that both the Debye screening and Landau damping mass scales decrease as the system size decreases, with the former exhibiting a stronger suppression. These finite-size modifications shift the real part of the potential upward and enhance the magnitude of its imaginary part. By solving the Schrödinger equation with the full complex potential, we extract the binding energies and thermal widths of $J/ψ$ and $Υ(1S)$ from their complex eigenenergies. Both quantities increase as the system size decreases, but the binding energies exhibit a more pronounced increase. Consequently, the dissociation temperatures increase as the system size decreases, indicating enhanced thermal stability of heavy quarkonia in smaller systems. This trend is opposite to that reported in a previous study employing hard-wall confinement, highlighting the need for a more comprehensive understanding of finite-size effects on quarkonium dissociation.&lt;/p&gt;</description>
-      <pubDate>Mon, 07 Dec 2026 03:40:46 GMT</pubDate>
-      <guid isPermaLink="false">2612.10272v1</guid>
-      <dc:creator>Yu-Xin Xiao</dc:creator>
-      <dc:creator>He-Xia Zhang</dc:creator>
-    </item>
-    <item>
       <title>Bayesian constraints on baryon stopping and quark deconfinement from net-proton fluctuations</title>
       <link>http://arxiv.org/abs/2612.10170v1</link>
       <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Oleh Savchuk, Oleksandr Stashko&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-07&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Net-proton cumulant ratios measured in the RHIC Beam Energy Scan are widely studied as probes of the QCD critical point. Here we quantify how much of their collision-energy dependence arises from the initial stopping of baryon number and whether the data constrain a crossover from baryon stopping to quark stopping near the onset of deconfinement. The crossover energy $E_t$, crossover width $w$, hadron mobility $a_{11}$, local baryon-pair conservation strength $r_p$, and pair scaled variance $ω[\bar{B}]$ are inferred simultaneously from the scaled variance $ω$, skewness $Sσ$, and kurtosis $κσ^2$ of 0-5% central Au+Au collisions ($\sqrt{s_{NN}} = 7.7$-200 GeV) reported by the STAR Collaboration. Pure baryon stopping is strongly disfavored. By contrast, the five-parameter crossover model and the three-parameter model of quark stopping with recombination across the full scan have nearly equal Bayesian evidence, with a log Bayes factor $\ln B = +0.3$ under independent uncertainties. Incorporating statistical correlations among the cumulant ratios via a new model-closed multinomial covariance method yields $\ln B = -0.4$. If a crossover occurs within the scan, it is restricted to low collision energies, $E_t = 9.7^{+1.3}_{-1.2}$ GeV, well below the 14-20 GeV range previously assumed. The data also tightly constrain the hadron mobility to $a_{11} = 0.58 \pm 0.02$ and favor sub-Poissonian pair-multiplicity fluctuations, $ω[\bar{B}] = 0.50^{+0.21}_{-0.22}$, consistent with canonical expectations for both hadronic and quark degrees of freedom.&lt;/p&gt;</description>
@@ -658,15 +715,6 @@
       <pubDate>Fri, 04 Dec 2026 18:47:18 GMT</pubDate>
       <guid isPermaLink="false">2612.07954v1</guid>
       <dc:creator>Alexei Prokudin</dc:creator>
-    </item>
-    <item>
-      <title>Lattice $φ^4$ theory from neural networks</title>
-      <link>http://arxiv.org/abs/2612.07855v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Vishnu Jejjala, Brandon Robinson&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-04&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We present the first numerical realization of periodic lattice $φ^4$ theory in neural network field theory, sampling the full Boltzmann measure in parameter space. In two dimensions, we build fields from fixed spatial patterns with random weights drawn according to the field energy, and prove that every one-to-one linear representation of the interacting theory requires statistically dependent weights. In four dimensions at $z=3$, where the characteristic field length is one-third of the box width, independent cosine waves sampled from the target spectrum reproduce the propagator exactly, yet give the box average a fourth moment above the Gaussian value at the same variance, while the interacting theory requires it to lie at or below that value. Changing the mix of wavelengths can correct this fourth moment, but still misses a correlation between the box average and the imbalance of upward and downward fluctuations around it. On the smallest lattice, the longest waves tend to be weaker when the box average is farther from zero, and matching the measured strength of this link requires about $70$ cosine waves per field. A second measurement on the same lattice gives extra weight to large box averages by raising each average to the fourth power, and matching it allows at most about $20$ waves per field, so no single wave count fits both measurements. Across four lattice sizes at matched $z=3$, the estimated upper limit from the fourth moment ranges from $28$ to $31$ for independent neurons drawn from a common distribution and from $21$ to $23$ for cosine waves. These limits grow only logarithmically with lattice refinement if the interaction weakens as predicted by perturbation theory.&lt;/p&gt;</description>
-      <pubDate>Fri, 04 Dec 2026 17:34:05 GMT</pubDate>
-      <guid isPermaLink="false">2612.07855v1</guid>
-      <dc:creator>Vishnu Jejjala</dc:creator>
-      <dc:creator>Brandon Robinson</dc:creator>
     </item>
     <item>
       <title>Causality of jets coupled to relativistic viscous hydrodynamic simulations</title>
@@ -1139,34 +1187,6 @@
       <dc:creator>Nicolas Strangmann</dc:creator>
     </item>
     <item>
-      <title>Introducing Parton-Level Fluctuations in the TRENTo-Sea Model</title>
-      <link>http://arxiv.org/abs/2611.33662v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Jacob Reinach, Andreas Kirchner&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-25&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;A variety of experimental and theoretical data suggest that initial condition models for heavy-ion collisions contain a degree of sub-nucleonic fluctuations. While current models fit the number and size of these fluctuations to data, we use nuclear parton distribution functions to constrain sub-nucleonic structure and fluctuations in TRENTo-Sea, an extension of TRENTo. Sampling the momentum fraction distributions of quarks and gluons in heavy ions, we use perturbative quantum chromodynamics to collide nuclei at the parton level, and we introduce an infrared center-of-momentum damping scale which is tuned to proton-proton cross sections. We find that our model successfully reproduces the $\varepsilon_2\{2\}$ of data-calibrated models except in central collisions, and an analysis of the power spectrum and granularity of the pre-equilibrium fireball shows that the number of low-$x$ partons in a nucleon has a significant effect on the local transverse geometry. Our model is largely insensitive to variations of the infrared parameters, as such changes are absorbed into the calibration of the infrared regulator. We expect that this work will aid future research on soft-hard correlations and constraining different nPDF sets.&lt;/p&gt;</description>
-      <pubDate>Wed, 25 Nov 2026 02:25:43 GMT</pubDate>
-      <guid isPermaLink="false">2611.33662v1</guid>
-      <dc:creator>Jacob Reinach</dc:creator>
-      <dc:creator>Andreas Kirchner</dc:creator>
-    </item>
-    <item>
-      <title>Z boson production in lead-lead collisions: An investigation Utilizing MRW nuclear TMDs</title>
-      <link>http://arxiv.org/abs/2611.32843v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; S. Rezaie, R. Kord Valeshabadi, K. Azizi&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-24&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We investigate $Z$-boson production in Pb--Pb collisions at $\sqrt{s_{NN}}=5.02~\mathrm{TeV}$ within the $k_t$-factorization framework, using four nuclear transverse-momentum-dependent parton distribution (TMD) prescriptions, namely LO-MRW, VO-MRW, MVO-MRW, and MKMRW. The aim of this study is to examine how different ordering conditions and normalization treatments influence the theoretical description of this process. We calculate the rapidity and transverse-momentum distributions using the parton-level KaTie event generator and compare the predictions with CMS measurements and collinear NLO calculations. This comparison allows us to assess the sensitivity of the predicted distributions to the choice of UPDF prescription.&lt;/p&gt;</description>
-      <pubDate>Tue, 24 Nov 2026 15:53:23 GMT</pubDate>
-      <guid isPermaLink="false">2611.32843v1</guid>
-      <dc:creator>S. Rezaie</dc:creator>
-      <dc:creator>R. Kord Valeshabadi</dc:creator>
-      <dc:creator>K. Azizi</dc:creator>
-    </item>
-    <item>
-      <title>The impact of phase transitions on dilepton production</title>
-      <link>http://arxiv.org/abs/2611.32712v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Renan Góes-Hirayama, Hannah Elfner&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-24&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We calculate dielectron yields at beam energies relevant for the CBM experiment at FAIR and the STAR Beam Energy Scan. The production of intermediate mass dielectrons is expected to increase in presence of a phase transition due to the latent heat. In this work, we use the SMASH+vHLLE hybrid model to quantify this enhancement in two scenarios: with a toy equation of state consisting of the Bag Model and Hadron Resonance Gas, separated by a Maxwell-constructed transition; and with a more realistic equation of state containing a critical endpoint, based on the 3D Ising universality class. We confirm that the dilepton yield increases when the system passes through a first-order phase transition, by about 7% in the realistic scenario.&lt;/p&gt;</description>
-      <pubDate>Tue, 24 Nov 2026 14:36:41 GMT</pubDate>
-      <guid isPermaLink="false">2611.32712v1</guid>
-      <dc:creator>Renan Góes-Hirayama</dc:creator>
-      <dc:creator>Hannah Elfner</dc:creator>
-    </item>
-    <item>
       <title>Softer charged-hadron spectra in Ne+Ne than in O+O collisions at the same multiplicity at $\sqrt{s_{\rm NN}} = 5.36$ TeV</title>
       <link>http://arxiv.org/abs/2611.32516v1</link>
       <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Kishora Nayak&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-24&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-ex&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Charged-hadron spectra measured by the ATLAS Collaboration in O+O and Ne+Ne collisions at $\sqrt{s_{\rm NN}} = 5.36$ TeV are compared at the same charged-particle multiplicity instead of at the same centrality, to test whether the shape of the transverse-momentum spectrum at a given multiplicity depends on the size of the colliding system. At equal multiplicity, Ne+Ne collisions have a lower mean transverse momentum $\langle p_{\rm T}\rangle$ than O+O collisions. Without any spectral fit, the published $\langle p_{\rm T}\rangle$ values give a Ne+Ne/O+O ratio of 0.9822 at 3-4% centrality, 6.6 standard deviations below unity even if the O+O systematic uncertainties are taken as uncorrelated between centrality classes. At $0.4 &lt; p_{\rm T} &lt; 2$ GeV the Ne+Ne spectrum is described by the O+O spectrum with the transverse-momentum axis compressed by a single stretch factor, $λ_{\rm Ne/O} = 0.969$ in the 3-4% class. It lies 9.5 or 3.3 standard deviations below unity, depending on whether the common part of the O+O systematic uncertainties cancels between centrality classes. This ordering is expected if Ne+Ne collisions have a larger transverse area at the same multiplicity and a larger area gives a softer spectrum. The softening decreases towards peripheral collisions and is the same at forward pseudorapidity. In central collisions the spectral shape follows the centrality class more closely than the multiplicity. The same procedure is tested in Xe+Xe and Pb+Pb collisions.&lt;/p&gt;</description>
@@ -1534,20 +1554,6 @@
       <dc:creator>H. Zbroszczyk</dc:creator>
     </item>
     <item>
-      <title>Quantum Correlations Between Two Giant Dipole Resonances in Ultra-Peripheral Collisions</title>
-      <link>http://arxiv.org/abs/2610.38324v2</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Albandry Alshammri, Ashik Ikbal Sheikh, Declan Keane, Prithwish Tribedy, Gang Wang, Zhangbu Xu, Jie Zhao&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-10-31&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Mutual Coulomb dissociation in ultra-peripheral heavy-ion collisions is dominated by Giant Dipole Resonance (GDR) excitation, whose subsequent decays produce forward neutrons. Standard descriptions treat the two GDRs excited in opposite nuclei as statistically independent, leading primarily to a quadrupolar azimuthal correlation determined by the common photon-polarization axis. In this work, we investigate the possibility that the two GDRs are instead prepared with a correlated quantum phase during the overlap of the electromagnetic pulses. We develop a phase-sensitive GDR decay model and implement it in a modified version of the \texttt{$n_{0}^{0}n$} Monte Carlo generator, allowing a quantitative comparison among three competing mechanisms: the weak dipolar modulation from electromagnetic recoil, the quadrupolar correlation from independent polarized GDR decays, and the phase-sensitive dipolar modulation associated with the proposed phase-lock scenario. For neutron pairs with small relative emission-time differences, the correlated-phase scenario produces a pronounced first-harmonic modulation in the two-neutron relative-azimuth distribution. Averaging over all relative emission times substantially reduces this modulation. Within the adopted energy-dependent angular model, the time-selected dipolar coefficient increases in magnitude with pair-mean neutron kinetic energy. These results identify neutron relative-azimuth correlations and their energy dependence as experimentally accessible observables for probing quantum phase correlations between the two GDR excitations. Such phase-sensitive correlations could also provide a basis for future tests of quantum entanglement between spatially separated GDR excitations at RHIC and the LHC.&lt;/p&gt;</description>
-      <pubDate>Sat, 31 Oct 2026 11:46:46 GMT</pubDate>
-      <guid isPermaLink="false">2610.38324v2</guid>
-      <dc:creator>Albandry Alshammri</dc:creator>
-      <dc:creator>Ashik Ikbal Sheikh</dc:creator>
-      <dc:creator>Declan Keane</dc:creator>
-      <dc:creator>Prithwish Tribedy</dc:creator>
-      <dc:creator>Gang Wang</dc:creator>
-      <dc:creator>Zhangbu Xu</dc:creator>
-      <dc:creator>Jie Zhao</dc:creator>
-    </item>
-    <item>
       <title>Probing nuclear deformation through global $Λ$ polarization in U$+$U collisions at HIAF</title>
       <link>http://arxiv.org/abs/2611.00613v1</link>
       <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Shin-ei Fujii, Kiochi Hattori&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-10-31&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We investigate the effects of nuclear deformation on global $Λ$ polarization in U+U collisions at $\sqrt{s_{NN}}=2.85$~GeV using the JAM2 transport model, in view of future measurements at HIAF. The tip--tip and side--side configurations yield substantially larger global $Λ$ polarization than that in the body--body configuration. This separation grows with an increasing quadrupole deformation parameter $β_2$, highlighting the sensitivity of orientation-dependent polarization to nuclear deformation. These findings connect nuclear shape with hyperon spin, opening a new avenue for probing nuclear deformation through polarization measurements in intermediate-energy heavy-ion collisions.&lt;/p&gt;</description>
@@ -1582,14 +1588,6 @@
       <dc:creator>Arthur Yi-Ting Lin</dc:creator>
       <dc:creator>Tom Magorsch</dc:creator>
       <dc:creator>Antonio Vairo</dc:creator>
-    </item>
-    <item>
-      <title>Search for $^4\overline{\mathrm{Li}}$ from $\overline{\mathrm{p}}+{}^3\overline{\mathrm{He}}$ femtoscopy in Pb-Pb collisions at $\sqrt{s_\mathrm{NN}} =5.36$ TeV with ALICE</title>
-      <link>http://arxiv.org/abs/2610.38549v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Giorgio Alberto Lucia&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-10-28&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-ex&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;In these proceedings, the search for $^4\overline{\mathrm{Li}}$ in Pb-Pb collisions with ALICE is presented. The particle is reconstructed via its two-body decay channel $^4\overline{\mathrm{Li}} \rightarrow \overline{\mathrm{p}} + {}^3\overline{\mathrm{He}}$, using femtoscopic correlations. A dedicated analysis procedure has been developed to subtract the correlated and uncorrelated $\overline{\mathrm{p}} + ^3\overline{\mathrm{He}}$ combinatorial background. The production yield of $^4\overline{\mathrm{Li}}$ is compared with that of $^4\overline{\mathrm{He}}$. Owing to the presence of several $^4\mathrm{Li}$ resonances and their spin degeneracy, the production of $^4\overline{\mathrm{Li}}$ is expected to be enhanced with respect to the compact $^4\overline{\mathrm{He}}$, making this new measurement a sensitive probe for testing nucleosynthesis models in high-energy hadronic collisions.&lt;/p&gt;</description>
-      <pubDate>Wed, 28 Oct 2026 09:47:57 GMT</pubDate>
-      <guid isPermaLink="false">2610.38549v1</guid>
-      <dc:creator>Giorgio Alberto Lucia</dc:creator>
     </item>
   </channel>
 </rss>
