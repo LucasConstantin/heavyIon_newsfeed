@@ -5,9 +5,50 @@
     <link>https://arxiv.org</link>
     <description>arXiv papers from search configuration: Heavy-Ion (100d)</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:13:32 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:12:16 GMT</lastBuildDate>
     <generator>rfeed v1.1.1</generator>
     <docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
+    <item>
+      <title>From chiral quark effective theory to color superconductivity: Matching onto the quark-meson-diquark model</title>
+      <link>http://arxiv.org/abs/2612.29279v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Jens O. Andersen&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-17&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The Nambu-Jona-Lasinio (NJL) model is widely used as a low-energy effective model of QCD at finite temperature and density. The model is non-renormalizable in the sense that loop corrections generate ultraviolet divergences that cannot be removed by a redefinition of the parameters of the Lagrangian. The divergences are typically regulated by a hard cutoff, which gives rise to cutoff artefacts, for example at finite baryon density in color-superconducting phases of QCD. It is advantageous to consider the NJL Lagrangian as the first term in a systematic expansion of a low-energy chiral quark effective theory (NJL-EFT). This purely fermionic theory is valid between the hadronization scale $Λ_{ had}$ and the UV cutoff scale $Λ_{ UV}$, above which dynamical gluons and quarks propagate as active degrees of freedom. At the scale Lambda_had quark-antiquark and quark-quark correlations become resonant and must be bosonized into emergent mesonic and diquark degrees of freedom. Below this scale, the system can be described by the renormalizable quark-meson-diquark model. By matching the two theories at the hadronization scale, we can express the current quark mass, the four-quark and eight-quark couplings in terms of the pion and sigma mass, the pion decay constant, and the constituent quark mass. There is a one-to-one mapping between the diquark mass and diquark couplings in the QMD model and the four-diquark and eight-diquark couplings in NJL-EFT- Hadronization solves the cutoff artefact of the NJL model by generating kinetic terms for the diquarks in the QMD model that contains the relevant chemical potential. The UV divergence is subsequently removed by renormalization of the diquark field in the QMD thermodynamic potential.&lt;/p&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 18:02:20 GMT</pubDate>
+      <guid isPermaLink="false">2612.29279v1</guid>
+      <dc:creator>Jens O. Andersen</dc:creator>
+    </item>
+    <item>
+      <title>Exact resistive electromagnetic fields on a Bjorken background: general solution, late-time attractor, and field-driven longitudinal acceleration in quark-gluon plasma</title>
+      <link>http://arxiv.org/abs/2612.28546v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; M. Haddadi Moghaddam&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-17&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We present the general exact solution of the resistive Maxwell equations for transverse electromagnetic fields on a fixed Bjorken background, for arbitrary initial rapidity profiles (the fluid response is treated to linear order). Each mode is a combination of Kummer functions of $στ$, with coefficients from a closed-form Wronskian. At late times the solution approaches the attractor $b_y=c_\infty(η)/τ$, $e_x=-c_\infty'(η)/(στ^2)$, with $c_\infty(η)$ given by Gamma-function ratios of the initial data, reached only for $τ\gg1/σ\approx43$ fm, beyond the plasma lifetime. The solution extends and generalizes the separable accelerating-expansion solution of arXiv:2002.09752, whose Maxwell part is this attractor, and the integer-mode solutions of arXiv:1911.05455; it also extends to $σ\proptoτ^{-a}$ ($a&lt;1$). Coupling the exact fields to the linearized fluid, we isolate the field-driven longitudinal acceleration. For realistic initial fields at RHIC and LHC we find $|Y-η|\le2.3\times10^{-5}$ and $λ-1=(3.8$-$5.3)\times10^{-6}$ at $τ=1$ fm, $η=1$; a nonlinear Cauchy evolution shows that the large acceleration of the separable solution is carried by its initial longitudinal flow. At RHIC freeze-out the midrapidity $\barΛ$-$Λ$ polarization splitting is 0.01-0.03% for $τ_{fo}=5$-10 fm, compatible with STAR, and 0.12% at 2.5 fm, 1.6-2.5$σ$ above the STAR value. The charge-odd directed-flow slope has the sign observed by STAR in peripheral collisions. For $τ_{fo}=5$-10 fm the splitting grows by a factor of 3-5 between $y=0$ and 3, whereas the separable profile gives a nearly flat splitting: a testable signature.&lt;/p&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 12:35:08 GMT</pubDate>
+      <guid isPermaLink="false">2612.28546v1</guid>
+      <dc:creator>M. Haddadi Moghaddam</dc:creator>
+    </item>
+    <item>
+      <title>An Exactly Solvable Oscillator Realization of E91: Bell-Correlation Degradation under a von Neumann Eavesdropping Attack</title>
+      <link>http://arxiv.org/abs/2612.28205v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; S. P. Sorella&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-17&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; quant-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We investigate an infinite-dimensional realization of the Bell-test component of the E91 quantum key distribution protocol using three harmonic oscillators. Exact local Pauli algebras are generated by the signs of cosines of canonical quadratures, with anticommutativity following from the Weyl relations. The initial entangled state is prepared by projecting the two-oscillator vacuum onto the algebraic singlet sector. Eve is modeled by a third oscillator coupled to Bob's key-basis observable through a von Neumann interaction. The reduced state and Bell--CHSH expectation are evaluated nonperturbatively without truncating the oscillator Hilbert spaces. For a vacuum pointer and fixed settings, $S=\sqrt2(1+e^{-λ^2})$, where $λ$ is the integrated dimensionless coupling. The fixed violation disappears at finite coupling. Eve's Holevo information is expressed directly in terms of $S$, yielding an operational acceptance criterion and an ideal asymptotic secret-key rate for the specified attack.&lt;/p&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 08:54:17 GMT</pubDate>
+      <guid isPermaLink="false">2612.28205v1</guid>
+      <dc:creator>S. P. Sorella</dc:creator>
+    </item>
+    <item>
+      <title>Modification of virtual quark splitting in the Glasma</title>
+      <link>http://arxiv.org/abs/2612.27436v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Tuomas Lappi, Ismail Soudi&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-16&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We study how the vacuum emission of a virtual high energy parton is modified by the interaction with a dense, short-lived gluon field. Using methods borrowed from small-$x$ physics allows us to include both vacuum showering and medium modification at the amplitude level, and cleanly extract the effect of virtuality on the medium-induced rate. The virtual quark is constructed by absorbing a high energy photon, and we develop a model to localize this hard scattering in light cone time with a Gaussian wave packet. The framework could be applied to both the early stages of heavy-ion collisions and to high energy proton-nucleus collisions.&lt;/p&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 19:17:47 GMT</pubDate>
+      <guid isPermaLink="false">2612.27436v1</guid>
+      <dc:creator>Tuomas Lappi</dc:creator>
+      <dc:creator>Ismail Soudi</dc:creator>
+    </item>
+    <item>
+      <title>Kaon Femtoscopy at High Baryon Density</title>
+      <link>http://arxiv.org/abs/2612.27308v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; STAR Collaboration&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-16&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-ex&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Kaons, unlike pions, are less affected by contributions from resonance decays and have smaller hadronic cross-sections, providing a cleaner probe of the particle-emitting source. We present the first energy-dependent measurements of identical-kaon femtoscopic correlations in Au+Au collisions at $\sqrt{s_{\rm NN}}$ = 3.0, 3.2, 3.5, 3.9, and 4.5 GeV, obtained by the STAR experiment at RHIC. We perform a systematic analysis of one-dimensional kaon correlation functions (CF) and compare with those of pions. The extracted radius parameter ($R_{\rm inv}$) and correlation strength ($λ$) are consistent between charged and neutral kaons within uncertainties, with only weak energy dependence. And, the $R_{\rm inv}$ values for both kaon species are smaller than those of pions, while their $λ$ values are larger. As a function of pair transverse mass, Kaon source sizes show a deviation from those of pions, which may indicate incomplete thermalization between strange and light hadrons in these collisions. However, the deviation becomes smaller when the pion fit excludes the lowest-$m_{\rm T}$ point. Additionally, the $K^{0}\mbox{-}\bar{K}^{0}$ abundance asymmetry ($ε$) tends to decrease with increasing collision energy, suggesting an important role for associated production at high baryon density.&lt;/p&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 15:02:28 GMT</pubDate>
+      <guid isPermaLink="false">2612.27308v1</guid>
+      <dc:creator>STAR Collaboration</dc:creator>
+    </item>
     <item>
       <title>Quarkonium production in pp collisions at top LHC energies within a Coalescence plus Fragmentation approach</title>
       <link>http://arxiv.org/abs/2612.26726v1</link>
@@ -543,22 +584,6 @@
       <dc:creator>C. Zhu</dc:creator>
       <dc:creator>X. Zhu</dc:creator>
       <dc:creator>M. Zyzak</dc:creator>
-    </item>
-    <item>
-      <title>Two-wave dynamical survival of quark-gluon plasma electric-charge fluctuations in (3+1)D relativistic hydrodynamics</title>
-      <link>http://arxiv.org/abs/2612.23761v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Oleh Savchuk&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-15&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Event-by-event net-electric-charge fluctuations quantified by $D(Δη) = 4κ_2[Q^{\mathrm{acc}}]/\langle N_{\mathrm{ch}}^{\mathrm{acc}}\rangle$ are investigated dynamically in (3+1)D causal relativistic viscous hydrodynamics coupled to causal Cattaneo charge diffusion and lattice Quantum Chromodynamics (lQCD) susceptibilities. Although the local normalized charge susceptibility $ω_{\mathrm{lQCD}}(T)$ rises smoothly to the hadronic baseline near particlization, $1/τ^2$ Milne geometric dilution collapses the late-time longitudinal diffusion horizon, trapping crossover balancing pairs inside the acceptance window so early fractional-charge quark-gluon plasma suppression survives dynamically without chemical freeze-out of $χ_2^Q(T)$, as captured analytically by a two-Gaussian (wide quark-gas plus narrow hadron-gas) representation. Comparison with ALICE $\sqrt{s_{NN}} = 2.76\ \mathrm{TeV}$ $\mathrm{PbPb}$ data favors QGP electric diffusivity $2πT D_Q = 2.3^{+0.7}_{-0.6}$, consistent with lQCD, and yields parameter-free predictions for LHC Run 2.&lt;/p&gt;</description>
-      <pubDate>Tue, 15 Dec 2026 05:25:11 GMT</pubDate>
-      <guid isPermaLink="false">2612.23761v1</guid>
-      <dc:creator>Oleh Savchuk</dc:creator>
-    </item>
-    <item>
-      <title>Why neutrino intensity interferometry does not work</title>
-      <link>http://arxiv.org/abs/2612.23154v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Mauricio Bustamante&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-14&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Intensity interferometry infers the size of a source from pairs of emitted particles detected close to each other. It is used with photons, to measure stellar radii, and in particle collisions, to measure the sizes of interaction regions. With neutrinos, it has been proposed as a way to measure proto-neutron stars in supernovae, to locate anomalies in nuclear reactors, and to test whether neutrinos are Majorana fermions. We show that neutrino intensity interferometry is not viable with any known source or detector. Far too few pairs of detected neutrinos interfere, for two reasons. First, neutrinos are fermions, so a source emits at most one into each quantum state. Second, neutrinos interact weakly, so a detector records only a minuscule fraction of those that cross it. As a result, each detected neutrino interferes, on average, with far fewer than one other detected neutrino, regardless of neutrino mass, wave-packet spreading, and oscillations. A supernova 10 kpc away would yield about $10^{-13}$ pairs of neutrinos that interfere in Hyper-Kamiokande, $10^{17}$ times fewer than previously estimated. The Sun, reactors, the atmosphere, and accelerators yield far fewer. A viable measurement is unfeasible: it would require a detector with the mass of the Earth.&lt;/p&gt;</description>
-      <pubDate>Mon, 14 Dec 2026 19:00:07 GMT</pubDate>
-      <guid isPermaLink="false">2612.23154v1</guid>
-      <dc:creator>Mauricio Bustamante</dc:creator>
     </item>
     <item>
       <title>Probing vorticity evolution in heavy-ion collisions with multi-strange hyperons</title>
@@ -1444,15 +1469,6 @@
       <dc:creator>Xuan Li</dc:creator>
     </item>
     <item>
-      <title>Exploring the QCD phase diagram: diffusion effects on conserved charge fluctuations in the Beam Energy Scan</title>
-      <link>http://arxiv.org/abs/2612.02671v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Kevin P. Pala, Frédérique Grassi&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-01&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Exploring the Quantum Chromodynamics (QCD) phase diagram is one of the central goals in heavy-ion physics, yet the existence of a critical point and its location remain open questions. Some of the most promising observables to search for it are the cumulants of conserved-charge distributions. To this end, we present the development of a hybrid model, the NuclearConfectionery, capable of simulating the creation and evolution of the quark-gluon plasma. CCAKE 2.0 lies at the center of the simulation chain and is responsible for the relativistic viscous hydrodynamic evolution. We also present the upgrades that allow us to simulate the lower beam energies. We then apply this simulation chain to 0-5% Au+Au collisions at seven energies of the RHIC Beam Energy Scan, $\sqrt{s_{NN}} = 7.7$-$200$ GeV. We use the QvdW-HRG + holography equation of state (EoS) and evolve the same events in three scenarios: with the critical point, with and without baryon diffusion, and with the same EoS but with the critical point removed. In each scenario, we calculate the net-proton cumulants, proton/antiproton factorial cumulants, and the mean transverse momentum fluctuations. We find that the critical point changes the trajectories of the fluid: the system tends to spend more time close to the critical region and the first-order transition line. Despite these differences in the trajectories, the critical point has no significant effect on the cumulant ratios. Furthermore, the effects of diffusion on the cumulant ratios are small and come mainly from the change in the proton and antiproton multiplicities.&lt;/p&gt;</description>
-      <pubDate>Tue, 01 Dec 2026 19:43:49 GMT</pubDate>
-      <guid isPermaLink="false">2612.02671v1</guid>
-      <dc:creator>Kevin P. Pala</dc:creator>
-      <dc:creator>Frédérique Grassi</dc:creator>
-    </item>
-    <item>
       <title>Quarkonium in the Quark-Gluon Plasma</title>
       <link>http://arxiv.org/abs/2612.02109v1</link>
       <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Yukinao Akamatsu, Jean-Paul Blaizot, Miguel Ángel Escobedo&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-01&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Quarkonium production and suppression in heavy-ion collisions provide important probes of the quark-gluon plasma (QGP). Understanding the in-medium evolution of quarkonium requires a description of its nonequilibrium quantum dynamics, where quantum coherence, color transitions, and dissipative interactions with the surrounding medium play essential roles. In recent years, the open quantum system framework has become an increasingly important tool for understanding quarkonium dynamics and interpreting experimental observables. In this review, we discuss quarkonium in the QGP from the perspective of open quantum systems, with particular emphasis on the quantum master equation approach.
@@ -1462,19 +1478,6 @@
       <dc:creator>Yukinao Akamatsu</dc:creator>
       <dc:creator>Jean-Paul Blaizot</dc:creator>
       <dc:creator>Miguel Ángel Escobedo</dc:creator>
-    </item>
-    <item>
-      <title>Minijet imprints on QGP electromagnetic emission</title>
-      <link>http://arxiv.org/abs/2612.01980v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Soham Banerjee, Mayank Singh, Charles Gale, Sangyong Jeon, Daniel Pablos, Jean-François Paquet&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-01&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We study direct photon and dilepton production in a concurrent minijet-hydrodynamics framework. Minijets deposit energy and momentum into the quark-gluon plasma and modify its spacetime evolution, but their effect on the hadronic multiplicity and elliptic flow can largely be absorbed by retuning the shear viscosity and the normalization of the initial energy-momentum tensor. In contrast, electromagnetic probes are emitted throughout the evolution and remain directly sensitive to the underlying spacetime history. We find that the minijet-induced modification of the evolution produces measurable effects in both photon and dilepton observables.&lt;/p&gt;</description>
-      <pubDate>Tue, 01 Dec 2026 15:02:40 GMT</pubDate>
-      <guid isPermaLink="false">2612.01980v1</guid>
-      <dc:creator>Soham Banerjee</dc:creator>
-      <dc:creator>Mayank Singh</dc:creator>
-      <dc:creator>Charles Gale</dc:creator>
-      <dc:creator>Sangyong Jeon</dc:creator>
-      <dc:creator>Daniel Pablos</dc:creator>
-      <dc:creator>Jean-François Paquet</dc:creator>
     </item>
     <item>
       <title>Conference Highlights: Electroweak Probes</title>
@@ -1910,14 +1913,6 @@
       <dc:creator>Meng-Zi Huang</dc:creator>
       <dc:creator>Haibin Wu</dc:creator>
       <dc:creator>Yu-Gang Ma</dc:creator>
-    </item>
-    <item>
-      <title>Differential measurement of global polarization of $Λ$, $Ξ$, and $Ω$ hyperons in Au+Au collisions at $\sqrt{s_{\mathrm{NN}}}=7.7$--$27~\mathrm{GeV}$ from the RHIC Beam Energy Scan-II</title>
-      <link>http://arxiv.org/abs/2611.03237v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; The STAR Collaboration&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-02&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-ex&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We present high-precision differential measurements of the global polarization of $Λ$, $Ξ$, and $Ω$ hyperons in Au+Au collisions at $\sqrt{s_{\mathrm{NN}}}=7.7$, $9.2$, $11.5$, $14.6$, $17.3$, $19.6$, and $27~\mathrm{GeV}$ from the RHIC Beam Energy Scan Phase II (BES-II) using the STAR detector. The results show a clear centrality dependence, with polarization increasing toward more peripheral collisions. Within the present experimental precision, no significant dependence on transverse momentum is observed for $Λ$ and $Ξ$, and no significant rapidity dependence is observed for the $Ξ$. The polarization of $Ξ$ hyperons is comparable at the current precision to that of $Λ$ hyperons, consistent with a picture in which all hyperons acquire polarization from the same global angular momentum source, with differences arising from quark content and hadronization dynamics. These high-precision, differential measurements across centrality and $p_T$ over the measured energy ranges provide a unique test of spin--vorticity coupling and sensitivity to spin--spin correlations among hyperons with different quark content (uds, dss, and sss). The results are consistent, within current precision and under the stated spin-transfer assumptions, with a common vorticity-driven polarization mechanism across strange and multistrange hyperons. Consequently, they constrain the interplay of vorticity, magnetic fields, and quark-flavor dynamics in the produced medium.&lt;/p&gt;</description>
-      <pubDate>Mon, 02 Nov 2026 14:50:05 GMT</pubDate>
-      <guid isPermaLink="false">2611.03237v1</guid>
-      <dc:creator>The STAR Collaboration</dc:creator>
     </item>
   </channel>
 </rss>
