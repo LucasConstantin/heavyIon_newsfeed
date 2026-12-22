@@ -5,9 +5,83 @@
     <link>https://arxiv.org</link>
     <description>arXiv papers from search configuration: Heavy-Ion (100d)</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:13:41 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:13:47 GMT</lastBuildDate>
     <generator>rfeed v1.1.1</generator>
     <docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
+    <item>
+      <title>Sensitivity to a critical point within the QVdW-HRG model</title>
+      <link>http://arxiv.org/abs/2612.31223v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Rodrigo García Formentí Mendieta, Eleazar Cuautle&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-18&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We compute the third-to-second and fourth-to-second-order baryon-number susceptibility ratios along the freeze-out line based on an analysis of STAR data. Our study assumes that the system created in Au+Au collisions can be described by the ideal hadron resonance gas model without interactions and by the Quantum van der Waals model with interaction parameters. We find a strong dependence of the susceptibility ratio on how close the freeze-out line is to the critical point, especially in a Quantum van der Waals description. Additionally, we investigate how sensitive the susceptibility ratios are to different proxies for the net baryon number. This analysis considered two interaction strengths, used consistently throughout: parameters fixed by the ground-state properties of nuclear matter, and parameters constrained by fits to lattice-QCD thermodynamic quantities, allowing us to explore the critical point of the model in different regions of the phase diagram. These results show qualitative agreement with available STAR data. Both cases analyzed indicate that when the net baryon number includes more baryons than protons, it increases the sensitivity to the critical point of the studied model, although experimentally reconstructing the total baryon number is more complicated.&lt;/p&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 17:50:23 GMT</pubDate>
+      <guid isPermaLink="false">2612.31223v1</guid>
+      <dc:creator>Rodrigo García Formentí Mendieta</dc:creator>
+      <dc:creator>Eleazar Cuautle</dc:creator>
+    </item>
+    <item>
+      <title>Modelling collisional energy loss of light and heavy quarks in the QGP</title>
+      <link>http://arxiv.org/abs/2612.31218v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Josef Bobek, Iurii Karpenko&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-18&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We develop and benchmark a Monte Carlo procedure for the collisional energy loss of gluons, light quarks, and heavy quarks in the quark-gluon plasma. All leading-order $2\to2$ QCD processes, including flavour conversion and heavy-quark pair production, are sampled on the fly from regularised matrix elements, incorporating the exact kinematics of the thermal masses of the plasma partons, along with Bose enhancement and Pauli blocking factors. The scatterings are interleaved, time step by time step, with a transverse-momentum-ordered final-state shower evolved in space-time, and the struck medium partons can be followed as recoils. For a parton in a static medium, we quantify how the transverse-momentum broadening, the energy loss, and the transport coefficient $\hat q$ depend on the infrared regulator, the masses of medium partons, and the energy and mass of the parton.
+  In Pb+Pb collisions at $\sqrt{s_{\rm NN}}=5.02$~TeV, collisional energy loss alone, with a regulator matched to the hard-thermal-loop (HTL) energy loss and without recoils, reproduces the nuclear modification factor of inclusive jets measured by ATLAS in a broad transverse momentum range $p_{\rm T}^{\rm jet}=100$--800~GeV. The same scenario agrees, within the experimental uncertainties, with the measured nuclear modification factor of D$^0$-tagged jets and with the ratio of the $b$-jet to the inclusive-jet nuclear modification factor. The fragmentation function at high $z$ follows the energy loss through the migration of jets between fixed $p_{\rm T}^{\rm jet}$ intervals, and the recoil partons fill the deficit of soft particles inside the jets.&lt;/p&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 17:46:52 GMT</pubDate>
+      <guid isPermaLink="false">2612.31218v1</guid>
+      <dc:creator>Josef Bobek</dc:creator>
+      <dc:creator>Iurii Karpenko</dc:creator>
+    </item>
+    <item>
+      <title>Higher-form dualities for 2+1-dimensional stochastic fluids</title>
+      <link>http://arxiv.org/abs/2612.31217v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Avik Banerjee, Emanuele Falchi, Francisco Peña-Benítez, Piotr Surówka&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-18&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We show that the fluctuating hydrodynamics of an ordinary dissipative fluid can be written exactly as a (non-uniform) higher-form gauge theory. This holds at linear order and in the classical limit. We consider two cases, first a U(1) charge diffusion and then relativistic viscous fluids. We start from the Schwinger-Keldysh effective field theory and introduce the full fluctuating flux through a Gaussian rewriting. Integrating out the response fields then imposes the conservation laws as exact constraints on every fluctuating configuration. We solve these constraints with dual potentials, so that conservation holds off shell as a Bianchi identity. For charge diffusion in 2+1 dimensions, the dual is an abelian gauge field whose magnetic field is the charge density. Its local action is purely imaginary and has no Maxwell or Chern-Simons term. The dual has an electric 1-form symmetry, whose current is the winding current of the response Goldstone. For a relativistic viscous fluid, symmetry of the stress tensor turns the vector-valued dual one-forms into a symmetric tensor with linearized diffeomorphism invariance. The stress tensor is its linearized Einstein tensor, and the energy density is the linearized curvature of the spatial metric. The dual action is again only the dissipative Gaussian weight, and its electric sector realizes a dipole-like higher-form symmetry. We check that the dual theories reproduce the hydrodynamic modes, spectra and static susceptibilities. We also show that dynamical KMS symmetry, and hence detailed balance, holds in the dual description. Finally, we discuss relations to fracton-elasticity duality, to the open-system particle-vortex duality, and to the compact KPZ duality.&lt;/p&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 17:45:31 GMT</pubDate>
+      <guid isPermaLink="false">2612.31217v1</guid>
+      <dc:creator>Avik Banerjee</dc:creator>
+      <dc:creator>Emanuele Falchi</dc:creator>
+      <dc:creator>Francisco Peña-Benítez</dc:creator>
+      <dc:creator>Piotr Surówka</dc:creator>
+    </item>
+    <item>
+      <title>Integrable structures from holomorphic Chern-Simons</title>
+      <link>http://arxiv.org/abs/2612.31189v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Dimitrios Chatzis, Ryan A. Cullinan, Jake Stedman, Daniel C. Thompson&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-18&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We investigate the Hamiltonian structures underlying integrability in a class of four-dimensional field theories that can be obtained from holomorphic Chern-Simons theory on twistor space.
+  We use covariant phase space methods to establish the symplectic structure at the level of both the six-dimensional parent theory and its descendants. Using this, we derive the Hamiltonians associated with diffeomorphisms, and identify the semi-local symmetries of the four-dimensional theories as improper gauge transformations in six dimensions. We exhibit a Takiff current algebra which yields a four-dimensional analogue of the Maillet bracket.
+  By analogy with transport operators in two-dimensional integrable theories, we construct fundamental solutions of the spatial auxiliary linear problem. Exploiting its Dolbeault structure, we define these solutions, which we call Cauchy transport operators, by their Born series. We establish the Poisson algebra of these operators in full generality. We further specialise to the case of ``overlapping'' operators and, via a point-splitting procedure, formally resolve their end-point coincident limit, yielding a higher-dimensional analogue of RTT relations.
+  Under dimensional reduction, the Lax bracket becomes the two-dimensional Maillet bracket, and the Cauchy transport operator reduces to the usual transport operator. We illustrate our constructions by considering the four-dimensional Wess-Zumino-Witten and Leznov-Mukhtarov-Parkes models, showing agreement with direct calculations in these examples.&lt;/p&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 17:22:54 GMT</pubDate>
+      <guid isPermaLink="false">2612.31189v1</guid>
+      <dc:creator>Dimitrios Chatzis</dc:creator>
+      <dc:creator>Ryan A. Cullinan</dc:creator>
+      <dc:creator>Jake Stedman</dc:creator>
+      <dc:creator>Daniel C. Thompson</dc:creator>
+    </item>
+    <item>
+      <title>Exact resistive electromagnetic fields on a Bjorken background: general solution, late-time attractor, and field-driven longitudinal acceleration in quark-gluon plasma</title>
+      <link>http://arxiv.org/abs/2612.28546v2</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; M. Haddadi Moghaddam&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-18&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We present the general exact solution of the resistive Maxwell equations for transverse electromagnetic fields on a fixed Bjorken background, for arbitrary initial rapidity profiles (the fluid response is treated to linear order). Each mode is a combination of Kummer functions of $στ$, with coefficients from a closed-form Wronskian. At late times the solution approaches the attractor $b_y=c_\infty(η)/τ$, $e_x=-c_\infty'(η)/(στ^2)$, with $c_\infty(η)$ given by Gamma-function ratios of the initial data, reached only for $τ\gg1/σ\approx43$ fm, beyond the plasma lifetime. The solution extends and generalizes the separable accelerating-expansion solution of arXiv:2002.09752, whose Maxwell part has the same leading-term form as this attractor at late times, with the rapidity profile fixed by the initial conditions, and the integer-mode solutions of arXiv:1911.05455; it also extends to $σ\proptoτ^{-a}$ ($a&lt;1$). Coupling the exact fields to the linearized fluid, we isolate the field-driven longitudinal acceleration. For realistic initial fields at RHIC and LHC we find $|Y-η|\le2.3\times10^{-5}$ and $λ-1=(3.8$-$5.3)\times10^{-6}$ at $τ=1$ fm, $η=1$; a nonlinear Cauchy evolution shows that, in this setup, the large rapidity deviation $Y-η$ of the separable solution comes mainly from the initial fluid state. At RHIC freeze-out the midrapidity $\barΛ$-$Λ$ polarization splitting is 0.01-0.03% for $τ_{fo}=5$-10 fm, compatible with STAR, and 0.12% at 2.5 fm, 1.6-2.5$σ$ above the STAR value. The charge-odd directed-flow slope has the sign observed by STAR in peripheral collisions. For $τ_{fo}=5$-10 fm the splitting grows by a factor of 3-5 between $y=0$ and 3, whereas the separable profile gives a nearly flat splitting: a testable signature.&lt;/p&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 13:25:21 GMT</pubDate>
+      <guid isPermaLink="false">2612.28546v2</guid>
+      <dc:creator>M. Haddadi Moghaddam</dc:creator>
+    </item>
+    <item>
+      <title>Emergent structure of the action landscape learned from data</title>
+      <link>http://arxiv.org/abs/2612.30226v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Jinyang Li, Yang-yang Tan, Guoqing Zhang, Satoshi Iso, Lingxiao Wang&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-18&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Energy-based diffusion models probe the collective structure of complex data through a learned action functional. We investigate this functional across two-dimensional Ising configurations, human faces, and geographic map patches to determine how symmetry, geometry, and topology emerge in these energy landscapes. Deformations of the energy distribution under dataset transformations quantify symmetry breaking, recovering $\mathbb{Z}_2$ spin-inversion invariance and its field-induced breaking in the Ising model while separating approximate reflection and translation symmetries from broken ones in images. Locally, constrained energy minimization restores sparsely perturbed pixels, confirming that data configurations reside near local minima, while diagonal Hessian maps reveal interconnected spatial structures whose loop-dominated topology we characterize with Euler-characteristic filtrations. Finally, regression onto a local derivative expansion shows that terms through second order explain about two thirds of the face energy variance (saturating near $85\%$), whereas irreducible residuals and off-manifold flows point to nonlocal correlations. Together, these results establish an effective field-theoretic perspective on how diffusion models organize high-dimensional data.&lt;/p&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 07:37:07 GMT</pubDate>
+      <guid isPermaLink="false">2612.30226v1</guid>
+      <dc:creator>Jinyang Li</dc:creator>
+      <dc:creator>Yang-yang Tan</dc:creator>
+      <dc:creator>Guoqing Zhang</dc:creator>
+      <dc:creator>Satoshi Iso</dc:creator>
+      <dc:creator>Lingxiao Wang</dc:creator>
+    </item>
+    <item>
+      <title>Model dependence of machine-learning estimates of impact parameter and transverse spherocity in $\mathrm{Au+Au}$ collisions</title>
+      <link>http://arxiv.org/abs/2612.29726v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; M. U. Ashraf, G. Nigmatkulov, J. Singh&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-17&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We study the event-by-event estimation of the impact parameter ($b$) and transverse spherocity ($S_0$) in $\mathrm{Au+Au}$ collisions at $\sqrt{s_{\mathrm{NN}}}=200$ GeV using machine learning. Gradient-boosted decision trees (XGBoost) and deep neural networks (DNNs) are trained separately on events generated with the multi-phase transport model (AMPT) with string melting, PYTHIA 8 Angantyr, and HIJING. The trained models are then applied to the other generators, without retraining, to investigate the dependence of the predictions on the input observables and on the event generator used for training. Using the forward charged-particle multiplicity alone, $b$ is estimated with a mean absolute error (MAE) of 0.41-0.47 fm, approximately 10-15% lower than with midrapidity inputs. For $S_0$, the charged-particle multiplicity and reduced second-order flow vector ($q_2$) give an MAE of 0.046-0.051 and reproduce approximately 50-60% of its variance within centrality classes. XGBoost and DNNs give similar results, indicating that the choice of input observables is more important than the regression method. The forward-multiplicity estimator of $b$ shows smaller biases when applied to a different event generator, while the $S_0$ estimator exhibits weak generator dependence.&lt;/p&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 22:05:05 GMT</pubDate>
+      <guid isPermaLink="false">2612.29726v1</guid>
+      <dc:creator>M. U. Ashraf</dc:creator>
+      <dc:creator>G. Nigmatkulov</dc:creator>
+      <dc:creator>J. Singh</dc:creator>
+    </item>
     <item>
       <title>From chiral quark effective theory to color superconductivity: Matching onto the quark-meson-diquark model</title>
       <link>http://arxiv.org/abs/2612.29279v1</link>
@@ -15,14 +89,6 @@
       <pubDate>Thu, 17 Dec 2026 18:02:20 GMT</pubDate>
       <guid isPermaLink="false">2612.29279v1</guid>
       <dc:creator>Jens O. Andersen</dc:creator>
-    </item>
-    <item>
-      <title>Exact resistive electromagnetic fields on a Bjorken background: general solution, late-time attractor, and field-driven longitudinal acceleration in quark-gluon plasma</title>
-      <link>http://arxiv.org/abs/2612.28546v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; M. Haddadi Moghaddam&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-17&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We present the general exact solution of the resistive Maxwell equations for transverse electromagnetic fields on a fixed Bjorken background, for arbitrary initial rapidity profiles (the fluid response is treated to linear order). Each mode is a combination of Kummer functions of $στ$, with coefficients from a closed-form Wronskian. At late times the solution approaches the attractor $b_y=c_\infty(η)/τ$, $e_x=-c_\infty'(η)/(στ^2)$, with $c_\infty(η)$ given by Gamma-function ratios of the initial data, reached only for $τ\gg1/σ\approx43$ fm, beyond the plasma lifetime. The solution extends and generalizes the separable accelerating-expansion solution of arXiv:2002.09752, whose Maxwell part is this attractor, and the integer-mode solutions of arXiv:1911.05455; it also extends to $σ\proptoτ^{-a}$ ($a&lt;1$). Coupling the exact fields to the linearized fluid, we isolate the field-driven longitudinal acceleration. For realistic initial fields at RHIC and LHC we find $|Y-η|\le2.3\times10^{-5}$ and $λ-1=(3.8$-$5.3)\times10^{-6}$ at $τ=1$ fm, $η=1$; a nonlinear Cauchy evolution shows that the large acceleration of the separable solution is carried by its initial longitudinal flow. At RHIC freeze-out the midrapidity $\barΛ$-$Λ$ polarization splitting is 0.01-0.03% for $τ_{fo}=5$-10 fm, compatible with STAR, and 0.12% at 2.5 fm, 1.6-2.5$σ$ above the STAR value. The charge-odd directed-flow slope has the sign observed by STAR in peripheral collisions. For $τ_{fo}=5$-10 fm the splitting grows by a factor of 3-5 between $y=0$ and 3, whereas the separable profile gives a nearly flat splitting: a testable signature.&lt;/p&gt;</description>
-      <pubDate>Thu, 17 Dec 2026 12:35:08 GMT</pubDate>
-      <guid isPermaLink="false">2612.28546v1</guid>
-      <dc:creator>M. Haddadi Moghaddam</dc:creator>
     </item>
     <item>
       <title>An Exactly Solvable Oscillator Realization of E91: Bell-Correlation Degradation under a von Neumann Eavesdropping Attack</title>
@@ -1424,43 +1490,6 @@
       <dc:creator>O. V. Teryaev</dc:creator>
     </item>
     <item>
-      <title>Quantifying the thermal resonance contribution to the low-pT pion yield in heavy-ion collisions at the LHC</title>
-      <link>http://arxiv.org/abs/2612.04065v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Tim Weinreich, Rossana Facen, Federica Capellino, Andrea Dubla, Silvia Masciocchi, Ilya Selyuzhenkov&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-02&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Experimental measurements of the transverse momentum spectra in heavy-ion collisions at the LHC and top RHIC energies show an excess of low-transverse-momentum pions compared to state-of-the-art hybrid hydrodynamic model calculations. Since resonance decays contribute substantially to the pion yield, an incomplete treatment of the experimental uncertainties of the resonance parameters is a possible source of this discrepancy. In this work, we systematically investigate the sensitivity of the charged pion pT spectra in Pb-Pb collisions at 2.76 TeV in the 0-5% centrality class to the considered hadron resonance`s content and to uncertainties in masses and branching ratios within the TRENTo + FluiduM + FastReso framework. Our results show that resonance-parameter uncertainties can account for only part of the observed pion excess, indicating that the discrepancy between experimental data and hybrid hydrodynamic calculations at low pT cannot be explained solely by uncertainties in the hadronic resonance sector and likely requires additional physical mechanisms.&lt;/p&gt;</description>
-      <pubDate>Wed, 02 Dec 2026 16:01:31 GMT</pubDate>
-      <guid isPermaLink="false">2612.04065v1</guid>
-      <dc:creator>Tim Weinreich</dc:creator>
-      <dc:creator>Rossana Facen</dc:creator>
-      <dc:creator>Federica Capellino</dc:creator>
-      <dc:creator>Andrea Dubla</dc:creator>
-      <dc:creator>Silvia Masciocchi</dc:creator>
-      <dc:creator>Ilya Selyuzhenkov</dc:creator>
-    </item>
-    <item>
-      <title>QCD equation of state and search for a critical endpoint at T=108 MeV</title>
-      <link>http://arxiv.org/abs/2612.03935v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; D. A. Clarke, H. -T. Ding, J. -B. Gu, S. -T. Li, Swagato Mukherjee, P. Petreczky, C. Schmidt, H. -T. Shu, K. -F. Ye&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-02&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-lat&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We calculate net baryon number susceptibilities through fourth order in $(2+1)$-flavor lattice QCD at $T\simeq108$ MeV using HISQ ensembles with physical quark masses and a fixed lattice spacing $a \approx 0.18$ fm. The simulations cover 24 values of the imaginary baryon chemical potential in the range $0\leq\operatorname{Im}(μ_B/T)\leqπ$. We analyze the data using ansätze motivated by the hadron resonance gas and multi-point Padé approximants. Within the two-term hadronic parametrization, the fitted coefficient of the second fugacity term is consistent with zero. The Padé pole structures resemble those obtained from analytic hadron resonance gas mock data and do not provide an unambiguous signal of a critical endpoint within the sensitivity of the present analysis. Analytic continuation of the fitted hadronic ansätze yields estimates for the pressure difference, net baryon number density, and baryon number susceptibility at real chemical potentials up to $μ_B\simeq800$ MeV, with uncertainties increasing substantially at large chemical potential.&lt;/p&gt;</description>
-      <pubDate>Wed, 02 Dec 2026 14:41:22 GMT</pubDate>
-      <guid isPermaLink="false">2612.03935v1</guid>
-      <dc:creator>D. A. Clarke</dc:creator>
-      <dc:creator>H. -T. Ding</dc:creator>
-      <dc:creator>J. -B. Gu</dc:creator>
-      <dc:creator>S. -T. Li</dc:creator>
-      <dc:creator>Swagato Mukherjee</dc:creator>
-      <dc:creator>P. Petreczky</dc:creator>
-      <dc:creator>C. Schmidt</dc:creator>
-      <dc:creator>H. -T. Shu</dc:creator>
-      <dc:creator>K. -F. Ye</dc:creator>
-    </item>
-    <item>
-      <title>Rigorous bounds on transport for hydrodynamic models</title>
-      <link>http://arxiv.org/abs/2612.02945v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Alexandre Serantes&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-02&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Hydrodynamic models are classical field theories in Minkowski space with a finite number of local degrees of freedom, finite-order local equations of motion, and a hydrodynamic regime in the infrared. Prominent examples are Müller-Israel-Stewart (MIS) and Bemfica-Disconzi-Noronha-Kovtun (BDNK) theory, both motivated by the search for a causal and stable formulation of relativistic dissipative hydrodynamics. In linear response around homogeneous and isotropic thermal equilibrium, the modes $ω(k)$ in each channel are the roots of a polynomial spectral curve $P(ω,k)$. Building on a determinantal representation theorem of Knese, we show that all roots obey the covariant stability condition $\mathrm{Im}~ω(k)\leq\lvert\mathrm{Im}~k\rvert$ for every complex $k$ if and only if $P(ω,k)$ is the spectral curve of a dissipative symmetric-hyperbolic system whose characteristic speeds are bounded in magnitude by the speed of light. Using this representation, we derive rigorous two-sided bounds on diffusivities and sound attenuation. We also obtain lower bounds on the radius of convergence of the small-momentum expansion for a single hydrodynamic mode and for each branch of a sound pair. Each bound admits a closed-form version in terms of the front speed, the hydrodynamic speeds, and the nonhydrodynamic frequencies at zero momentum. Our bounds do not assume a purely relaxational spectrum, nor even a normal relaxation operator. For some of the upper bounds on diffusivities and sound attenuation, saturation by a mode slower than the front speed forces a sector of the symmetric-hyperbolic realization to decouple and fixes it completely, and with it the mode's dispersion relation at all momenta. For a single diffusive mode, this selects Maxwell-Cattaneo dynamics.&lt;/p&gt;</description>
-      <pubDate>Wed, 02 Dec 2026 00:53:30 GMT</pubDate>
-      <guid isPermaLink="false">2612.02945v1</guid>
-      <dc:creator>Alexandre Serantes</dc:creator>
-    </item>
-    <item>
       <title>Future facilities: the Electron-Ion Collider</title>
       <link>http://arxiv.org/abs/2612.02917v1</link>
       <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Xuan Li&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-02&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-ex&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The future Electron-Ion Collider (EIC), which has received Critical Decision-3B (CD-3B) approval from the U.S. Department of Energy, is expected to begin operations in the mid-2030s. The EIC will deliver high-luminosity, high-energy electron+proton ($e+p$) and electron+nucleus ($e+A$) collisions, enabling precision studies of fundamental phenomena in Quantum Chromodynamics (QCD). Its broad scientific program will address the three-dimensional structure of nucleons and nuclei, the origin of the proton spin, and the processes of hadronization in different nuclear environments. The EIC project detector: ePIC detector, is being developed in accordance with the project timeline. This contribution will provide an overview of the EIC accelerator and the ePIC detector, including their design, anticipated operation schedule, and the new physics capabilities enabled by this facility.&lt;/p&gt;</description>
@@ -1899,20 +1928,6 @@
       <dc:creator>Giuliano Giacalone</dc:creator>
       <dc:creator>Clemens Werthmann</dc:creator>
       <dc:creator>Fabian Zhou</dc:creator>
-    </item>
-    <item>
-      <title>Observation of Scaling of Higher-Order Flow in a Unitary Fermi Gas</title>
-      <link>http://arxiv.org/abs/2611.05028v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Shuxian Yu, Zhijie Zhang, Yunyi Zhao, Shujin Deng, Meng-Zi Huang, Haibin Wu, Yu-Gang Ma&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-03&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; cond-mat.quant-gas&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Collective flow emerging from spatially anisotropic many-body systems is a fundamental manifestation of strongly interacting quantum matter, from ultracold quantum gases to the quark-gluon plasma created in relativistic heavy-ion collisions. Yet how collective flow emerges across different spatial harmonics and how dissipation modifies its evolution remain largely unexplored. Here we investigate the nonequilibrium expansion of a unitary Fermi gas initially confined in nearly homogeneous potentials with engineered angular deformations. By suddenly releasing the confinement, we resolve anisotropic flow harmonics up to the seventh order. Remarkably, after normalization and rescaling by the characteristic expansion timescale, the different harmonics and system sizes exhibit a universal early-time evolution. At longer times, this universality breaks down and we observe an approximately quadratic dependence of the harmonic attenuation on harmonic order, consistent with viscous acoustic scaling. Furthermore, temperature-dependent measurements reveal the role of shear viscosity in the dissipative evolution of higher-order flow. Our results open a new route to exploring the interplay between universal hydrodynamic expansion and dissipative transport, connecting collective dynamics in ultracold quantum gases with anisotropic flow in strongly interacting nuclear matter.&lt;/p&gt;</description>
-      <pubDate>Tue, 03 Nov 2026 15:04:31 GMT</pubDate>
-      <guid isPermaLink="false">2611.05028v1</guid>
-      <dc:creator>Shuxian Yu</dc:creator>
-      <dc:creator>Zhijie Zhang</dc:creator>
-      <dc:creator>Yunyi Zhao</dc:creator>
-      <dc:creator>Shujin Deng</dc:creator>
-      <dc:creator>Meng-Zi Huang</dc:creator>
-      <dc:creator>Haibin Wu</dc:creator>
-      <dc:creator>Yu-Gang Ma</dc:creator>
     </item>
   </channel>
 </rss>
