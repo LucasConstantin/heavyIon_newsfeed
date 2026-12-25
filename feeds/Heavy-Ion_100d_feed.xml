@@ -5,9 +5,46 @@
     <link>https://arxiv.org</link>
     <description>arXiv papers from search configuration: Heavy-Ion (100d)</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:13:35 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:13:58 GMT</lastBuildDate>
     <generator>rfeed v1.1.1</generator>
     <docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
+    <item>
+      <title>Two-kaon femtoscopy in Au+Au collisions at $\sqrt{s_{\rm NN}}=200$ GeV with PHENIX</title>
+      <link>http://arxiv.org/abs/2612.39423v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; S{á}ndor Lökös&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-23&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-ex&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Two-kaon Bose-Einstein correlation functions were studied in $\sqrt{s_{\rm NN}}=$200 GeV Au+Au collisions with PHENIX at the Relativistic Heavy Ion Collider (RHIC) at Brookhaven National Laboratory. The correlation functions were measured as a function of the one-dimensional relative momentum variable in the longitudinal co-moving system where the source is approximately spherical, and were characterized by Lévy-type correlation functions. The Lévy-index $α$, the Lévy scale parameter $R$ and the intercept parameter $λ$ were determined in three centrality intervals and three transverse mass ($m_{\rm T}$) intervals, and in two centrality intervals and four $m_{\rm T}$ intervals. The Lévy stability index $α$ shows no significant dependence on $m_{\rm T}$ or centrality while it is significantly different from the Gaussian ($α=2$) and the Cauchy ($α=1$) special cases in all investigated centrality intervals. The L{é}vy scale parameter $R(m_{\rm T})$ decreases with $m_{\rm T}$. Pion and kaon results were compared.&lt;/p&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 16:10:07 GMT</pubDate>
+      <guid isPermaLink="false">2612.39423v1</guid>
+      <dc:creator>S{á}ndor Lökös</dc:creator>
+    </item>
+    <item>
+      <title>Two-body radial correlations in light nuclei and mean transverse momentum fluctuations in fixed-target nucleus-nucleus collisions</title>
+      <link>http://arxiv.org/abs/2612.38819v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Xiang Fan, Nicolas Borghini&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-23&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We study the possibility to probe the radial (monopole) component of nuclear two-body correlations, associated with quantum fluctuations of the nucleus size, via measurements of transverse-momentum fluctuations in high-energy nucleus-nucleus collisions. Using different sets of ab initio configurations of $^{16}$O, we isolate long-range two-nucleon radial correlations from the size fluctuations: Nuclear lattice effective field theory (NLEFT) and variational Monte Carlo (VMC) predict radial correlations of opposite sign. This monopole component of intra-nuclear correlations results in event-by-event fluctuations of the transverse size of the initial state of lead-oxygen collisions. We simulate fixed-target Pb+O collisions at $\sqrt{s_{\rm NN}} = 70.9$ GeV with a hybrid McDIPPER + CLVisc + SMASH model that gives a fair description of the LHCb Pb+Ne and Pb+Ar flow data, and study the fluctuations of the event-averaged transverse momentum $p_T$ within the LHCb acceptance. We show that NLEFT and VMC configurations lead to sizable differences of order 20% in the mean-$p_T$ fluctuations. This demonstrates that mean-$p_T$ fluctuations are a promising probe of the monopole component of two-body nuclear correlations, complementary to low-energy spectroscopy.&lt;/p&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 10:51:06 GMT</pubDate>
+      <guid isPermaLink="false">2612.38819v1</guid>
+      <dc:creator>Xiang Fan</dc:creator>
+      <dc:creator>Nicolas Borghini</dc:creator>
+    </item>
+    <item>
+      <title>QCD equation of state for hydrodynamic evolution across critical surfaces</title>
+      <link>http://arxiv.org/abs/2612.38236v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Akihiko Monnai, Grégoire Pihan, Björn Schenke, Chun Shen&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-23&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We implement critical surfaces and first-order phase transitions in a four-dimensional model of the QCD equation of state with baryon, strangeness, and electric charge. The critical region of the three-dimensional Ising model is projected onto the crossover-type model of the equation of state NEOS-4D. The obtained equation of state is then applied to hydrodynamic simulations of the QCD matter created in relativistic nuclear collisions at a RHIC Beam Energy Scan energy. Numerical estimations indicate that the critical regions might leave imprints on the temperature and chemical potentials of the fireball. Rapidity distributions can be affected by the shape of the critical surfaces, but the effect is small.&lt;/p&gt;</description>
+      <pubDate>Wed, 23 Dec 2026 03:21:59 GMT</pubDate>
+      <guid isPermaLink="false">2612.38236v1</guid>
+      <dc:creator>Akihiko Monnai</dc:creator>
+      <dc:creator>Grégoire Pihan</dc:creator>
+      <dc:creator>Björn Schenke</dc:creator>
+      <dc:creator>Chun Shen</dc:creator>
+    </item>
+    <item>
+      <title>Observing Delbrück Scattering via monophoton production at hadron colliders</title>
+      <link>http://arxiv.org/abs/2612.37976v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Jonas Sommerfeldt, David d'Enterria&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-22&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The production of single-photon events via Delbrück scattering (DS) in ultraperipheral collisions (UPCs) at heavy-ion colliders is investigated. Closely related to light-by-light scattering, DS proceeds at leading order through three-photon fusion, $γγγ\toγ$, whereby a photon emitted by one of the colliding beams scatters off the Coulomb field of the opposing heavy-ion. Owing to its strong dependence on the nuclear charge, scaling as $Z^6$ in nucleus-nucleus (A-A) and $Z^4$ in proton-nucleus and electron-nucleus (p-A and e-A) UPCs, DS exhibits very large cross sections, peaked at forward rapidities. The total inclusive DS cross sections reach 61 b, 5.9 mb, and 3.8 mb in Pb-Pb, p-Pb, and e-Au UPCs at LHC and EIC energies, respectively. The prospects for observing this process, using zero-degree calorimeters as well as the LHCb, ALICE FoCal, and ePIC detectors, are discussed. The expected fiducial DS monophoton yields are very large, in particular, in the p-Pb and e-Au systems.&lt;/p&gt;</description>
+      <pubDate>Tue, 22 Dec 2026 21:56:04 GMT</pubDate>
+      <guid isPermaLink="false">2612.37976v1</guid>
+      <dc:creator>Jonas Sommerfeldt</dc:creator>
+      <dc:creator>David d'Enterria</dc:creator>
+    </item>
     <item>
       <title>IP-Glasma 2.0</title>
       <link>http://arxiv.org/abs/2612.37387v1</link>
@@ -230,31 +267,6 @@
       <guid isPermaLink="false">2612.31218v1</guid>
       <dc:creator>Josef Bobek</dc:creator>
       <dc:creator>Iurii Karpenko</dc:creator>
-    </item>
-    <item>
-      <title>Higher-form dualities for 2+1-dimensional stochastic fluids</title>
-      <link>http://arxiv.org/abs/2612.31217v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Avik Banerjee, Emanuele Falchi, Francisco Peña-Benítez, Piotr Surówka&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-18&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We show that the fluctuating hydrodynamics of an ordinary dissipative fluid can be written exactly as a (non-uniform) higher-form gauge theory. This holds at linear order and in the classical limit. We consider two cases, first a U(1) charge diffusion and then relativistic viscous fluids. We start from the Schwinger-Keldysh effective field theory and introduce the full fluctuating flux through a Gaussian rewriting. Integrating out the response fields then imposes the conservation laws as exact constraints on every fluctuating configuration. We solve these constraints with dual potentials, so that conservation holds off shell as a Bianchi identity. For charge diffusion in 2+1 dimensions, the dual is an abelian gauge field whose magnetic field is the charge density. Its local action is purely imaginary and has no Maxwell or Chern-Simons term. The dual has an electric 1-form symmetry, whose current is the winding current of the response Goldstone. For a relativistic viscous fluid, symmetry of the stress tensor turns the vector-valued dual one-forms into a symmetric tensor with linearized diffeomorphism invariance. The stress tensor is its linearized Einstein tensor, and the energy density is the linearized curvature of the spatial metric. The dual action is again only the dissipative Gaussian weight, and its electric sector realizes a dipole-like higher-form symmetry. We check that the dual theories reproduce the hydrodynamic modes, spectra and static susceptibilities. We also show that dynamical KMS symmetry, and hence detailed balance, holds in the dual description. Finally, we discuss relations to fracton-elasticity duality, to the open-system particle-vortex duality, and to the compact KPZ duality.&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 17:45:31 GMT</pubDate>
-      <guid isPermaLink="false">2612.31217v1</guid>
-      <dc:creator>Avik Banerjee</dc:creator>
-      <dc:creator>Emanuele Falchi</dc:creator>
-      <dc:creator>Francisco Peña-Benítez</dc:creator>
-      <dc:creator>Piotr Surówka</dc:creator>
-    </item>
-    <item>
-      <title>Integrable structures from holomorphic Chern-Simons</title>
-      <link>http://arxiv.org/abs/2612.31189v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Dimitrios Chatzis, Ryan A. Cullinan, Jake Stedman, Daniel C. Thompson&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-18&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We investigate the Hamiltonian structures underlying integrability in a class of four-dimensional field theories that can be obtained from holomorphic Chern-Simons theory on twistor space.
-  We use covariant phase space methods to establish the symplectic structure at the level of both the six-dimensional parent theory and its descendants. Using this, we derive the Hamiltonians associated with diffeomorphisms, and identify the semi-local symmetries of the four-dimensional theories as improper gauge transformations in six dimensions. We exhibit a Takiff current algebra which yields a four-dimensional analogue of the Maillet bracket.
-  By analogy with transport operators in two-dimensional integrable theories, we construct fundamental solutions of the spatial auxiliary linear problem. Exploiting its Dolbeault structure, we define these solutions, which we call Cauchy transport operators, by their Born series. We establish the Poisson algebra of these operators in full generality. We further specialise to the case of ``overlapping'' operators and, via a point-splitting procedure, formally resolve their end-point coincident limit, yielding a higher-dimensional analogue of RTT relations.
-  Under dimensional reduction, the Lax bracket becomes the two-dimensional Maillet bracket, and the Cauchy transport operator reduces to the usual transport operator. We illustrate our constructions by considering the four-dimensional Wess-Zumino-Witten and Leznov-Mukhtarov-Parkes models, showing agreement with direct calculations in these examples.&lt;/p&gt;</description>
-      <pubDate>Fri, 18 Dec 2026 17:22:54 GMT</pubDate>
-      <guid isPermaLink="false">2612.31189v1</guid>
-      <dc:creator>Dimitrios Chatzis</dc:creator>
-      <dc:creator>Ryan A. Cullinan</dc:creator>
-      <dc:creator>Jake Stedman</dc:creator>
-      <dc:creator>Daniel C. Thompson</dc:creator>
     </item>
     <item>
       <title>Evidence for nonextensive effects in the nuclear modification factor</title>
@@ -1429,16 +1441,6 @@
       <dc:creator>for the STAR Collaboration</dc:creator>
     </item>
     <item>
-      <title>Generalized energy correlators as probe of medium response to jets</title>
-      <link>http://arxiv.org/abs/2612.11915v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Liliana Apolinário, Andrey V. Sadofyev, Balbeer Singh&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-07&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Disentangling perturbative jet modifications from the medium response remains a major challenge in heavy-ion collisions, as both contributions enter jet observables at overlapping angular scales. We show that energy $ν$-correlators, a class of generalized energy correlators, provide an additional handle to distinguish these contributions through their dependence on a continuous parameter $ν$, which controls their sensitivity to different patterns of energy sharing among jet constituents. Decreasing $ν$ enhances the contribution of the soft, high-multiplicity medium response relative to that of perturbative jet modifications. Combining an analytical model with JEWEL simulations, we demonstrate that the difference between the correlators for jets with and without medium recoils increases substantially as $ν$ decreases. Our results establish generalized energy correlators as a promising tool to distinguish medium response from perturbative jet modification within a single class of observables.&lt;/p&gt;</description>
-      <pubDate>Mon, 07 Dec 2026 19:00:10 GMT</pubDate>
-      <guid isPermaLink="false">2612.11915v1</guid>
-      <dc:creator>Liliana Apolinário</dc:creator>
-      <dc:creator>Andrey V. Sadofyev</dc:creator>
-      <dc:creator>Balbeer Singh</dc:creator>
-    </item>
-    <item>
       <title>The polarization of thermal dileptons emitted in high-energy heavy-ion collisions</title>
       <link>http://arxiv.org/abs/2612.11368v1</link>
       <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Charles Gale, Han Gao, Xiang-Yu Wu, Greg Jackson, Sangyong Jeon&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-07&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Part of the electromagnetic radiation which appears during the relativistic collisions of nuclei manifests itself as virtual photons which eventually convert into lepton pairs. The importance of next-to-leading order (NLO) corrections in the strong interaction coupling to the computed electromagnetic thermal emission rates is emphasized. Considering only partonic sources, the polarization of those dileptons is computed in one of the popular reference frames used in such studies. The angular distribution of the thermal dileptons is affected by the local conditions at emission, and the parameter which contains this information is evaluated as a function of dilepton invariant mass and transverse momentum. The extent to which the dilepton yield and polarization distribution reveal conditions prevailing in the early stages of the collision process is discussed.&lt;/p&gt;</description>
@@ -1449,25 +1451,6 @@
       <dc:creator>Xiang-Yu Wu</dc:creator>
       <dc:creator>Greg Jackson</dc:creator>
       <dc:creator>Sangyong Jeon</dc:creator>
-    </item>
-    <item>
-      <title>Müller-Israel-Stewart versus Langevin description of charm-quark transport in an expanding quark-gluon plasma</title>
-      <link>http://arxiv.org/abs/2612.11028v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Ruwen Schulz, Federica Capellino, Silvia Masciocchi&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-07&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Heavy quarks are sensitive probes of the quark-gluon plasma (QGP) created in ultrarelativistic heavy-ion collisions. In the limit of multiple soft scatterings of the heavy quark off the light partons of the medium, its dynamics is described by a Fokker-Planck/Langevin equation. The lowest moments of that equation can be cast into a Müller-Israel-Stewart (MIS) hydrodynamic description of the heavy-quark conserved current. The purpose of this paper is twofold. First, we test the internal consistency of the hydrodynamic description for charm quarks on a boost-invariant, radially expanding QGP background for central Pb-Pb collisions. Second, we compare the kinetic and the hydrodynamic descriptions of charm quarks on the same QGP background during the fluid evolution and for transverse-momentum spectra obtained at freeze-out. We find that the level of agreement depends strongly on the treatment of the out-of-equilibrium distribution function at freeze-out and on the heavy-quark spatial diffusion coefficient $D_sT$.&lt;/p&gt;</description>
-      <pubDate>Mon, 07 Dec 2026 13:15:56 GMT</pubDate>
-      <guid isPermaLink="false">2612.11028v1</guid>
-      <dc:creator>Ruwen Schulz</dc:creator>
-      <dc:creator>Federica Capellino</dc:creator>
-      <dc:creator>Silvia Masciocchi</dc:creator>
-    </item>
-    <item>
-      <title>Bayesian constraints on baryon stopping and quark deconfinement from net-proton fluctuations</title>
-      <link>http://arxiv.org/abs/2612.10170v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Oleh Savchuk, Oleksandr Stashko&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-07&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Net-proton cumulant ratios measured in the RHIC Beam Energy Scan are widely studied as probes of the QCD critical point. Here we quantify how much of their collision-energy dependence arises from the initial stopping of baryon number and whether the data constrain a crossover from baryon stopping to quark stopping near the onset of deconfinement. The crossover energy $E_t$, crossover width $w$, hadron mobility $a_{11}$, local baryon-pair conservation strength $r_p$, and pair scaled variance $ω[\bar{B}]$ are inferred simultaneously from the scaled variance $ω$, skewness $Sσ$, and kurtosis $κσ^2$ of 0-5% central Au+Au collisions ($\sqrt{s_{NN}} = 7.7$-200 GeV) reported by the STAR Collaboration. Pure baryon stopping is strongly disfavored. By contrast, the five-parameter crossover model and the three-parameter model of quark stopping with recombination across the full scan have nearly equal Bayesian evidence, with a log Bayes factor $\ln B = +0.3$ under independent uncertainties. Incorporating statistical correlations among the cumulant ratios via a new model-closed multinomial covariance method yields $\ln B = -0.4$. If a crossover occurs within the scan, it is restricted to low collision energies, $E_t = 9.7^{+1.3}_{-1.2}$ GeV, well below the 14-20 GeV range previously assumed. The data also tightly constrain the hadron mobility to $a_{11} = 0.58 \pm 0.02$ and favor sub-Poissonian pair-multiplicity fluctuations, $ω[\bar{B}] = 0.50^{+0.21}_{-0.22}$, consistent with canonical expectations for both hadronic and quark degrees of freedom.&lt;/p&gt;</description>
-      <pubDate>Mon, 07 Dec 2026 01:31:38 GMT</pubDate>
-      <guid isPermaLink="false">2612.10170v1</guid>
-      <dc:creator>Oleh Savchuk</dc:creator>
-      <dc:creator>Oleksandr Stashko</dc:creator>
     </item>
     <item>
       <title>Bounds on anomalous neutral quartic gauge couplings via light-by-light scattering in ultraperipheral p-p, p-Pb, and Pb-Pb collisions at the LHC and FCC-hh</title>
