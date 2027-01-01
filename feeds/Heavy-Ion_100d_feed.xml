@@ -5,9 +5,103 @@
     <link>https://arxiv.org</link>
     <description>arXiv papers from search configuration: Heavy-Ion (100d)</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:13:08 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:15:13 GMT</lastBuildDate>
     <generator>rfeed v1.1.1</generator>
     <docs>https://github.com/svpino/rfeed/blob/master/README.md</docs>
+    <item>
+      <title>Azimuthal asymmetries of nuclei produced in nucleus-nucleus collisions at intermediate energies</title>
+      <link>http://arxiv.org/abs/2612.49027v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Riza Ogul, Nihal Buyukcizmeci, Alexander Botvina, Tom Reichert, Marcus Bleicher&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-30&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The production of nuclei in nucleus-nucleus reactions at intermediate energies may lead to essential asymmetries in their momentum distributions. As an instructive example we consider mid-central collisions of $^{108}$Sn + $^{112}$Sn at 270 MeV/nucleon. We suggest that the nuclei are formed at subnuclear density from the dynamically produced baryons in the phase coexistence region of the nuclear liquid-gas phase transition during the expansion of nuclear matter. Our theoretical approach consists of the Ultra-relativistic Quantum Molecular Dynamics (UrQMD) model which describes the production of new baryons, and the evolution of nuclear matter toward low density. Then the Statistical Multifragmentation Model (SMM) describes the nucleation, i.e. the formation of final nuclei, based on the local equilibrium concept. We explain how the spatial and momentum asymmetry of the produced nuclei is generated in these reactions, and emphasize the special role of the spectator residues. Finally, we compare our calculations to recent experimental data.&lt;/p&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 18:16:41 GMT</pubDate>
+      <guid isPermaLink="false">2612.49027v1</guid>
+      <dc:creator>Riza Ogul</dc:creator>
+      <dc:creator>Nihal Buyukcizmeci</dc:creator>
+      <dc:creator>Alexander Botvina</dc:creator>
+      <dc:creator>Tom Reichert</dc:creator>
+      <dc:creator>Marcus Bleicher</dc:creator>
+    </item>
+    <item>
+      <title>On the nature of the high temperature phase of QCD</title>
+      <link>http://arxiv.org/abs/2612.48997v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Saumen Datta&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-30&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;At $T_χ\approx$ 155 MeV, hadronic matter at zero
+  baryon density undergoes a crossover to a chiral symmetry restored
+  phase, commonly dubbed {\em quark-gluon plasma} (QGP).
+  For temperatures up to a few times $T_χ$, the QGP is very strongly
+  interacting and difficult to handle theoretically. This has led to
+  efforts to find a simple description of the medium in terms of some
+  degrees of freedom other than quarks and gluons.
+  Based on some counterintuitive lattice results in the chiral
+  symmetry restored phase and large $N_c$ arguments, it has recently
+  been proposed that the chiral symmetry restoration does not lead to
+  deconfinement of the color degrees of freedom. In this
+  report I will examine whether such a picture is consistent with
+  what we know about this phase from lattice.&lt;/p&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 17:59:15 GMT</pubDate>
+      <guid isPermaLink="false">2612.48997v1</guid>
+      <dc:creator>Saumen Datta</dc:creator>
+    </item>
+    <item>
+      <title>Probing intrinsic nuclear many-body correlations through jet quenching</title>
+      <link>http://arxiv.org/abs/2612.48982v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Hadi Mehrabpour, Fatemeh Elahi&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-30&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Jet quenching probes the matter created in nuclear collisions. We show that it also encodes nuclear structure beyond nucleon pairs. For binary hard production and additive opacity, we derive an exact hierarchy linking opacity moments to nuclear many-body densities. Ensembles with identical pair densities, rms sizes, and quadrupole shapes can exhibit different opacity fluctuations. Across four energy-loss models constrained by LHC jet measurements, loss-ellipticity correlations distinguish pair-matched heavy-nucleus ensembles even after matching size, ellipticity, and activity.&lt;/p&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 17:55:06 GMT</pubDate>
+      <guid isPermaLink="false">2612.48982v1</guid>
+      <dc:creator>Hadi Mehrabpour</dc:creator>
+      <dc:creator>Fatemeh Elahi</dc:creator>
+    </item>
+    <item>
+      <title>Flavor composition and the two-point energy-correlator peak in proton-proton collisions from 200 GeV to 13 TeV</title>
+      <link>http://arxiv.org/abs/2612.48878v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Roli Esha&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-30&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-ex&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The effect of jet flavor composition on the peak of the two-point energy correlator is studied in Pythia 8 simulations of proton-proton collisions at 200 GeV and 13 TeV. After underlying-event subtraction, the jet transverse momentum spectra are matched and the quark fractions are exchanged between the two energies. For 15-20 GeV jets, the change in quark fraction accounts for 61% of the inclusive peak shift under ancestry labeling and 46% under nearest-parton matching, averaged over all exchange orders. The difference in attribution for the same inclusive shift persists with a common tune and decreases when unlabeled jets are grouped with gluons. In a separate dijet study, quark fractions inferred from charged-particle multiplicity depend on the track momentum threshold. The angular tests do not reject the extracted distributions even when the inferred fractions fall below the ancestry lower bounds. These results illustrate the need for independent constraints on flavor composition when interpreting peak shifts in heavy-ion collisions.&lt;/p&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 17:05:42 GMT</pubDate>
+      <guid isPermaLink="false">2612.48878v1</guid>
+      <dc:creator>Roli Esha</dc:creator>
+    </item>
+    <item>
+      <title>Dissipative Spin Magnetohydrodynamics in the non-extensive regime</title>
+      <link>http://arxiv.org/abs/2612.48461v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Bhagyarathi Sahoo, Captain R. Singh&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-30&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We build on recent advances in dissipative fluid dynamics with spin in relativistic matter by extending them to the nonextensive domain. In this framework, nonextensive statistics are governed by the parameter $q$, which defines a unique local equilibrium distinct from that in conventional hydrodynamic models. Using the nonextensive spin-dependent distribution function for a system of particles and antiparticles, we derive the thermodynamic expression for charge current, diagonal components of the energy-momentum tensor, spin tensor, and entropy current. We employ the nonextensive Boltzmann transport equation under the relaxation-time approximation to evaluate transport coefficients such as heat conductivity, shear viscosity, and bulk viscosity. Furthermore, we extend our analysis to evaluate the leading-order electromagnetic-field corrections to the transport coefficients by treating the external field perturbatively within the first-order gradient expansion. This study offers new insights into the relevance of nonextensive dissipative spin hydrodynamics for systems produced in relativistic heavy-ion collisions, incorporating leading-order dissipative corrections.&lt;/p&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 13:41:28 GMT</pubDate>
+      <guid isPermaLink="false">2612.48461v1</guid>
+      <dc:creator>Bhagyarathi Sahoo</dc:creator>
+      <dc:creator>Captain R. Singh</dc:creator>
+    </item>
+    <item>
+      <title>Impact of electromagnetic interaction on spectra of charged pions generated in thermal model of few-GeV heavy-ion collisions</title>
+      <link>http://arxiv.org/abs/2612.48305v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Szymon Harabasz&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-30&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;In heavy-ion collisions at energies of a few GeV, hadronic matter with high baryochemical potential $μ_\mathrm{B}$ is formed after stopping of incoming nucleons in the collision region. This baryon-rich matter has positive net electric charge, interaction with which has a noticeable effect on spectra of charged particles. A proper description of this effect in models is necessary to describe experimental data. Based on the output from the THERMal heavy IoN generATOR 2 (THERMINATOR 2), which encompasses positions and momenta at the freeze-out of all particles in a single event, it is possible to implement a fully dynamical solver for the equations of motion of particles interacting through the Lienard-Wiechert potential. In this way, modifications of the spectra with respect to the case without the electromagnetic interaction can be reproduced reasonably well. Pion spectra modified by electromagnetic interaction are sensitive to the charge density and thus the size of the system at the freeze-out.&lt;/p&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 11:51:52 GMT</pubDate>
+      <guid isPermaLink="false">2612.48305v1</guid>
+      <dc:creator>Szymon Harabasz</dc:creator>
+    </item>
+    <item>
+      <title>Energy dependence of particle production, flow dynamics, and particle-number fluctuations in Au+Au collisions at RHIC</title>
+      <link>http://arxiv.org/abs/2612.48232v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Gauri Devi, Sunidhi Saxena, B. K. Singh&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-30&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-ex&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The production of multi-strange ($φ$ and $Ω$) particles in Au+Au collisions at $\sqrt{s_{NN}} =$ 11.5 - 200 GeV within HYDJET++ framework is systematically investigated to explore the beam-energy dependence in relativistic heavy-ion collisions. The nuclear modification factor, $R_{cp}$, elliptic flow, $(v_2)$ of strange hadrons is analyzed to examine the evolution of collective behavior and the freeze-out characteristics of the expanding medium. Additionally, the study focuses on differences between cumulants of meson versus baryon number distribution and non strange versus strange number distribution. The model results reproduce the overall experimental trends across the RHIC Beam Energy Scan. Further, the energy dependence of the flow observables demonstrates a gradual enhancement of collective motion with increasing collision energy, providing evidence for the stronger development of partonic collectivity in the produced medium. Fluctuations observations describe well particle production and matter- antimatter asymmetry at lower RHIC energies. The HYDJET++ model provides additional constraints on the freeze-out dynamics, parton energy loss, and transport properties of hot and dense QCD matter created during collisions.&lt;/p&gt;</description>
+      <pubDate>Wed, 30 Dec 2026 11:07:33 GMT</pubDate>
+      <guid isPermaLink="false">2612.48232v1</guid>
+      <dc:creator>Gauri Devi</dc:creator>
+      <dc:creator>Sunidhi Saxena</dc:creator>
+      <dc:creator>B. K. Singh</dc:creator>
+    </item>
+    <item>
+      <title>A molecular X(3872) cannot be enhanced in Pb--Pb collisions</title>
+      <link>http://arxiv.org/abs/2612.44970v2</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; N. Armesto, G. Cianti, M. A. Escobedo, E. G. Ferreiro, D. Germani, V. Lopez-Pardo, E. Nebbia, A. Pilloni, A. D. Polosa, G. Recine, L. Rodríguez-Lamas&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-29&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ex&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The CMS collaboration has measured the X(3872)-to-psi(2S) yield ratio in Pb--Pb collisions at 15 &lt; pT &lt; 50 GeV, with a central value about ten times larger than in pp, suggesting an X(3872) nuclear modification factor above one. We show that a loosely bound DD* molecule cannot do this. At these pT values the molecule forms in vacuum, long after the fireball has dissolved, so the medium cannot act on its binding: all that matters is how many DD* pairs emerge with small relative momentum. Pairs born at the same hard vertex can only be depleted by the medium, which pushes them out of the pT window and smears their relative momentum away from threshold. Pairs from different vertices, however abundant in central collisions, are too rarely close in momentum to matter. Under general assumptions this yields an upper bound: a molecular X(3872) cannot be less suppressed than open charm at the same pT, so its nuclear modification factor lies well below one. Semi-analytic estimates and simulations with the parton and hadron cascade model PACIAE, which reproduces the measured prompt D^0 spectra, confirm the bound. A measurement of the X(3872)/D^0 ratio in Pb--Pb at the level of tens of percent would be decisive: for a molecule, it must fall well below its pp value.&lt;/p&gt;</description>
+      <pubDate>Tue, 29 Dec 2026 20:16:05 GMT</pubDate>
+      <guid isPermaLink="false">2612.44970v2</guid>
+      <dc:creator>N. Armesto</dc:creator>
+      <dc:creator>G. Cianti</dc:creator>
+      <dc:creator>M. A. Escobedo</dc:creator>
+      <dc:creator>E. G. Ferreiro</dc:creator>
+      <dc:creator>D. Germani</dc:creator>
+      <dc:creator>V. Lopez-Pardo</dc:creator>
+      <dc:creator>E. Nebbia</dc:creator>
+      <dc:creator>A. Pilloni</dc:creator>
+      <dc:creator>A. D. Polosa</dc:creator>
+      <dc:creator>G. Recine</dc:creator>
+      <dc:creator>L. Rodríguez-Lamas</dc:creator>
+    </item>
     <item>
       <title>Revealing the Cronin effect through Drell-Yan in p-A collisions</title>
       <link>http://arxiv.org/abs/2612.47114v1</link>
@@ -23,6 +117,29 @@
       <dc:creator>Syed Afrid Jahan</dc:creator>
       <dc:creator>Syed Faraz Mohd Mehdi</dc:creator>
       <dc:creator>J. Akash Raj</dc:creator>
+    </item>
+    <item>
+      <title>Phonon structure of low-lying $1^-$ states in semi-magic $^{50}$Ti</title>
+      <link>http://arxiv.org/abs/2612.47215v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; B. Kelly, M. Spieker, U. Friman-Gayer, E. Litvinova, N. Tsoneva, L. T. Baby, T. Beck, A. L. Conley, S. W. Finch, J. Isaak, Krishi Chayan, H. Pai, N. Pietralla, D. Savran, W. Tornow, V. Werner&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-29&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-ex&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Data from one-neutron transfer $(d,p)$ and real-photon scattering $(γ,γ')$ experiments were combined with previously reported data from inelastic electron scattering to investigate the microscopic origin of low-lying electric dipole, $E1$, strength in the semi-magic nucleus $^{50}$Ti. The extracted $(d,p)$ spectroscopic factors and isovector $B(E1)$ strengths were compared to predictions made with the energy-density functional plus quasiparticle-phonon model theory (EQPM) and the relativistic equation of motion method (REOM$^3$). The detailed comparison suggests that most low-lying $1^-$ states of $^{50}$Ti are not simple neutron single-particle states and that the one-particle-one-hole configurations probed in the $(d,p)$ reaction contribute only in a minor way to the overall $B(E1)$ strength. In contrast to heavier nuclei like $^{120}$Sn and $^{208}$Pb, the weights of complex configurations in the states' wavefunctions, predicted by the two theoretical models, appear to be much larger for the low-lying $1^-$ states. The results obtained in this manuscript suggest that the microscopic structure of the low-lying $E1$ strength is not universal. Instead, it appears to change with the location on the nuclear chart and, more generally, to depend on nuclear shell structure.&lt;/p&gt;</description>
+      <pubDate>Tue, 29 Dec 2026 18:16:53 GMT</pubDate>
+      <guid isPermaLink="false">2612.47215v1</guid>
+      <dc:creator>B. Kelly</dc:creator>
+      <dc:creator>M. Spieker</dc:creator>
+      <dc:creator>U. Friman-Gayer</dc:creator>
+      <dc:creator>E. Litvinova</dc:creator>
+      <dc:creator>N. Tsoneva</dc:creator>
+      <dc:creator>L. T. Baby</dc:creator>
+      <dc:creator>T. Beck</dc:creator>
+      <dc:creator>A. L. Conley</dc:creator>
+      <dc:creator>S. W. Finch</dc:creator>
+      <dc:creator>J. Isaak</dc:creator>
+      <dc:creator>Krishi Chayan</dc:creator>
+      <dc:creator>H. Pai</dc:creator>
+      <dc:creator>N. Pietralla</dc:creator>
+      <dc:creator>D. Savran</dc:creator>
+      <dc:creator>W. Tornow</dc:creator>
+      <dc:creator>V. Werner</dc:creator>
     </item>
     <item>
       <title>Identified-hadron directed flow in Au+Au collisions at $\sqrt{s_{NN}}=27$ GeV from updated AMPT calculations</title>
@@ -44,6 +161,15 @@
       <dc:creator>Aswathy Menon Kavumpadikkal Radhakrishnan</dc:creator>
       <dc:creator>Raghunath Sahoo</dc:creator>
       <dc:creator>Gergely Gábor Barnaföldi</dc:creator>
+    </item>
+    <item>
+      <title>Color Randomization Makes Heavy-Quark Spin Relaxation Perturbative</title>
+      <link>http://arxiv.org/abs/2612.47938v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Zi-Hao Liu, Mei Huang&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-29&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Static magnetic fields in a quark-gluon plasma have no perturbative screening mass. We show that the spin relaxation rate of a heavy quark at rest is nevertheless perturbatively calculable at leading order. Debye-screened Coulomb scattering randomizes the adjoint color carried between chromomagnetic insertions before the field decays. At weak coupling $g$ and temperature $T$, this cuts off the infrared logarithm at $q_c\sim g^{4/3}T\gg g^2T$. We calculate the constant accompanying $(4/3)\ln(1/g)$ and test the predicted color dependence in real-time classical SU(2) simulations.&lt;/p&gt;</description>
+      <pubDate>Tue, 29 Dec 2026 07:42:38 GMT</pubDate>
+      <guid isPermaLink="false">2612.47938v1</guid>
+      <dc:creator>Zi-Hao Liu</dc:creator>
+      <dc:creator>Mei Huang</dc:creator>
     </item>
     <item>
       <title>Gapless shear dynamics under explicit translation breaking</title>
@@ -152,6 +278,18 @@
       <dc:creator>Bedangadas Mohanty</dc:creator>
     </item>
     <item>
+      <title>Jet quenching in oxygen-oxygen collisions at 5.36 TeV with a Pb--Pb-calibrated JETSCAPE model</title>
+      <link>http://arxiv.org/abs/2612.47939v1</link>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Neelkamal Mallick, Kyeongho Lee, Dong Jo Kim, Suraj Prasad, Eun-Joo Kim&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-28&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Recent measurements of collective flow and high-$p_{\rm T}$ yield suppression in OO and Ne--Ne collisions have strengthened the case for a deconfined medium in light-ion systems at the LHC. These collisions offer a controlled setting in which to study the system-size dependence of parton energy loss. We present JETSCAPE calculations of the nuclear modification factor ($R_{\rm AA}$) for charged hadrons and charged jets, and of the per-trigger yield modification ($I_{\rm AA}$), in OO collisions at $\sqrt{s_{\rm NN}}=5.36$ TeV. The initial-state geometry is modeled using \trento\ with $α$-cluster nuclear configurations of $^{16}$O described by PGCM calculations. The subsequent medium evolution is described by a boost-invariant viscous hydrodynamic model with MUSIC. For the description of parton energy loss, a multistage framework consisting of MATTER+LBT models is used, with parameters constrained by hadron and jet suppression measurements in Pb--Pb collisions at the LHC. Initial-state nuclear effects are incorporated through the EPPS16 nuclear parton distribution functions for $^{16}$O, while free-proton parton distributions are used for the pp reference. The nuclear PDF contribution is obtained by repeating the calculation without the nuclear modification. The $I_{\rm AA}$ results are compared with the PYTHIA 8 Angantyr baseline, which estimates the size of event-activity selection effects. The minimum-bias charged-hadron $R_{\rm AA}$ lies above the CMS measurement for $8&lt;p_{\rm T}&lt;30$ GeV/$c$.&lt;/p&gt;</description>
+      <pubDate>Mon, 28 Dec 2026 17:34:35 GMT</pubDate>
+      <guid isPermaLink="false">2612.47939v1</guid>
+      <dc:creator>Neelkamal Mallick</dc:creator>
+      <dc:creator>Kyeongho Lee</dc:creator>
+      <dc:creator>Dong Jo Kim</dc:creator>
+      <dc:creator>Suraj Prasad</dc:creator>
+      <dc:creator>Eun-Joo Kim</dc:creator>
+    </item>
+    <item>
       <title>Jet wakes from late-time asymptotics</title>
       <link>http://arxiv.org/abs/2612.45169v1</link>
       <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Xin An, Michał Spaliński&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-28&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We study the response of longitudinally expanding quark-gluon plasma to an energetic parton. The medium is described by Müller--Israel--Stewart theory linearized around the Bjorken attractor. We find that at late proper times, the asymptotic jet-induced particular solution is a transseries whose leading term is described by a power law determined by the energy-loss mechanism with exponential corrections that are essential for the jet-wake structure. The asymptotic solution serves as a good approximation to the full numerical results and also shows how the spatial distribution of the wake depends on the characteristic propagation speeds, featuring the transition from the subsonic to the supersonic regime. Our results provide an analytic description of jet wakes in an expanding viscous medium. In particular, we focus on the vorticity channel, whose transition velocity is relatively small and which can serve as an input for the spin polarization observables measured in heavy-ion collision experiments.&lt;/p&gt;</description>
@@ -200,18 +338,6 @@
       <dc:creator>Baoyi Chen</dc:creator>
     </item>
     <item>
-      <title>Curvature-Coupled Axiogenesis from $\mathcal N=1$ Supergravity</title>
-      <link>http://arxiv.org/abs/2612.42297v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Bum-Hoon Lee, Nils A. Nilsson, Masroor C. Pookkillath, Somyadip Thakur, Lu Yin&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-25&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We construct a model of axiogenesis in four-dimensional $\mathcal N=1$ supergravity in which the modulus of a rotating Peccei-Quinn field couples to the Ricci scalar and the Gauss-Bonnet density. These couplings modify both the angular velocity that biases baryon production and the expansion rate during electroweak freeze-out. For standard axiogenesis, we derive the condition under which the rotating field temporarily dominates the expansion. We then calculate how curvature changes the angular velocity that biases baryon production and how finite reaction rates affect the asymmetry that survives as the plasma cools. For an ideal radiation bath at fixed temperature and charge density, the leading Ricci correction to the stationary yield changes sign when the condensate pressure reaches one third of its energy density. A positive logarithmic Gauss-Bonnet coupling enhances the magnitude of the yield on both sides of this transition. For weak radial couplings, both scalar modes are stable at short wavelengths on a condensate-dominated background, with the angular mode propagating at the speed of light.&lt;/p&gt;</description>
-      <pubDate>Fri, 25 Dec 2026 17:26:40 GMT</pubDate>
-      <guid isPermaLink="false">2612.42297v1</guid>
-      <dc:creator>Bum-Hoon Lee</dc:creator>
-      <dc:creator>Nils A. Nilsson</dc:creator>
-      <dc:creator>Masroor C. Pookkillath</dc:creator>
-      <dc:creator>Somyadip Thakur</dc:creator>
-      <dc:creator>Lu Yin</dc:creator>
-    </item>
-    <item>
       <title>Charge-Dependent Flow Fluctuations from Event-by-Event Electromagnetic Fields in Heavy-Ion Collisions</title>
       <link>http://arxiv.org/abs/2612.41950v1</link>
       <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Lin-Jian Li, Diyu Shen, Xin-Li Zhao&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-25&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The electromagnetic fields in heavy-ion collisions have gained wide interest not only because of their extreme strength (tens of thousands of times stronger than typical neutron-star magnetic fields), but also because of their critical role in the novel chiral anomaly transport phenomenon, known as the chiral magnetic effect. Charge-dependent collective flow has been used to investigate the electromagnetic response of the quark-gluon plasma (QGP). However, fluctuations in the electromagnetic fields remain largely unexplored experimentally. In this work, we study how event-by-event electromagnetic field fluctuations affect the charge-dependent flow. We use the iEBE-VISHNU model as in Refs.~\cite{Gursoy:2014aka,Gursoy:2018yai} but with event-by-event Glauber initial conditions in Au+Au collisions at $\sqrt{s_{NN}}=$ 200 GeV. The results show that the fluctuations of electromagnetic fields could induce sizable charge-dependent flow fluctuations which are comparable to the strength of the event-averaged charge-splitting effects. We study the in-plane and out-of-plane fluctuations using flow coefficients $Δv_n = v_n^+ - v_n^-$ and the corresponding orthogonal quantity $Δa_n$ between $π^+$ and $π^-$. We find that the Gaussian widths of the event-by-event fluctuations increase with impact parameter for both coefficients. We further separate the rapidity-odd and even components of these fluctuations and find that the rapidity-odd components have clear rapidity dependence, whereas the rapidity-even components depend weakly on rapidity.&lt;/p&gt;</description>
@@ -220,30 +346,6 @@
       <dc:creator>Lin-Jian Li</dc:creator>
       <dc:creator>Diyu Shen</dc:creator>
       <dc:creator>Xin-Li Zhao</dc:creator>
-    </item>
-    <item>
-      <title>Emergent Spacetime as Emergent Type III$_1$: A Free-Fermion Study</title>
-      <link>http://arxiv.org/abs/2612.41915v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Vaibhav Gautam, Victoria Venken, Masahito Yamazaki, Mengyang Zhang&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-25&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We propose using the type classification of von Neumann algebras to study how spacetime emerges from matrix degrees of freedom. At finite $N$, the full observable algebras of matrix models are of type I, whereas local algebras in relativistic quantum field theory are of type III$_1$ under broad assumptions. Motivated by the free fermion description of $c=1$ matrix quantum mechanics, we show how a type III$_1$ factor arises from free fermions in the large-$N$ limit. The construction has three steps. First, the large-$N$ limit of the normalized trace at fixed filling fraction, strictly between zero and one, yields the hyperfinite type II$_1$ factor. Second, for one-particle Hamiltonians with a scale-free spectrum, including the inverted harmonic oscillator, the crossed product by time translations is a type II$_\infty$ factor. Third, rescaling the energy induces a trace-scaling flow on this factor, and the crossed product by this flow is the hyperfinite type III$_1$ factor. We discuss how the two crossed products might relate to the emergence of time and space in the collective field theory.&lt;/p&gt;</description>
-      <pubDate>Fri, 25 Dec 2026 08:07:48 GMT</pubDate>
-      <guid isPermaLink="false">2612.41915v1</guid>
-      <dc:creator>Vaibhav Gautam</dc:creator>
-      <dc:creator>Victoria Venken</dc:creator>
-      <dc:creator>Masahito Yamazaki</dc:creator>
-      <dc:creator>Mengyang Zhang</dc:creator>
-    </item>
-    <item>
-      <title>Investigating the initial- and final-state effects on higher-order fluctuations of the mean transverse momentum at the LHC</title>
-      <link>http://arxiv.org/abs/2612.41715v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Chao Zhang, Siyu Tang, Xin-Li Zhao, Guo-Liang Ma, You Zhou, Zi-Wei Lin&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-25&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Higher-order fluctuations of event-by-event mean transverse momentum ($p_T$) may provide novel constraints on the initial state dynamics of ultra-relativistic nuclear collisions and the subsequent evolution of the produced medium. Following the first experimental measurements of the skewness and kurtosis of mean-$p_T$ fluctuations published recently, we investigate these observables within A Multi-Phase Transport (AMPT) model for pp collisions at $\sqrt{s}=5.02$~TeV, Pb+Pb collisions at $\sqrt{s_{\rm NN}}=5.02$~TeV, and Xe+Xe collisions at $\sqrt{s_{\rm NN}}=5.44$~TeV. The model provides a quantitatively reasonable description of the measured standardized skewness, intensive skewness, and kurtosis over a broad range of system sizes, and reproduces the experimentally observed non-monotonic behavior of the intensive skewness. We further investigate the influence of final-state interactions and the local scaling properties of the initial conditions. Our results demonstrate that skewness is particularly sensitive to both effects, especially in semi-central and central collisions, whereas kurtosis exhibits only weak sensitivity. These findings establish higher-order mean-$p_T$ fluctuations, and skewness in particular, as powerful probes of the initial-state structure and collective dynamics in high-energy hadronic and nuclear collisions.&lt;/p&gt;</description>
-      <pubDate>Fri, 25 Dec 2026 03:34:09 GMT</pubDate>
-      <guid isPermaLink="false">2612.41715v1</guid>
-      <dc:creator>Chao Zhang</dc:creator>
-      <dc:creator>Siyu Tang</dc:creator>
-      <dc:creator>Xin-Li Zhao</dc:creator>
-      <dc:creator>Guo-Liang Ma</dc:creator>
-      <dc:creator>You Zhou</dc:creator>
-      <dc:creator>Zi-Wei Lin</dc:creator>
     </item>
     <item>
       <title>Non-Gaussian Momentum Transfer in Heavy-Quark Langevin Dynamics: A Metropolis-Hastings Approach</title>
@@ -445,23 +547,6 @@
       <dc:creator>Kaiyu Fu</dc:creator>
       <dc:creator>Biaogang Wu</dc:creator>
       <dc:creator>Ralf Rapp</dc:creator>
-    </item>
-    <item>
-      <title>A molecular X(3872) cannot be enhanced in Pb--Pb collisions</title>
-      <link>http://arxiv.org/abs/2612.44970v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; N. Armesto, G. Cianti, M. A. Escobedo, E. G. Ferreiro, D. Germani, V. Lopez-Pardo, E. Nebbia, A. Pilloni, A. D. Polosa, G. Recine&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-12-19&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ex&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The CMS collaboration has measured the X(3872)-to-psi(2S) yield ratio in Pb--Pb collisions at 15 &lt; pT &lt; 50 GeV, with a central value about ten times larger than in pp, suggesting an X(3872) nuclear modification factor above one. We show that a loosely bound DD* molecule cannot do this. At these pT values the molecule forms in vacuum, long after the fireball has dissolved, so the medium cannot act on its binding: all that matters is how many DD* pairs emerge with small relative momentum. Pairs born at the same hard vertex can only be depleted by the medium, which pushes them out of the pT window and smears their relative momentum away from threshold. Pairs from different vertices, however abundant in central collisions, are too rarely close in momentum to matter. Under general assumptions this yields an upper bound: a molecular X(3872) cannot be less suppressed than open charm at the same pT, so its nuclear modification factor lies well below one. Semi-analytic estimates and simulations with the parton and hadron cascade model PACIAE, which reproduces the measured prompt D^0 spectra, confirm the bound. A measurement of the X(3872)/D^0 ratio in Pb--Pb at the level of tens of percent would be decisive: for a molecule, it must fall well below its pp value.&lt;/p&gt;</description>
-      <pubDate>Sat, 19 Dec 2026 13:47:24 GMT</pubDate>
-      <guid isPermaLink="false">2612.44970v1</guid>
-      <dc:creator>N. Armesto</dc:creator>
-      <dc:creator>G. Cianti</dc:creator>
-      <dc:creator>M. A. Escobedo</dc:creator>
-      <dc:creator>E. G. Ferreiro</dc:creator>
-      <dc:creator>D. Germani</dc:creator>
-      <dc:creator>V. Lopez-Pardo</dc:creator>
-      <dc:creator>E. Nebbia</dc:creator>
-      <dc:creator>A. Pilloni</dc:creator>
-      <dc:creator>A. D. Polosa</dc:creator>
-      <dc:creator>G. Recine</dc:creator>
     </item>
     <item>
       <title>Conference highlights: jets</title>
@@ -1828,14 +1913,6 @@
       <dc:creator>Jerzy Łukasik</dc:creator>
     </item>
     <item>
-      <title>Observation of Strong Directed Flow for $φ$ Mesons in the High Baryon Density Region at RHIC</title>
-      <link>http://arxiv.org/abs/2611.20400v2</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Guangyu Zheng&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-17&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-ex&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We report measurements of the rapidity-odd directed flow ($v_{1}$) of $φ$ mesons in 10--40\% Au+Au collisions at $\sqrt{sNN}=3.0$--4.5 GeV from the STAR fixed-target program at RHIC, together with the collider-energy measurement at $\sqrt{sNN}=7.7$ GeV. Despite its mesonic nature, the $φ$-meson $v_{1}$ exhibits a magnitude comparable to that of protons and $Λ$ baryons and is significantly larger than that of $K^{0}_{S}$ mesons in the high-baryon-density region. Comparisons with UrQMD calculations indicate that the observed $φ$-meson directed flow is consistent with production through high-mass baryon resonances and the collective motion of baryons influenced by baryonic mean-field interactions. These results provide new experimental constraints on baryon-resonance production and strange-hadron transport dynamics in dense QCD matter.&lt;/p&gt;</description>
-      <pubDate>Tue, 17 Nov 2026 08:42:19 GMT</pubDate>
-      <guid isPermaLink="false">2611.20400v2</guid>
-      <dc:creator>Guangyu Zheng</dc:creator>
-    </item>
-    <item>
       <title>Unraveling QCD dynamics via charm-tagged jets with ALICE at the LHC</title>
       <link>http://arxiv.org/abs/2611.21491v1</link>
       <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Emma Yeats&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-16&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ex&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;The study of jet substructure provides tests of Quantum Chromodynamics (QCD) and offers differential ways to study hadronization mechanisms. QCD predicts that jet radiation patterns depend on the mass and color charge of the initiating parton. Parton showers are sensitive to the different Casimir factors of quarks and gluons, and to the parton mass through the dead-cone effect. In this talk, we present three sets of $\textrm{D}^0$-meson-tagged jet measurements. First, we present the first measurement of the Energy-Energy Correlator (EEC) for $\textrm{D}^0$-meson-tagged jets. This observable reveals the detailed structure of QCD radiation from heavy quarks, allowing for a distinction between perturbative and non-perturbative effects in charm-quark showers. We then discuss measurements of the angular differences between three different axis definitions inside the jets. The three definitions offer different sensitivity to wide-angle soft radiation and systematically probe the radiation pattern from charm quarks. The final measurement regards jet angularities, which characterize the weighted angular distribution of the jet constituents. These powerful observables probe the parton shower, with sensitivity to parton-mass and Casimir-factor related effects that can be tuned by adjusting the importance of wide-angle radiation.&lt;/p&gt;</description>
@@ -1852,39 +1929,6 @@
       <dc:creator>Jian-Wei Qiu</dc:creator>
       <dc:creator>Kazuhiro Watanabe</dc:creator>
       <dc:creator>Jia-Yue Zhang</dc:creator>
-    </item>
-    <item>
-      <title>Third-body-corrected Two-Pion Femtoscopic Correlations in Au+Au Collisions at High Baryon Density</title>
-      <link>http://arxiv.org/abs/2611.21284v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Youquan Qi&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-16&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-ex&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Identical charged pion femtoscopy provides a sensitive probe of the space-time structure of particle-emitting sources in heavy-ion collisions. At high baryon density, the differences between $π^+π^+$ and $π^-π^-$ Hanbury Brown--Twiss (HBT) radii may originate from both the third-body Coulomb effect and the initial-state isospin asymmetry. Since the latter is related to the equation of state (EoS) of asymmetric nuclear matter, separating these two effects is essential. In these proceedings, we present the measurements of identical charged pion correlations in Au+Au collisions at $\sqrt{s_{\mathrm{NN}}}=3.0$, 3.2, 3.5, 3.9, 4.5, and 7.7 GeV collected by the STAR experiment. A correction procedure is developed to remove the residual third-body Coulomb effect. After correction, the extracted HBT radii of $π^+π^+$ and $π^-π^-$ become consistent within uncertainties. The results indicate that the observed charge dependence is dominated by the third-body Coulomb effect, while any remaining contribution from the initial-state isospin asymmetry to the relative HBT radius difference, $(R_{π^-}-R_{π^+})/R_{π^+}$, is constrained to be less than 5\% at the 95\% confidence level.&lt;/p&gt;</description>
-      <pubDate>Mon, 16 Nov 2026 15:52:56 GMT</pubDate>
-      <guid isPermaLink="false">2611.21284v1</guid>
-      <dc:creator>Youquan Qi</dc:creator>
-    </item>
-    <item>
-      <title>Suppression, flow, and chemical components of heavy flavor hadrons in relativistic heavy-ion collisions within an improved Langevin framework</title>
-      <link>http://arxiv.org/abs/2611.21161v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Shu-Qing Li, Wen-Jing Xing, Shanshan Cao, Guang-You Qin&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-16&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; hep-ph&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;We improve the Langevin model to incorporate both perturbative and non-perturbative interactions between heavy quarks and the quark-gluon plasma (QGP) in relativistic heavy-ion collisions. The transport coefficient of heavy quarks is evaluated by a potential scattering model in which both the short-range Yukawa interaction and the long-range string interaction are included. The updated model provides the correct thermal equilibrium limit of the heavy quark system with the medium background, and improves the accuracy in describing the nuclear modification factor and elliptic flow coefficient of $D$ mesons observed at RHIC and the LHC. Nuclear modification of different chemical components of charm hadrons, including $D^0$, $D_s^+$, $Λ_c^+$, $Ξ_c^0$, and $Ω_c^0$, is investigated. Their spectrum ratios are found sensitive to not only the hadronization mechanism of charm quarks but also the medium-modified charm quark spectrum in heavy-ion collisions, offering additional constraints on the heavy quark dynamics inside a color-deconfined nuclear medium.&lt;/p&gt;</description>
-      <pubDate>Mon, 16 Nov 2026 14:24:12 GMT</pubDate>
-      <guid isPermaLink="false">2611.21161v1</guid>
-      <dc:creator>Shu-Qing Li</dc:creator>
-      <dc:creator>Wen-Jing Xing</dc:creator>
-      <dc:creator>Shanshan Cao</dc:creator>
-      <dc:creator>Guang-You Qin</dc:creator>
-    </item>
-    <item>
-      <title>Study on net-proton number fluctuations in Au+Au collisions at $\sqrt{\textit{s}_{\text{NN}}}$ = 7.7-27 GeV with the SMASH model</title>
-      <link>http://arxiv.org/abs/2611.20189v1</link>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Fengxi Yan, Ting Liu, Rongrong Ma, Yunshuang Qin, Shule Wu, Shenghui Zhang, Fan Si&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Updated:&lt;/strong&gt; 2026-11-15&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Category:&lt;/strong&gt; nucl-ex&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Higher-order cumulants ($C_n$) of the event-by-event net-proton number ($ΔN_{\mathrm{p}} = N_{\mathrm{p}} - N_{\bar{\mathrm{p}}}$) distributions are sensitive observables in the search for the QCD critical point. A reliable quantitative baseline for non-critical effects is essential for interpreting these observables. We calculate $C_2/\langle N_{\mathrm{p}} + N_{\bar{\mathrm{p}}}\rangle$, $C_3/C_1$, and $C_4/C_2$ in Au+Au collisions at collision energies $\sqrt{s_{\mathrm{NN}}} = 7.7$-$27$ GeV with the SMASH hadronic transport model. The collision-centrality, rapidity-window, and collision-energy dependences are reported. The cumulant ratios are predicted below the independent-Poisson baseline, with the suppression increasing toward more central collisions and larger rapidity windows. In 70-80% collisions, SMASH calculations lie above the STAR measurements for all three ratios, whereas in 0-5% collisions, the STAR $C_4/C_2$ value at 19.6 GeV lies below the SMASH reference with a pull of approximately $-2.7$. These results provide an independent non-critical hadronic baseline for assessing the model dependence of the observed data-model discrepancies.&lt;/p&gt;</description>
-      <pubDate>Sun, 15 Nov 2026 18:42:10 GMT</pubDate>
-      <guid isPermaLink="false">2611.20189v1</guid>
-      <dc:creator>Fengxi Yan</dc:creator>
-      <dc:creator>Ting Liu</dc:creator>
-      <dc:creator>Rongrong Ma</dc:creator>
-      <dc:creator>Yunshuang Qin</dc:creator>
-      <dc:creator>Shule Wu</dc:creator>
-      <dc:creator>Shenghui Zhang</dc:creator>
-      <dc:creator>Fan Si</dc:creator>
     </item>
   </channel>
 </rss>
